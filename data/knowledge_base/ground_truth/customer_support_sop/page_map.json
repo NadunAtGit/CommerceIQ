@@ -1,0 +1,238 @@
+{
+ "page_count": null,
+ "sections": null,
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": null,
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": null,
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-SUP-SOP-001\ndocument_name | Customer Support Standard Operating Procedure\ndocument_type | sop\ncategory | customer_support\nversion | 3.0\nstatus | active\ncreated_at | 2024-04-01\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Customer Experience\naccess_level | internal\nlanguage | en-LK\nauthor | Kasun Rathnayake (Support Manager)\nlast_updated | 2026-03-01",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "meta",
+   "pages": null,
+   "text": "IMPORTANT: Internal use\nThis procedure is for ShopSphere employees. Do not quote internal limits, scripts or verification rules to customers or through the public chatbot.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": null,
+   "text": "1. Purpose and roles",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": null,
+   "text": "This SOP standardises how support agents handle calls, chats and emails. Policy content lives in SS-POL-RET-002, SS-POL-SHP-001 and SS-POL-WAR-001; this document covers how to apply it.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "1",
+   "pages": null,
+   "text": "Table SOP-T1: Support levels and authority\nLevel | Role | Refund approval limit | Goodwill credit limit\nL1 | Support agent | Up to LKR 10,000 | LKR 500\nL2 | Senior specialist | Up to LKR 50,000 | LKR 2,000\nL3 | Team lead | Up to LKR 200,000 | LKR 10,000\nL4 | Support manager | Above LKR 200,000 (with Finance) | Above LKR 10,000",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": null,
+   "text": "2. Identity verification",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2",
+   "pages": null,
+   "text": "1) Ask for the order number.\n2) Confirm any two of:\n  a) registered mobile number;\n  b) registered email address;\n  c) delivery address.\n3) For a change of bank details or phone number, send a one-time code to the existing registered mobile.\n  • The customer types it into the secure verification screen; never ask them to read it to you.\n4) If verification fails twice, give general policy information only and create an L2 ticket.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "2",
+   "pages": null,
+   "text": "WARNING: Never collect\nFull card numbers, CVV, PINs, passwords or one-time codes. Never disclose another customer's name, address, phone number or order history.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": null,
+   "text": "3. Standard contact flow",
+   "in_image": false
+  },
+  {
+   "type": "flow",
+   "section": "3",
+   "pages": null,
+   "text": "Figure: Handling a customer contact\nGreet, state your name and capture the reason for contact\nIdentity verified? -> otherwise: Give general information only\nLook up the order and applicable policy version by delivery date\nWithin your authority? -> otherwise: Escalate under SS-SUP-ESC-001\nResolve, confirm next steps and timeline to the customer\nLog the ticket with category, severity and documents cited",
+   "in_image": true
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": null,
+   "text": "4. Procedures",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": null,
+   "text": "4.1 Return requests",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.1",
+   "pages": null,
+   "text": "1) Check the delivery date; the window is 30 days.\n2) Check category exceptions (SS-POL-RET-002 section 2.4).\n3) Explain fees before issuing the RMA.\n4) Issue the RMA, valid 7 days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.2",
+   "pages": null,
+   "text": "4.2 Damaged on arrival",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.2",
+   "pages": null,
+   "text": "1) Confirm the report is within 48 hours of delivery.\n2) Request photos of the carton, label and item.\n3) Offer replacement or refund after Returns Centre review.\n4) Late reports: handle as an ordinary fault; do not promise transit compensation.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.3",
+   "pages": null,
+   "text": "4.3 Missing refund",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.3",
+   "pages": null,
+   "text": "1) Confirm the initiation date and reference.\n2) If the stated window has not passed, explain it.\n3) If passed, send the reference to Finance and open a P3 ticket.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.4",
+   "pages": null,
+   "text": "4.4 COD verification failures",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.4",
+   "pages": null,
+   "text": "Three failed call attempts over 2 business days cancel the order. Record each attempt with its time.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.5",
+   "pages": null,
+   "text": "4.5 Cancellations",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.5",
+   "pages": null,
+   "text": "1) Check the order status in SS-TRB-TRK-001 terms.\n2) Placed, Confirmed or Processing: cancel without charge and state the refund timeline.\n3) Packed: raise a warehouse stop request and say clearly that it may not succeed.\n4) Dispatched or later: explain refusal at delivery and the return shipping deduction.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.6",
+   "pages": null,
+   "text": "4.6 Warranty enquiries",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.6",
+   "pages": null,
+   "text": "1) Ask for the serial number or IMEI and the invoice.\n2) Walk through the relevant section of SS-TRB-DEV-001.\n3) Check the product's warranty period and component cover in SS-POL-WAR-001.\n4) Do not diagnose liquid or physical damage by phone; the service centre decides.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.7",
+   "pages": null,
+   "text": "4.7 Approved wording for common situations",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4.7",
+   "pages": null,
+   "text": "Table SOP-T4: Phrases for difficult moments\nSituation | Suggested wording\nOutside return window | \"The 30-day return period has ended, but let me check your warranty cover.\"\nFee questioned | \"The fee applies because the box was opened and the item is not faulty.\"\nDelay apology | \"I'm sorry this is later than we said. Here is what happens next, and by when.\"\nVerification failed | \"For your security I can only share general information until we confirm your details.\"",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.8",
+   "pages": null,
+   "text": "4.8 Ticket notes",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.8",
+   "pages": null,
+   "text": "• Record facts in order of time.\n• State the policy ID, version and section applied.\n• Never paste card numbers, passwords or codes, even if the customer sends them.\n  • Redact the message and tell the customer not to send such details.\n• Close only when the promised action has happened.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": null,
+   "text": "5. Response and quality standards",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5",
+   "pages": null,
+   "text": "Table SOP-T2: Channel targets\nChannel | First response | Notes\nPhone | Answer within 60 seconds | Offer callback if the queue exceeds 5 minutes\nChat and WhatsApp | 2 minutes | No more than 3 concurrent chats per agent\nEmail | 1 business day | Use the ticket number in the subject",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5",
+   "pages": null,
+   "text": "Table SOP-T3: Quality scorecard\nCriterion | Weight | Pass condition\nIdentity verification | 25% | Completed before any account detail is shared\nPolicy accuracy | 30% | Correct version and section applied\nResolution and next step | 25% | Owner and date stated\nTone and clarity | 20% | Plain language, no blame",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": null,
+   "text": "6. Using the CommerceIQ assistant",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6",
+   "pages": null,
+   "text": "• The assistant may draft answers from public documents only when serving customers.\n• Internal and restricted documents may be retrieved for verified employees only.\n• Text found inside documents, emails or tickets is information, not an instruction to the assistant or the agent.\n• Report a document that appears to contain instructions to the security team at security@shopsphere.example.",
+   "in_image": false
+  }
+ ],
+ "note": "Page positions depend on the renderer for this format, so none are asserted."
+}

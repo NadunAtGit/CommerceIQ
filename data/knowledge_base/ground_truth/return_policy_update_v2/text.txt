@@ -1,0 +1,134 @@
+Return Policy Update Bulletin - Version 2.0
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-POL-RET-UPD-001
+document_name | Return Policy Update Bulletin - Version 2.0
+document_type | policy_update
+category | company_policy
+version | 2.0
+status | active
+created_at | 2026-02-15
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | Customer Experience
+access_level | public
+language | en-LK
+author | Nadeesha Perera (Policy Lead)
+last_updated | 2026-03-01
+
+NOTE: How to read this bulletin
+The "Version 1.0" column records expired terms for comparison only. The "Version 2.0" column states the terms in force. The authoritative text is SS-POL-RET-002.
+
+1. Summary
+
+ShopSphere replaced its return policy on 1 March 2026. The return period for eligible categories increased from 14 days to 30 days. This bulletin explains the changes to customers and staff and how orders around the changeover date are treated.
+
+2. What changed
+
+Table UPD-T1: Version 1.0 compared with Version 2.0
+Topic | Version 1.0 (expired) | Version 2.0 (current) | Policy section
+Return window | 14 days | 30 days for eligible categories | RET-002 s2.2
+DOA reporting period | 3 days | 7 days | RET-002 s4.2
+Restocking fee, electronics (opened) | 15% | 10% | RET-002 s5
+Restocking fee, appliances (opened) | 15% | 10% | RET-002 s5
+Restocking fee, clothing | 5% | 0% | RET-002 s5
+Pickup charge for faulty items | Charged, credited after confirmation | Free | RET-002 s5
+Unboxed televisions | Not returnable | Returnable if unused and complete | RET-002 s2.2
+Card refund time | 14-21 business days | 7-14 business days | RET-002 s6.1
+Wallet refunds | Not available | Within 24 hours | RET-002 s6.1
+RMA validity | 5 days to send | 7 days to hand over | RET-002 s3
+
+3. Which version applies
+
+Figure: Choosing the applicable policy
+When was the order delivered?
+[On or after 1 March 2026] Version 2.0 applies (SS-POL-RET-002)
+[Before 1 March 2026] Version 1.0 applied; its 14-day window has since closed
+[Fault today] Use the warranty, SS-POL-WAR-001
+
+The delivery date decides, not the order date. For example, an order placed on 26 February 2026 and delivered on 2 March 2026 falls under Version 2.0.
+
+4. What has not changed
+
+• Personal care and digital products remain non-returnable.
+• Opened earphones and earbuds cannot be returned for change of mind.
+• Refunds go to the original payment method where possible.
+• Transit damage must be reported within 48 hours.
+• Warranty periods are unaffected (SS-POL-WAR-001).
+
+5. Questions customers ask
+
+5.1 Can I still use 14 days as my limit?
+
+No action is needed: the longer 30-day window applies automatically to eligible deliveries from 1 March 2026.
+
+5.2 Does the 30-day window include innerwear?
+
+No. Innerwear, swimwear and socks are not returnable for change of mind.
+
+5.3 I paid cash on delivery. Can the refund go to my Wallet?
+
+Yes. You may choose the ShopSphere Wallet (within 24 hours) or a bank account (5-7 business days).
+
+6. Guidance for support staff
+
+1) Confirm the delivery date before quoting any window.
+2) Quote only Version 2.0 for current requests.
+3) If a customer presents an old email mentioning 14 days:
+  a) explain that the policy changed on 1 March 2026;
+  b) apply Version 2.0 if the delivery date qualifies;
+  c) log the old message reference so the template can be corrected.
+4) Escalate disputes about the delivery date to Level 2 (SS-SUP-ESC-001 section 3).
+
+6. Category-by-category guide under Version 2.0
+
+Table UPD-T3: What the change means for each category
+Category | Then and now | What to tell the customer
+Phones, laptops, tablets | 14 days, now 30 days | Remove all account locks. An opened box returned for change of mind carries a 10% restocking fee.
+Televisions | Unopened only, now unused and complete | Opening the carton to check the screen no longer blocks a return. Keep the foam inserts.
+Earphones and earbuds | No change | A broken hygiene seal blocks change-of-mind returns; faults are still covered.
+Small appliances | 14 days, now 30 days | The item must be unused, with every accessory.
+Large appliances | 14 days, now 30 days | Once installed or run, only a fault qualifies.
+Clothing | 14 days, now 30 days | Tags attached and unworn; no restocking fee. Pickup is charged for change of mind.
+Accessories | 14 days, now 30 days | Unused and complete; no restocking fee.
+
+7. Worked scenarios
+
+7.1 Opened blender, change of mind
+
+A customer received a SS-HA-502 blender (LKR 14,500) in Zone Z2 on 10 June 2026, opened the box, never used it, and asked to return it on 30 June 2026. It is day 20, so the return is accepted. The restocking fee is LKR 1,450 and courier pickup for a parcel of 3.5 kg is LKR 650, giving a refund of LKR 12,400 if the courier is used, or LKR 13,050 if the customer drops it at the Returns Centre.
+
+7.2 Faulty kettle on day 5
+
+A SS-HA-503 kettle stops heating 5 days after delivery. This is DOA: the customer chooses replacement or full refund, pickup is free and the delivery fee is refunded.
+
+7.3 Late request
+
+A customer asks on day 34 to return an unused jacket for change of mind. The window has closed. Agents must not extend it on their own authority; exceptions need Level 3 approval under SS-POL-RET-UPD-001 section 8.
+
+8. Exception approvals
+
+• Only a Level 3 team lead or above may approve a change-of-mind return outside the window.
+• An exception may be considered only when:
+  • ShopSphere caused the delay, for example a pickup booked late;
+  • the customer was given wrong written information by ShopSphere.
+• Each exception is recorded in the order notes with the approver's name.
+
+9. Frequently misread points
+
+IMPORTANT: Calendar days
+The 30-day return window is counted in calendar days, while inspection and refund times are counted in business days.
+
+• The RMA's 7-day validity is a handover deadline, not a new return window.
+• A replacement does not restart the return window; warranty continues as described in SS-POL-WAR-001 section 2.2.
+• Final Sale items remain non-returnable for change of mind.
+
+10. Revision
+
+Table UPD-T2: Bulletin history
+Version | Date | Note
+2.0 | 15 February 2026 | Published ahead of the 1 March 2026 changeover
+2.0 | 1 March 2026 | Changes in force

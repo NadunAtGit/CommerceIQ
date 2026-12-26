@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-POL-SHP-001",
+ "document_name": "Shipping and Delivery Policy",
+ "document_type": "policy",
+ "category": "company_policy",
+ "version": "2.1",
+ "status": "active",
+ "created_at": "2024-01-15",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Logistics Operations",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Ruwan Jayasinghe (Logistics Manager)",
+ "last_updated": "2026-02-18"
+}

@@ -1,0 +1,18 @@
+{
+ "document_id": "SS-LOG-RAT-001",
+ "document_name": "Shipping Rates and Delivery Zones",
+ "document_type": "rate_card",
+ "category": "logistics",
+ "version": "3.0",
+ "status": "active",
+ "created_at": "2024-01-15",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Logistics Operations",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Ruwan Jayasinghe (Logistics Manager)",
+ "last_updated": "2026-02-18",
+ "derived_from": "logistics/shipping_rates_and_zones.pdf",
+ "content": "image only, no text layer"
+}

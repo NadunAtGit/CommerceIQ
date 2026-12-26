@@ -1,0 +1,74 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. About this rate card",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1.1",
+  "heading": "1.1 How to calculate a charge",
+  "level": 2,
+  "parent": "1"
+ },
+ {
+  "section": "2",
+  "heading": "2. Standard delivery rates",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3",
+  "heading": "3. Premium services",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. Zone and locality directory",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5",
+  "heading": "5. Worked examples",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Single phone to Kandy",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Kettle and rice cooker to Jaffna",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.3",
+  "heading": "5.3 Refrigerator to Matale",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.4",
+  "heading": "5.4 Large side-by-side refrigerator to Negombo",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Zone summary diagram",
+  "level": 1,
+  "parent": null
+ }
+]

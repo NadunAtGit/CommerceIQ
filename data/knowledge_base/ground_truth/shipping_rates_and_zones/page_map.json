@@ -1,0 +1,325 @@
+{
+ "page_count": 7,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. About this rate card",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "section": "1.1",
+   "heading": "1.1 How to calculate a charge",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Standard delivery rates",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Premium services",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Zone and locality directory",
+   "pages": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Worked examples",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "section": "5.1",
+   "heading": "5.1 Single phone to Kandy",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "5.2",
+   "heading": "5.2 Kettle and rice cooker to Jaffna",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "5.3",
+   "heading": "5.3 Refrigerator to Matale",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "5.4",
+   "heading": "5.4 Large side-by-side refrigerator to Negombo",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Zone summary diagram",
+   "pages": [
+    7
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-LOG-RAT-001\ndocument_name | Shipping Rates and Delivery Zones\ndocument_type | rate_card\ncategory | logistics\nversion | 3.0\nstatus | active\ncreated_at | 2024-01-15\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Logistics Operations\naccess_level | public\nlanguage | en-LK\nauthor | Ruwan Jayasinghe (Logistics Manager)\nlast_updated | 2026-02-18",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. About this rate card",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This document is the single source for ShopSphere delivery charges. It applies to orders placed on or after 1 March 2026. Service rules are in SS-POL-SHP-001.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1.1",
+   "pages": [
+    2
+   ],
+   "text": "1.1 How to calculate a charge",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "1.1",
+   "pages": [
+    2
+   ],
+   "text": "1) Find the delivery zone for the address in section 4.\n2) Add the shipping weights of all items in the parcel (see the product catalogues).\n3) Read the standard or express rate from section 2 or 3.\n4) Apply free standard delivery if the order qualifies.\n5) Add handling fees for cash on delivery or floor carrying where relevant.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "2. Standard delivery rates",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "Table RAT-T1: Standard delivery rates by weight band and zone (LKR)\nParcel weight | Z1 Colombo Metro | Z2 Greater Western | Z3 Regional Cities | Z4 Other Districts | Z5 Northern and Eastern\n0-2 kg | 300 | 400 | 500 | 600 | 750\n2.01-10 kg | 500 | 650 | 800 | 950 | 1,200\n10.01-30 kg | 1,200 | 1,500 | 1,900 | 2,300 | 2,800\n30.01-50 kg | 2,500 | 3,000 | 3,800 | 4,500 | N/A\nEach extra kg above 50 kg* | 60 | 70 | 90 | 110 | N/A\n* Added to the 30.01-50 kg rate. N/A: no standard quote; parcels over 30 kg to Zone Z5 need a manual freight quotation from the hotline.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    2
+   ],
+   "text": "3. Premium services",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3",
+   "pages": [
+    2
+   ],
+   "text": "Table RAT-T2: Express and same-day rates (LKR)\nService | Z1 | Z2 | Z3 | Z4 | Z5 | Weight limit\nExpress, next business day | 900 | 1,200 | 1,600 | N/A | N/A | 10 kg\nSame-day | 1,500 | N/A | N/A | N/A | N/A | 5 kg",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "Table RAT-T3: Additional charges and thresholds\nCharge or threshold | Amount | Condition\nCash on delivery handling | LKR 250 | Per order; refunded only for faulty, damaged or wrong items\nFloor carrying, bulky item without lift | LKR 750 | Per floor above ground\nRedelivery after return to warehouse | Standard rate | Zone and weight based\nFree standard delivery, Z1-Z3 | LKR 15,000 | Minimum order subtotal; parcels of 30 kg or less\nFree standard delivery, Z4-Z5 | LKR 25,000 | Minimum order subtotal; parcels of 30 kg or less",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    3
+   ],
+   "text": "4. Zone and locality directory",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4",
+   "pages": [
+    3
+   ],
+   "text": "The directory continues across pages with repeated headings. Addresses not listed, outside the Northern and Eastern Provinces and outside the Colombo, Gampaha and Kalutara Districts, are Zone Z4. Unlisted addresses in those three districts are Zone Z2.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4",
+   "pages": [
+    4,
+    5,
+    6
+   ],
+   "text": "Table RAT-T4: Locality directory\nLocality | District | Zone | Standard days | Express | Same-day\nColombo 01-15 | Colombo | Z1 Colombo Metro | 1-2 | Yes | Yes\nDehiwala | Colombo | Z1 Colombo Metro | 1-2 | Yes | Yes\nMount Lavinia | Colombo | Z1 Colombo Metro | 1-2 | Yes | Yes\nSri Jayawardenepura Kotte | Colombo | Z1 Colombo Metro | 1-2 | Yes | Yes\nNugegoda | Colombo | Z1 Colombo Metro | 1-2 | Yes | Yes\nMoratuwa | Colombo | Z2 Greater Western | 1-3 | Yes | No\nMaharagama | Colombo | Z2 Greater Western | 1-3 | Yes | No\nKaduwela | Colombo | Z2 Greater Western | 1-3 | Yes | No\nHomagama | Colombo | Z2 Greater Western | 1-3 | Yes | No\nKesbewa | Colombo | Z2 Greater Western | 1-3 | Yes | No\nPiliyandala | Colombo | Z2 Greater Western | 1-3 | Yes | No\nAvissawella | Colombo | Z2 Greater Western | 1-3 | Yes | No\nGampaha | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nNegombo | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nWattala | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nJa-Ela | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nKelaniya | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nKadawatha | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nMinuwangoda | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nVeyangoda | Gampaha | Z2 Greater Western | 1-3 | Yes | No\nKalutara | Kalutara | Z2 Greater Western | 1-3 | Yes | No\nPanadura | Kalutara | Z2 Greater Western | 1-3 | Yes | No\nHorana | Kalutara | Z2 Greater Western | 1-3 | Yes | No\nBeruwala | Kalutara | Z2 Greater Western | 1-3 | Yes | No\nAluthgama | Kalutara | Z2 Greater Western | 1-3 | Yes | No\nMatugama | Kalutara | Z2 Greater Western | 1-3 | Yes | No\nKandy municipal area | Kandy | Z3 Regional Cities | 2-4 | Yes | No\nGalle municipal area | Galle | Z3 Regional Cities | 2-4 | Yes | No\nMatara municipal area | Matara | Z3 Regional Cities | 2-4 | Yes | No\nKurunegala municipal area | Kurunegala | Z3 Regional Cities | 2-4 | Yes | No\nRatnapura municipal area | Ratnapura | Z3 Regional Cities | 2-4 | Yes | No\nAnuradhapura municipal area | Anuradhapura | Z3 Regional Cities | 2-4 | Yes | No\nPeradeniya | Kandy | Z4 Other Districts | 3-5 | No | No\nGampola | Kandy | Z4 Other Districts | 3-5 | No | No\nMatale | Matale | Z4 Other Districts | 3-5 | No | No\nDambulla | Matale | Z4 Other Districts | 3-5 | No | No\nNuwara Eliya | Nuwara Eliya | Z4 Other Districts | 3-5 | No | No\nHatton | Nuwara Eliya | Z4 Other Districts | 3-5 | No | No\nAmbalangoda | Galle | Z4 Other Districts | 3-5 | No | No\nHikkaduwa | Galle | Z4 Other Districts | 3-5 | No | No\nWeligama | Matara | Z4 Other Districts | 3-5 | No | No\nTangalle | Hambantota | Z4 Other Districts | 3-5 | No | No\nHambantota | Hambantota | Z4 Other Districts | 3-5 | No | No\nKuliyapitiya | Kurunegala | Z4 Other Districts | 3-5 | No | No\nChilaw | Puttalam | Z4 Other Districts | 3-5 | No | No\nPuttalam | Puttalam | Z4 Other Districts | 3-5 | No | No\nPolonnaruwa | Polonnaruwa | Z4 Other Districts | 3-5 | No | No\nBadulla | Badulla | Z4 Other Districts | 3-5 | No | No\nBandarawela | Badulla | Z4 Other Districts | 3-5 | No | No\nMonaragala | Monaragala | Z4 Other Districts | 3-5 | No | No\nKegalle | Kegalle | Z4 Other Districts | 3-5 | No | No\nMawanella | Kegalle | Z4 Other Districts | 3-5 | No | No\nEmbilipitiya | Ratnapura | Z4 Other Districts | 3-5 | No | No\nBalangoda | Ratnapura | Z4 Other Districts | 3-5 | No | No\nJaffna | Jaffna | Z5 Northern and Eastern | 4-7 | No | No\nChavakachcheri | Jaffna | Z5 Northern and Eastern | 4-7 | No | No\nPoint Pedro | Jaffna | Z5 Northern and Eastern | 4-7 | No | No\nKilinochchi | Kilinochchi | Z5 Northern and Eastern | 4-7 | No | No\nMannar | Mannar | Z5 Northern and Eastern | 4-7 | No | No\nMullaitivu | Mullaitivu | Z5 Northern and Eastern | 4-7 | No | No\nVavuniya | Vavuniya | Z5 Northern and Eastern | 4-7 | No | No\nTrincomalee | Trincomalee | Z5 Northern and Eastern | 4-7 | No | No\nKantale | Trincomalee | Z5 Northern and Eastern | 4-7 | No | No\nBatticaloa | Batticaloa | Z5 Northern and Eastern | 4-7 | No | No\nKattankudy | Batticaloa | Z5 Northern and Eastern | 4-7 | No | No\nAmpara | Ampara | Z5 Northern and Eastern | 4-7 | No | No\nKalmunai | Ampara | Z5 Northern and Eastern | 4-7 | No | No\nAkkaraipattu | Ampara | Z5 Northern and Eastern | 4-7 | No | No\nStandard days are business days counted from dispatch. Cash on delivery is offered in all five zones, subject to SS-FIN-PAY-001 section 3.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    6
+   ],
+   "text": "5. Worked examples",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.1",
+   "pages": [
+    6
+   ],
+   "text": "5.1 Single phone to Kandy",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.1",
+   "pages": [
+    6
+   ],
+   "text": "A SS-EL-102 (0.4 kg, LKR 79,900) to the Kandy municipal area is Zone Z3. The order exceeds LKR 15,000, so standard delivery is free. Express would cost LKR 1,600.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.2",
+   "pages": [
+    6
+   ],
+   "text": "5.2 Kettle and rice cooker to Jaffna",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.2",
+   "pages": [
+    6
+   ],
+   "text": "SS-HA-503 (1.4 kg) and SS-HA-501 (3.2 kg) weigh 4.6 kg together. The subtotal is LKR 18,800, below the LKR 25,000 threshold for Zone Z5, so standard delivery costs LKR 1,200.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.3",
+   "pages": [
+    6
+   ],
+   "text": "5.3 Refrigerator to Matale",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.3",
+   "pages": [
+    6
+   ],
+   "text": "A SS-HA-101 weighs 36 kg and Matale is Zone Z4. The charge is LKR 4,500; bulky items never qualify for free delivery.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.4",
+   "pages": [
+    7
+   ],
+   "text": "5.4 Large side-by-side refrigerator to Negombo",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.4",
+   "pages": [
+    7
+   ],
+   "text": "A SS-HA-103 weighs 98 kg and Negombo is Zone Z2. The charge is LKR 3,000 plus 48 kg at LKR 70, a total of LKR 6,360.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    7
+   ],
+   "text": "6. Zone summary diagram",
+   "in_image": false
+  },
+  {
+   "type": "tree",
+   "section": "6",
+   "pages": [
+    7
+   ],
+   "text": "Figure: Finding the zone for an address\nNorthern or Eastern Province?\n[Yes] Zone Z5\n[No] Colombo, Gampaha or Kalutara District?\n[Yes] Z1 if in the Colombo Metro list, otherwise Z2\n[No] In a Regional City municipal area?\n[Yes] Zone Z3\n[No] Zone Z4",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

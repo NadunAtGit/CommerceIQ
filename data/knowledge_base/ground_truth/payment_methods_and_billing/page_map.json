@@ -1,0 +1,589 @@
+{
+ "page_count": 4,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. Overview",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Payment methods",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.1",
+   "heading": "2.1 Cards",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.2",
+   "heading": "2.2 Bank transfer",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.3",
+   "heading": "2.3 ShopSphere Wallet",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.4",
+   "heading": "2.4 Gift cards",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Cash on delivery",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Instalment plans",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Refund processing",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "5.1",
+   "heading": "5.1 Refunds for cancelled orders",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "5.2",
+   "heading": "5.2 Split payments",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "5.3",
+   "heading": "5.3 Instalment refunds",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Billing and invoices",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Failed and duplicate payments",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "7.1",
+   "heading": "7.1 Failed payment with money deducted",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "7.2",
+   "heading": "7.2 Charged twice",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "7.3",
+   "heading": "7.3 Declined card",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "8",
+   "heading": "8. Billing queries and security",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "8.1",
+   "heading": "8.1 Disputes and chargebacks",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "8.2",
+   "heading": "8.2 Protecting your account",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "9",
+   "heading": "9. References",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-FIN-PAY-001\ndocument_name | Payment Methods and Billing Guide\ndocument_type | guide\ncategory | payments\nversion | 2.2\nstatus | active\ncreated_at | 2024-02-01\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Finance\naccess_level | public\nlanguage | en-LK\nauthor | Sanjeewa Bandara (Finance Operations)\nlast_updated | 2026-03-01",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. Overview",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This guide explains how to pay ShopSphere, how invoices work and how refunds are processed. All prices are charged in Sri Lankan Rupees and include applicable taxes. ShopSphere staff never ask for a full card number, CVV, PIN or one-time password.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "WARNING: Payment scams\nShopSphere will never ask you to pay into a personal bank account or to share an OTP by phone, SMS or chat.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    1
+   ],
+   "text": "2. Payment methods",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.1",
+   "pages": [
+    1
+   ],
+   "text": "2.1 Cards",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.1",
+   "pages": [
+    1
+   ],
+   "text": "Visa, Mastercard and American Express credit and debit cards are accepted online. Cards are verified with a one-time password from the issuing bank. Card details are handled by the payment gateway and are not stored by ShopSphere.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "2.2 Bank transfer",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "1) Choose Bank Transfer at checkout.\n2) Transfer the exact total within 48 hours.\n3) Use the order number as the reference.\n4) Upload the slip in My Orders.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "Verification takes up to 1 business day. The order is cancelled if payment is not received within 48 hours.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.3",
+   "pages": [
+    1
+   ],
+   "text": "2.3 ShopSphere Wallet",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.3",
+   "pages": [
+    1
+   ],
+   "text": "A stored balance used for refunds and gift cards. It cannot be withdrawn as cash, except where it holds a refund that the customer asks to move to a bank account within 30 days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.4",
+   "pages": [
+    1
+   ],
+   "text": "2.4 Gift cards",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.4",
+   "pages": [
+    1
+   ],
+   "text": "Gift cards are digital products: valid for 12 months and not returnable.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    1
+   ],
+   "text": "3. Cash on delivery",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "3",
+   "pages": [
+    1,
+    2
+   ],
+   "text": "• Maximum order value: LKR 50,000.\n• Handling fee: LKR 250.\n• Not available for:\n  • gift cards and software keys;\n  • Same-day delivery;\n  • parcels over 30 kg.\n• Pay the courier in cash; keep the printed receipt.\n• After 2 refused COD orders, the option may be withdrawn from the account.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "4. Instalment plans",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "Available on card orders of LKR 25,000 or more with participating banks.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "Table PAY-T1: Instalment plans\nTenure | Handling fee | Minimum order | Participating banks*\n3 months | 0% | LKR 25,000 | Lanka Unity Bank; Serendib Commercial Bank; Harbour Savings Bank\n6 months | 3% | LKR 25,000 | Lanka Unity Bank; Serendib Commercial Bank\n12 months | 8% | LKR 50,000 | Lanka Unity Bank\n* Fictional banks used for this dataset. The handling fee is charged once on the order total and is added to the first instalment.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "Table PAY-T2: Payment method comparison\nMethod | Order limit | Extra fee | Order confirmed | Refund time after initiation\nCredit or debit card | No ShopSphere limit | None | Immediately | 7-14 business days\nBank transfer | No ShopSphere limit | Bank charges, if any | Within 1 business day | 3-5 business days\nShopSphere Wallet | Wallet balance | None | Immediately | Within 24 hours\nCash on delivery | LKR 50,000 | LKR 250 | After checks | 5-7 business days (bank) or 24 hours (Wallet)\nInstalments | From LKR 25,000 | 0%, 3% or 8% | Immediately | 14-21 business days",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "5. Refund processing",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "Refund eligibility is decided under SS-POL-RET-002. This section describes how an approved refund is paid.",
+   "in_image": false
+  },
+  {
+   "type": "flow",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "Figure: Refund processing\nReturn inspected and approved (within 3 business days of receipt)\nRefund initiated by Finance within 2 business days\nOriginal method able to receive funds? -> otherwise: Offer ShopSphere Wallet or verified bank transfer\nRefund sent; customer receives a reference number by email\nReceived within the stated time? -> otherwise: Support opens a trace with the reference number (SS-SUP-ESC-001)\nCase closed",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.1",
+   "pages": [
+    3
+   ],
+   "text": "5.1 Refunds for cancelled orders",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.1",
+   "pages": [
+    3
+   ],
+   "text": "A prepaid order cancelled before dispatch is refunded in full. The refund is initiated within 2 business days and follows the timelines in Table PAY-T2.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.2",
+   "pages": [
+    3
+   ],
+   "text": "5.2 Split payments",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.2",
+   "pages": [
+    3
+   ],
+   "text": "Where an order was paid partly from Wallet and partly by card, each part is refunded to its source, Wallet first.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.3",
+   "pages": [
+    3
+   ],
+   "text": "5.3 Instalment refunds",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.3",
+   "pages": [
+    3
+   ],
+   "text": "The bank reverses the instalment plan. The handling fee is refunded only when the return is for a faulty, damaged or wrong item.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    3
+   ],
+   "text": "6. Billing and invoices",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6",
+   "pages": [
+    3
+   ],
+   "text": "• An electronic invoice is emailed when the order is dispatched.\n• Invoices can be downloaded from My Orders for 24 months.\n• Company invoices:\n  • add the registered company name before payment;\n  • the name cannot be changed after dispatch.\n• The invoice is the proof of purchase for returns and warranty.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    3
+   ],
+   "text": "7. Failed and duplicate payments",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.1",
+   "pages": [
+    3
+   ],
+   "text": "7.1 Failed payment with money deducted",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.1",
+   "pages": [
+    3
+   ],
+   "text": "The gateway hold is released by the bank, usually within 7 business days. No order is created, so no refund is raised by ShopSphere.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.2",
+   "pages": [
+    3
+   ],
+   "text": "7.2 Charged twice",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.2",
+   "pages": [
+    3
+   ],
+   "text": "Send both transaction references. Finance verifies within 2 business days and refunds the duplicate to the same card.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.3",
+   "pages": [
+    3
+   ],
+   "text": "7.3 Declined card",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.3",
+   "pages": [
+    4
+   ],
+   "text": "Check the card's online payment setting and limit, then retry after 15 minutes. After 5 failed attempts checkout is locked for 1 hour.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": [
+    4
+   ],
+   "text": "8. Billing queries and security",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "8",
+   "pages": [
+    4
+   ],
+   "text": "Table PAY-T3: Common billing queries\nQuery | What to do | Response time\nInvoice shows the wrong name | Ask before dispatch; an issued invoice is corrected by credit note and reissue | 2 business days\nPrice changed after ordering | The price on the order confirmation applies; no action needed | Immediate\nPromo code not applied | Contact support before the order is Packed with the code and order number | 1 business day\nWallet balance looks wrong | Request a Wallet statement showing credits, debits and reference numbers | 2 business days\nUnknown ShopSphere charge on card | Report to the card issuer and to ShopSphere with the last 4 digits only | 1 business day\nCOD receipt lost | Download the invoice from My Orders | Immediate",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.1",
+   "pages": [
+    4
+   ],
+   "text": "8.1 Disputes and chargebacks",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.1",
+   "pages": [
+    4
+   ],
+   "text": "1) Contact ShopSphere first; most cases are a pending hold that has not yet been released.\n2) If a chargeback is raised with the bank, ShopSphere pauses any parallel refund to avoid paying twice.\n3) Finance supplies the invoice and delivery proof to the gateway within 5 business days.\n4) The bank's decision is final for the chargeback; ShopSphere policy rights are unaffected.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.2",
+   "pages": [
+    4
+   ],
+   "text": "8.2 Protecting your account",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.2",
+   "pages": [
+    4
+   ],
+   "text": "• Use a password that you do not use elsewhere.\n• Check that the address bar shows www.shopsphere.example before paying.\n• Never send card photos or OTPs to anyone, including someone claiming to be support.\n• Report a suspicious message to support@shopsphere.example.\n  • Keep the message and the sender's number.\n  • Do not click its links.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9",
+   "pages": [
+    4
+   ],
+   "text": "9. References",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "9",
+   "pages": [
+    4
+   ],
+   "text": "• Returns: SS-POL-RET-002.\n• Delivery charges: SS-LOG-RAT-001.\n• Escalation of missing refunds: SS-SUP-ESC-001.",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

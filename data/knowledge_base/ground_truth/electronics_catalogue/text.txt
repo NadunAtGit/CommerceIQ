@@ -1,0 +1,422 @@
+Electronics Product Catalogue
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-PRD-ELC-001
+document_name | Electronics Product Catalogue
+document_type | catalogue
+category | product_documentation
+version | 2026.4
+status | active
+created_at | 2025-01-10
+effective_from | 2026-10-01
+effective_until | Not set (open ended)
+department | Merchandising
+access_level | public
+language | en-LK
+author | Dinithi Silva (Category Manager)
+last_updated | 2026-09-28
+
+1. How to use this catalogue
+
+This catalogue lists the electronics sold by ShopSphere in Sri Lanka. Prices are list prices in Sri Lankan Rupees, effective 1 October 2026, and can change without notice; the price on the order confirmation applies. Product IDs are the same in orders, warranty claims and support records.
+
+• Delivery charges and zones: SS-LOG-RAT-001.
+• Returns: SS-POL-RET-002 (30 days for eligible items).
+• Warranty: SS-POL-WAR-001.
+• Fault finding: SS-TRB-DEV-001.
+• Home appliances: SS-PRD-APL-001.
+
+2. Master price and specification index
+
+The index below continues over more than one page; column headings repeat on each page.
+
+Table ELC-INDEX: Electronics master index
+Product ID | Product | Price (LKR) | Warranty (months) | Weight (kg) | Key specifications | Component cover
+SS-EL-101 | Novex Pulse A3 Smartphone | 42,900 | 12 | 0.4 | Display: 6.5 in LCD, 90 Hz; Memory / storage: 4 GB / 128 GB; Battery: 5,000 mAh; Charging: 18 W USB-C; Camera: 50 MP dual | —
+SS-EL-102 | Novex Pulse S5 Smartphone | 79,900 | 12 | 0.4 | Display: 6.6 in AMOLED, 120 Hz; Memory / storage: 8 GB / 256 GB; Battery: 5,000 mAh; Charging: 33 W USB-C; Camera: 64 MP triple | —
+SS-EL-103 | Novex Pulse X9 Smartphone | 189,900 | 12 | 0.5 | Display: 6.7 in LTPO AMOLED, 1-120 Hz; Memory / storage: 12 GB / 512 GB; Battery: 5,200 mAh; Charging: 67 W wired, 30 W wireless; Camera: 50 MP triple with 3x zoom | —
+SS-EL-104 | Auralis Note 4 Smartphone | 56,500 | 12 | 0.4 | Display: 6.7 in IPS, 90 Hz; Memory / storage: 6 GB / 128 GB; Battery: 6,000 mAh; Charging: 18 W USB-C; Camera: 48 MP dual | —
+SS-EL-201 | Voltra LiteBook 14 | 159,000 | 24 | 1.9 | Display: 14 in 1920x1080 IPS; Processor: 6-core mobile; Memory / storage: 8 GB / 512 GB SSD; Battery: 45 Wh; Ports: 2 USB-C, 2 USB-A, HDMI | —
+SS-EL-202 | Voltra ProBook 15 | 289,000 | 24 | 2.6 | Display: 15.6 in 2560x1440 IPS; Processor: 10-core performance; Memory / storage: 16 GB / 1 TB SSD; Battery: 70 Wh; Ports: 1 Thunderbolt, 1 USB-C, 2 USB-A, HDMI, SD | —
+SS-EL-203 | Voltra Air 13 | 225,000 | 24 | 1.6 | Display: 13.3 in 1920x1200 IPS; Processor: 8-core low power; Memory / storage: 16 GB / 512 GB SSD; Battery: 55 Wh; Ports: 2 USB-C | —
+SS-EL-301 | Auralis Tab 10 | 64,900 | 12 | 0.8 | Display: 10.4 in IPS; Memory / storage: 4 GB / 64 GB; Battery: 7,000 mAh; Charging: 15 W USB-C; Camera: 8 MP | —
+SS-EL-302 | Auralis Tab 11 Pro | 134,900 | 12 | 0.8 | Display: 11 in AMOLED, 120 Hz; Memory / storage: 8 GB / 256 GB; Battery: 8,600 mAh; Charging: 45 W USB-C; Camera: 13 MP | —
+SS-EL-401 | Voltra Vision 43 Smart TV | 94,900 | 24 | 11 | Screen: 43 in; Resolution: 1920x1080; Panel: LED; Refresh rate: 60 Hz; HDMI ports: 2 | —
+SS-EL-402 | Voltra Vision 55 4K Smart TV | 184,900 | 24 | 19 | Screen: 55 in; Resolution: 3840x2160; Panel: LED, HDR10; Refresh rate: 60 Hz; HDMI ports: 3 | —
+SS-EL-403 | Voltra Vision 65 QLED TV | 329,900 | 24 | 34 | Screen: 65 in; Resolution: 3840x2160; Panel: QLED, HDR10+; Refresh rate: 120 Hz; HDMI ports: 4 | —
+SS-EL-501 | Auralis Buds Lite | 8,900 | 12 | 0.1 | Type: In-ear wireless; Noise cancelling: No; Battery: 5 h + 15 h case; Charging: USB-C; Water resistance: IPX4 | —
+SS-EL-502 | Auralis Buds ANC | 24,900 | 12 | 0.1 | Type: In-ear wireless; Noise cancelling: Active; Battery: 7 h + 21 h case; Charging: USB-C and wireless; Water resistance: IP54 | —
+SS-EL-503 | Auralis Studio Headphones | 38,900 | 12 | 0.6 | Type: Over-ear wireless; Noise cancelling: Active; Battery: 35 h; Charging: USB-C; Water resistance: Not rated | —
+SS-EL-601 | Novex Fit Band 2 | 9,900 | 12 | 0.1 | Display: 1.47 in AMOLED; Battery life: 14 days; GPS: No; Heart rate: Yes; Water resistance: 5 ATM | —
+SS-EL-602 | Novex Watch GT | 34,900 | 12 | 0.2 | Display: 1.43 in AMOLED; Battery life: 7 days; GPS: Yes; Heart rate: Yes; Water resistance: 5 ATM | —
+SS-EL-701 | Voltra PowerCore 20000 | 7,500 | 6 | 0.5 | Capacity: 20,000 mAh; Output: 22.5 W max; Input: USB-C 18 W; Ports: 1 USB-C, 2 USB-A; Recharge time: About 6 h | —
+SS-EL-801 | Voltra HomeLink AX Router | 18,900 | 24 | 0.9 | Wi-Fi standard: Wi-Fi 6; Speed class: AX1800; LAN ports: 4 gigabit; WAN: 1 gigabit; Antennas: 4 external | —
+Prices include applicable taxes and exclude delivery. "—" means no separate component cover.
+
+3. Smartphones
+
+All handsets are sold unlocked for Sri Lankan networks. Check 5G coverage with your operator before choosing a 5G model.
+
+3.1 Novex Pulse A3 Smartphone (SS-EL-101)
+
+Entry-level handset aimed at first-time smartphone buyers and as a second phone. It keeps a 3.5 mm headphone jack and takes a microSD card up to 512 GB.
+
+Table SS-EL-101: Novex Pulse A3 Smartphone: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-101 | Battery | 5,000 mAh
+Price | LKR 42,900 | Charging | 18 W USB-C
+Warranty | 12 months | Camera | 50 MP dual
+Shipping weight | 0.4 kg | Water resistance | Not rated
+Display | 6.5 in LCD, 90 Hz | 5G | No
+Memory / storage | 4 GB / 128 GB | — | —
+
+NOTE: Before you buy
+The 18 W charger is included in the box.
+
+Figure: Novex Pulse A3 Smartphone - key specification diagram
+Display: 6.5 in LCD, 90 Hz
+Memory / storage: 4 GB / 128 GB
+Battery: 5,000 mAh
+Charging: 18 W USB-C
+Camera: 50 MP dual
+Weight: 0.4 kg
+
+3.2 Novex Pulse S5 Smartphone (SS-EL-102)
+
+Mid-range 5G handset with an AMOLED panel. Dual nano-SIM, or one nano-SIM plus one eSIM profile.
+
+Table SS-EL-102: Novex Pulse S5 Smartphone: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-102 | Battery | 5,000 mAh
+Price | LKR 79,900 | Charging | 33 W USB-C
+Warranty | 12 months | Camera | 64 MP triple
+Shipping weight | 0.4 kg | Water resistance | IP54
+Display | 6.6 in AMOLED, 120 Hz | 5G | Yes
+Memory / storage | 8 GB / 256 GB | — | —
+
+NOTE: Before you buy
+IP54 covers splashes only; immersion damage is excluded from warranty.
+
+3.3 Novex Pulse X9 Smartphone (SS-EL-103)
+
+Flagship handset with optical zoom and wireless charging. No microSD slot.
+
+Table SS-EL-103: Novex Pulse X9 Smartphone: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-103 | Battery | 5,200 mAh
+Price | LKR 189,900 | Charging | 67 W wired, 30 W wireless
+Warranty | 12 months | Camera | 50 MP triple with 3x zoom
+Shipping weight | 0.5 kg | Water resistance | IP68
+Display | 6.7 in LTPO AMOLED, 1-120 Hz | 5G | Yes
+Memory / storage | 12 GB / 512 GB | — | —
+
+NOTE: Before you buy
+A 67 W adapter is sold separately as SS-AC-204.
+
+3.4 Auralis Note 4 Smartphone (SS-EL-104)
+
+Large-battery handset for delivery riders, field staff and heavy data users.
+
+Table SS-EL-104: Auralis Note 4 Smartphone: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-104 | Battery | 6,000 mAh
+Price | LKR 56,500 | Charging | 18 W USB-C
+Warranty | 12 months | Camera | 48 MP dual
+Shipping weight | 0.4 kg | Water resistance | Not rated
+Display | 6.7 in IPS, 90 Hz | 5G | No
+Memory / storage | 6 GB / 128 GB | — | —
+
+NOTE: Before you buy
+Supports 10 W reverse wired charging.
+
+4. Laptops
+
+Laptops ship with a licensed operating system. A software key that has been revealed or activated is a digital product and is not returnable on its own.
+
+4.1 Voltra LiteBook 14 (SS-EL-201)
+
+Everyday study and office laptop. Memory can be upgraded to 16 GB by an authorised service centre.
+
+Table SS-EL-201: Voltra LiteBook 14: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-201 | Memory / storage | 8 GB / 512 GB SSD
+Price | LKR 159,000 | Battery | 45 Wh
+Warranty | 24 months | Ports | 2 USB-C, 2 USB-A, HDMI
+Shipping weight | 1.9 kg | Weight | 1.45 kg
+Display | 14 in 1920x1080 IPS | Operating system | Included
+Processor | 6-core mobile | — | —
+
+NOTE: Before you buy
+Opening the base yourself voids the warranty.
+
+Figure: Voltra LiteBook 14 - key specification diagram
+Display: 14 in 1920x1080 IPS
+Processor: 6-core mobile
+Memory / storage: 8 GB / 512 GB SSD
+Battery: 45 Wh
+Ports: 2 USB-C, 2 USB-A, HDMI
+Weight: 1.9 kg
+
+4.2 Voltra ProBook 15 (SS-EL-202)
+
+Performance laptop for design, development and light video editing.
+
+Table SS-EL-202: Voltra ProBook 15: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-202 | Memory / storage | 16 GB / 1 TB SSD
+Price | LKR 289,000 | Battery | 70 Wh
+Warranty | 24 months | Ports | 1 Thunderbolt, 1 USB-C, 2 USB-A, HDMI, SD
+Shipping weight | 2.6 kg | Weight | 1.95 kg
+Display | 15.6 in 2560x1440 IPS | Operating system | Included
+Processor | 10-core performance | — | —
+
+NOTE: Before you buy
+Use the supplied 100 W charger under load.
+
+4.3 Voltra Air 13 (SS-EL-203)
+
+Fanless ultraportable for travel. Memory is soldered and cannot be upgraded.
+
+Table SS-EL-203: Voltra Air 13: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-203 | Memory / storage | 16 GB / 512 GB SSD
+Price | LKR 225,000 | Battery | 55 Wh
+Warranty | 24 months | Ports | 2 USB-C
+Shipping weight | 1.6 kg | Weight | 1.10 kg
+Display | 13.3 in 1920x1200 IPS | Operating system | Included
+Processor | 8-core low power | — | —
+
+NOTE: Before you buy
+A USB-C hub (SS-AC-207) is recommended for HDMI and USB-A devices.
+
+5. Tablets
+
+Tablets differ mainly in screen type, connectivity and stylus support.
+
+5.1 Auralis Tab 10 (SS-EL-301)
+
+Family tablet for video, reading and online classes.
+
+Table SS-EL-301: Auralis Tab 10: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-301 | Battery | 7,000 mAh
+Price | LKR 64,900 | Charging | 15 W USB-C
+Warranty | 12 months | Camera | 8 MP
+Shipping weight | 0.8 kg | Connectivity | Wi-Fi only
+Display | 10.4 in IPS | Stylus | Not supported
+Memory / storage | 4 GB / 64 GB | — | —
+
+NOTE: Before you buy
+No SIM slot; use a router or phone hotspot away from home.
+
+5.2 Auralis Tab 11 Pro (SS-EL-302)
+
+Note-taking and content tablet with cellular data.
+
+Table SS-EL-302: Auralis Tab 11 Pro: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-302 | Battery | 8,600 mAh
+Price | LKR 134,900 | Charging | 45 W USB-C
+Warranty | 12 months | Camera | 13 MP
+Shipping weight | 0.8 kg | Connectivity | Wi-Fi and LTE
+Display | 11 in AMOLED, 120 Hz | Stylus | Supported, sold separately
+Memory / storage | 8 GB / 256 GB | — | —
+
+NOTE: Before you buy
+Compatible stylus is SS-AC-209.
+
+6. Televisions
+
+Check the screen for transit damage at delivery. Sets over 30 kg are bulky items.
+
+6.1 Voltra Vision 43 Smart TV (SS-EL-401)
+
+Compact smart television for bedrooms and small living rooms.
+
+Table SS-EL-401: Voltra Vision 43 Smart TV: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-401 | Panel | LED
+Price | LKR 94,900 | Refresh rate | 60 Hz
+Warranty | 24 months | HDMI ports | 2
+Shipping weight | 11 kg | Speakers | 16 W
+Screen | 43 in | Wall mount | Not included
+Resolution | 1920x1080 | — | —
+
+NOTE: Before you buy
+Wall mounting service is not included in the price.
+
+Figure: Voltra Vision 43 Smart TV - key specification diagram
+Screen: 43 in
+Resolution: 1920x1080
+Panel: LED
+Refresh rate: 60 Hz
+HDMI ports: 2
+Weight: 11 kg
+
+6.2 Voltra Vision 55 4K Smart TV (SS-EL-402)
+
+4K living room television with three HDMI inputs.
+
+Table SS-EL-402: Voltra Vision 55 4K Smart TV: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-402 | Panel | LED, HDR10
+Price | LKR 184,900 | Refresh rate | 60 Hz
+Warranty | 24 months | HDMI ports | 3
+Shipping weight | 19 kg | Speakers | 20 W
+Screen | 55 in | Wall mount | Not included
+Resolution | 3840x2160 | — | —
+
+NOTE: Before you buy
+Inspect the panel on delivery before signing.
+
+6.3 Voltra Vision 65 QLED TV (SS-EL-403)
+
+Large-screen set for sports and gaming. Shipped as a bulky item.
+
+Table SS-EL-403: Voltra Vision 65 QLED TV: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-403 | Panel | QLED, HDR10+
+Price | LKR 329,900 | Refresh rate | 120 Hz
+Warranty | 24 months | HDMI ports | 4
+Shipping weight | 34 kg | Speakers | 40 W
+Screen | 65 in | Wall mount | Included
+Resolution | 3840x2160 | — | —
+
+NOTE: Before you buy
+Over 30 kg: excluded from free delivery; no standard delivery quote for Zone Z5.
+
+7. Audio
+
+Earbud hygiene seals affect change-of-mind returns (SS-POL-RET-002 section 2.4).
+
+7.1 Auralis Buds Lite (SS-EL-501)
+
+Affordable wireless earbuds.
+
+Table SS-EL-501: Auralis Buds Lite: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-501 | Battery | 5 h + 15 h case
+Price | LKR 8,900 | Charging | USB-C
+Warranty | 12 months | Water resistance | IPX4
+Shipping weight | 0.1 kg | Microphones | 2
+Type | In-ear wireless | App support | No
+Noise cancelling | No | — | —
+
+NOTE: Before you buy
+Opened earbuds cannot be returned for change of mind.
+
+7.2 Auralis Buds ANC (SS-EL-502)
+
+Noise-cancelling earbuds with multipoint pairing.
+
+Table SS-EL-502: Auralis Buds ANC: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-502 | Battery | 7 h + 21 h case
+Price | LKR 24,900 | Charging | USB-C and wireless
+Warranty | 12 months | Water resistance | IP54
+Shipping weight | 0.1 kg | Microphones | 6
+Type | In-ear wireless | App support | Yes
+Noise cancelling | Active | — | —
+
+NOTE: Before you buy
+Run the fit test in the app before judging noise cancelling.
+
+7.3 Auralis Studio Headphones (SS-EL-503)
+
+Over-ear headphones with a wired mode for long flights and studio use.
+
+Table SS-EL-503: Auralis Studio Headphones: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-503 | Battery | 35 h
+Price | LKR 38,900 | Charging | USB-C
+Warranty | 12 months | Water resistance | Not rated
+Shipping weight | 0.6 kg | Microphones | 4
+Type | Over-ear wireless | App support | Yes
+Noise cancelling | Active | — | —
+
+NOTE: Before you buy
+The 3.5 mm cable works with the battery empty.
+
+8. Wearables
+
+Water ratings apply to new, undamaged devices and do not cover hot water or pressure jets.
+
+8.1 Novex Fit Band 2 (SS-EL-601)
+
+Lightweight activity tracker.
+
+Table SS-EL-601: Novex Fit Band 2: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-601 | GPS | No
+Price | LKR 9,900 | Heart rate | Yes
+Warranty | 12 months | Water resistance | 5 ATM
+Shipping weight | 0.1 kg | Calls | No
+Display | 1.47 in AMOLED | Strap | Silicone, 18 mm
+Battery life | 14 days | — | —
+
+NOTE: Before you buy
+Not a medical device.
+
+8.2 Novex Watch GT (SS-EL-602)
+
+GPS sports watch with Bluetooth calling.
+
+Table SS-EL-602: Novex Watch GT: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-602 | GPS | Yes
+Price | LKR 34,900 | Heart rate | Yes
+Warranty | 12 months | Water resistance | 5 ATM
+Shipping weight | 0.2 kg | Calls | Bluetooth calling
+Display | 1.43 in AMOLED | Strap | 22 mm, replaceable
+Battery life | 7 days | — | —
+
+NOTE: Before you buy
+Rinse with fresh water after sea swimming.
+
+9. Power and networking
+
+Power products are covered by a shorter warranty than most electronics.
+
+9.1 Voltra PowerCore 20000 (SS-EL-701)
+
+High-capacity power bank.
+
+Table SS-EL-701: Voltra PowerCore 20000: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-701 | Input | USB-C 18 W
+Price | LKR 7,500 | Ports | 1 USB-C, 2 USB-A
+Warranty | 6 months | Recharge time | About 6 h
+Shipping weight | 0.5 kg | Display | LED dots
+Capacity | 20,000 mAh | Airline | Carry-on only
+Output | 22.5 W max | — | —
+
+NOTE: Before you buy
+Must travel in cabin baggage.
+
+9.2 Voltra HomeLink AX Router (SS-EL-801)
+
+Dual-band home router with mesh support.
+
+Table SS-EL-801: Voltra HomeLink AX Router: specifications
+Specification | Value | Specification | Value
+Product ID | SS-EL-801 | LAN ports | 4 gigabit
+Price | LKR 18,900 | WAN | 1 gigabit
+Warranty | 24 months | Antennas | 4 external
+Shipping weight | 0.9 kg | Mesh | Supported
+Wi-Fi standard | Wi-Fi 6 | USB port | None
+Speed class | AX1800 | — | —
+
+NOTE: Before you buy
+Does not include a fibre or LTE modem.
+
+10. Compatible accessories
+
+Table ELC-ACC: Accessories for electronics
+Product ID | Accessory | Price (LKR) | Warranty | Compatibility
+SS-AC-201 | Voltra Braided USB-C Cable 1 m | 1,200 | 6 months | 100 W rated
+SS-AC-204 | Novex 67 W Fast Charger | 6,900 | 6 months | USB-C
+SS-AC-207 | Voltra 6-in-1 USB-C Hub | 9,800 | 6 months | HDMI, 2 USB-A, SD, PD
+SS-AC-209 | Auralis Tab Stylus | 12,500 | 6 months | For SS-EL-302 only

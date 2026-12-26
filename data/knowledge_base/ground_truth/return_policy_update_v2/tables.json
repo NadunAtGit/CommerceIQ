@@ -1,0 +1,231 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-POL-RET-UPD-001"
+   ],
+   [
+    "document_name",
+    "Return Policy Update Bulletin - Version 2.0"
+   ],
+   [
+    "document_type",
+    "policy_update"
+   ],
+   [
+    "category",
+    "company_policy"
+   ],
+   [
+    "version",
+    "2.0"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2026-02-15"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Customer Experience"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Nadeesha Perera (Policy Lead)"
+   ],
+   [
+    "last_updated",
+    "2026-03-01"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "UPD-T1",
+  "title": "Version 1.0 compared with Version 2.0",
+  "section": "2",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Topic",
+   "Version 1.0 (expired)",
+   "Version 2.0 (current)",
+   "Policy section"
+  ],
+  "rows": [
+   [
+    "Return window",
+    "14 days",
+    "30 days for eligible categories",
+    "RET-002 s2.2"
+   ],
+   [
+    "DOA reporting period",
+    "3 days",
+    "7 days",
+    "RET-002 s4.2"
+   ],
+   [
+    "Restocking fee, electronics (opened)",
+    "15%",
+    "10%",
+    "RET-002 s5"
+   ],
+   [
+    "Restocking fee, appliances (opened)",
+    "15%",
+    "10%",
+    "RET-002 s5"
+   ],
+   [
+    "Restocking fee, clothing",
+    "5%",
+    "0%",
+    "RET-002 s5"
+   ],
+   [
+    "Pickup charge for faulty items",
+    "Charged, credited after confirmation",
+    "Free",
+    "RET-002 s5"
+   ],
+   [
+    "Unboxed televisions",
+    "Not returnable",
+    "Returnable if unused and complete",
+    "RET-002 s2.2"
+   ],
+   [
+    "Card refund time",
+    "14-21 business days",
+    "7-14 business days",
+    "RET-002 s6.1"
+   ],
+   [
+    "Wallet refunds",
+    "Not available",
+    "Within 24 hours",
+    "RET-002 s6.1"
+   ],
+   [
+    "RMA validity",
+    "5 days to send",
+    "7 days to hand over",
+    "RET-002 s3"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "UPD-T3",
+  "title": "What the change means for each category",
+  "section": "6",
+  "pages": [
+   3
+  ],
+  "header": [
+   "Category",
+   "Then and now",
+   "What to tell the customer"
+  ],
+  "rows": [
+   [
+    "Phones, laptops, tablets",
+    "14 days, now 30 days",
+    "Remove all account locks. An opened box returned for change of mind carries a 10% restocking fee."
+   ],
+   [
+    "Televisions",
+    "Unopened only, now unused and complete",
+    "Opening the carton to check the screen no longer blocks a return. Keep the foam inserts."
+   ],
+   [
+    "Earphones and earbuds",
+    "No change",
+    "A broken hygiene seal blocks change-of-mind returns; faults are still covered."
+   ],
+   [
+    "Small appliances",
+    "14 days, now 30 days",
+    "The item must be unused, with every accessory."
+   ],
+   [
+    "Large appliances",
+    "14 days, now 30 days",
+    "Once installed or run, only a fault qualifies."
+   ],
+   [
+    "Clothing",
+    "14 days, now 30 days",
+    "Tags attached and unworn; no restocking fee. Pickup is charged for change of mind."
+   ],
+   [
+    "Accessories",
+    "14 days, now 30 days",
+    "Unused and complete; no restocking fee."
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "UPD-T2",
+  "title": "Bulletin history",
+  "section": "10",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Version",
+   "Date",
+   "Note"
+  ],
+  "rows": [
+   [
+    "2.0",
+    "15 February 2026",
+    "Published ahead of the 1 March 2026 changeover"
+   ],
+   [
+    "2.0",
+    "1 March 2026",
+    "Changes in force"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

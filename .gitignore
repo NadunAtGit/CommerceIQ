@@ -1,0 +1,54 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Generated data (the source knowledge base IS committed)
+data/processed/
+data/cache/
+experiments/**/outputs/
+
+# Local database storage
+qdrant_storage/
+postgres_data/
+redis_data/
+
+# Downloaded models
+models_cache/
+
+# Logs
+logs/
+*.log
+
+# Frontend (Phase 10)
+node_modules/
+frontend/dist/
+
+# Editors and operating system
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

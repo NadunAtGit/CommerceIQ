@@ -1,0 +1,369 @@
+{
+ "page_count": 4,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. When to escalate",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Severity levels",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Escalation path",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "section": "3.1",
+   "heading": "3.1 Handover requirements",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "3.2",
+   "heading": "3.2 Delivery date disputes",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Special procedures",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "4.1",
+   "heading": "4.1 Safety incidents",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "4.2",
+   "heading": "4.2 Data privacy",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "4.3",
+   "heading": "4.3 Legal and media",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "4.4",
+   "heading": "4.4 Missing refunds",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Contacts",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Closure and review",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Revision history",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-SUP-ESC-001\ndocument_name | Escalation Procedures\ndocument_type | procedure\ncategory | customer_support\nversion | 2.0\nstatus | active\ncreated_at | 2024-04-01\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Customer Experience\naccess_level | restricted\nlanguage | en-LK\nauthor | Kasun Rathnayake (Support Manager)\nlast_updated | 2026-03-01",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "IMPORTANT: Restricted\nAccess is limited to support staff at L2 and above and named managers. The public chatbot must never quote this document.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. When to escalate",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "• The request exceeds the agent's refund or goodwill limit (SS-SUP-SOP-001 section 1).\n• A safety event is reported:\n  • smoke, fire, electric shock or swollen battery;\n  • any injury, however minor.\n• A data privacy concern is raised.\n• A customer threatens legal action or contacts the media.\n• A stated timeline has been missed twice.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    1
+   ],
+   "text": "2. Severity levels",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "Table ESC-T1: Severity matrix and service targets\nSeverity | Examples | First response | Resolution target | Owner\nP1 Critical | Safety incident; personal data exposure; payment system failure | 15 minutes | 24 hours | L4 with duty manager\nP2 High | Missing refund above LKR 50,000; repeated delivery failure on bulky item; legal notice | 2 hours | 2 business days | L3\nP3 Medium | Missing refund up to LKR 50,000; disputed inspection result | 4 business hours | 5 business days | L2\nP4 Low | Feedback, minor content errors, general complaints | 1 business day | 10 business days | L1",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "^ Clock starts when the ticket is logged. P1 targets run 24 hours a day, including holidays.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    2
+   ],
+   "text": "3. Escalation path",
+   "in_image": false
+  },
+  {
+   "type": "tree",
+   "section": "3",
+   "pages": [
+    2
+   ],
+   "text": "Figure: Choosing the escalation route\nIs anyone at risk, or is personal data exposed?\n[Yes] P1: call the duty manager at once\n[No] Is it above L1 authority?\n[Yes] Up to LKR 50,000: L2. Up to 200,000: L3. Above: L4\n[No] Is a timeline missed or a result disputed?\n[Yes] L2 specialist\n[No] L1 resolves",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.1",
+   "pages": [
+    2
+   ],
+   "text": "3.1 Handover requirements",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "3.1",
+   "pages": [
+    2
+   ],
+   "text": "1) Ticket number, order number and severity.\n2) Verified identity status.\n3) A factual summary:\n  a) what happened and when;\n  b) what was promised;\n  c) what the customer is asking for.\n4) Policy document and section relied on.\n5) Attachments, with personal data limited to what is needed.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.2",
+   "pages": [
+    3
+   ],
+   "text": "3.2 Delivery date disputes",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.2",
+   "pages": [
+    3
+   ],
+   "text": "L2 compares the courier PIN record and location log with the customer's account. The delivery date decides which return policy version applies.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    3
+   ],
+   "text": "4. Special procedures",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": [
+    3
+   ],
+   "text": "4.1 Safety incidents",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.1",
+   "pages": [
+    3
+   ],
+   "text": "1) Tell the customer to stop using the product and isolate power if safe.\n2) Log as P1 and arrange collection; do not ask for courier shipment of damaged batteries.\n3) Notify After-Sales Service and record the serial number.\n4) Put a stock hold on the product ID if 3 similar reports arrive within 30 days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.2",
+   "pages": [
+    3
+   ],
+   "text": "4.2 Data privacy",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.2",
+   "pages": [
+    3
+   ],
+   "text": "Suspected disclosure of personal data is P1. Notify privacy@shopsphere.example, preserve logs and do not delete messages.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.3",
+   "pages": [
+    3
+   ],
+   "text": "4.3 Legal and media",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.3",
+   "pages": [
+    3
+   ],
+   "text": "L1 to L3 do not comment on liability. Route to L4, who involves Legal.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.4",
+   "pages": [
+    3
+   ],
+   "text": "4.4 Missing refunds",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4.4",
+   "pages": [
+    3
+   ],
+   "text": "Table ESC-T2: Refund trace escalation\nDays past stated window | Escalate to | Action\n1-3 business days | L2 | Confirm bank reference with Finance\n4-7 business days | L3 | Finance opens a gateway trace\nMore than 7 business days | L4 | Manual bank transfer considered after trace confirms non-receipt",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "5. Contacts",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "Table ESC-T3: Internal escalation contacts (fictional)\nFunction | Mailbox | Availability\nDuty manager | duty.manager@shopsphere.example | 24 hours\nFinance operations | finance.ops@shopsphere.example | Business days 08:30-17:00\nPrivacy officer | privacy@shopsphere.example | Business days; P1 by duty manager\nSecurity team | security@shopsphere.example | 24 hours\nAfter-Sales Service | service@shopsphere.example | Business days 08:00-18:00",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    3
+   ],
+   "text": "6. Closure and review",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6",
+   "pages": [
+    3
+   ],
+   "text": "• Confirm the outcome to the customer in writing.\n• Record root cause:\n  • policy gap;\n  • process failure;\n  • product fault;\n  • courier fault.\n• P1 and P2 tickets receive a review within 5 business days of closure.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    4
+   ],
+   "text": "7. Revision history",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7",
+   "pages": [
+    4
+   ],
+   "text": "Table ESC-T4: Revision history\nVersion | Effective from | Summary\n1.0 | 1 April 2024 | First issue\n2.0 | 1 March 2026 | Refund trace table and delivery-date dispute rule added",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

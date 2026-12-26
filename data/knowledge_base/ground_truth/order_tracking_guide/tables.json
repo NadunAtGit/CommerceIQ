@@ -1,0 +1,285 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": null,
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-TRB-TRK-001"
+   ],
+   [
+    "document_name",
+    "Order Tracking Guide"
+   ],
+   [
+    "document_type",
+    "guide"
+   ],
+   [
+    "category",
+    "troubleshooting"
+   ],
+   [
+    "version",
+    "2.0"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2024-06-10"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Logistics Operations"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Ruwan Jayasinghe (Logistics Manager)"
+   ],
+   [
+    "last_updated",
+    "2026-03-01"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "TRK-T1",
+  "title": "Order statuses, meaning and customer action",
+  "section": "3",
+  "pages": null,
+  "header": [
+   "Status",
+   "Meaning",
+   "Usual duration",
+   "What you can do"
+  ],
+  "rows": [
+   [
+    "Placed",
+    "Order received",
+    "Minutes",
+    "Cancel or edit"
+   ],
+   [
+    "Payment Pending",
+    "Awaiting payment or bank verification",
+    "Up to 48 hours",
+    "Upload the transfer slip"
+   ],
+   [
+    "Confirmed",
+    "Payment or COD check passed",
+    "Same day",
+    "Cancel free"
+   ],
+   [
+    "Processing",
+    "Items being picked",
+    "Up to 1 business day",
+    "Cancel free; same-zone address change"
+   ],
+   [
+    "Packed",
+    "Parcel sealed and labelled",
+    "Before the next courier run",
+    "Contact support to attempt cancellation"
+   ],
+   [
+    "Dispatched",
+    "Handed to courier; tracking number issued",
+    "Same day",
+    "Track the parcel"
+   ],
+   [
+    "In Transit",
+    "Moving between hubs",
+    "Zone delivery time",
+    "Wait; keep your phone reachable"
+   ],
+   [
+    "Out for Delivery",
+    "With the courier today",
+    "Same day",
+    "Have the delivery PIN ready"
+   ],
+   [
+    "Delivered",
+    "Handed over and signed",
+    "Final",
+    "Report damage within 48 hours"
+   ],
+   [
+    "Delivery Failed",
+    "Attempt unsuccessful",
+    "Until next business day",
+    "Confirm availability"
+   ],
+   [
+    "Returned to Hub",
+    "Two attempts failed; held at hub",
+    "5 business days",
+    "Arrange redelivery or collection by nominee courier"
+   ],
+   [
+    "Cancelled",
+    "Order stopped",
+    "Final",
+    "Check refund status"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "TRK-T2",
+  "title": "Example tracking history",
+  "section": "4.3",
+  "pages": null,
+  "header": [
+   "Date and time",
+   "Status",
+   "Location or note"
+  ],
+  "rows": [
+   [
+    "2026-11-02 10:14",
+    "Placed",
+    "Online, order SS-ORD-2026-004512 (sample)"
+   ],
+   [
+    "2026-11-02 10:15",
+    "Confirmed",
+    "Card payment received"
+   ],
+   [
+    "2026-11-02 15:40",
+    "Packed",
+    "Colombo warehouse"
+   ],
+   [
+    "2026-11-02 17:05",
+    "Dispatched",
+    "Tracking SSX000045127"
+   ],
+   [
+    "2026-11-03 08:20",
+    "In Transit",
+    "Kandy hub"
+   ],
+   [
+    "2026-11-04 09:05",
+    "Out for Delivery",
+    "Kandy route 3"
+   ],
+   [
+    "2026-11-04 13:47",
+    "Delivered",
+    "PIN verified"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "TRK-T3",
+  "title": "Proof of delivery by order type",
+  "section": "6",
+  "pages": null,
+  "header": [
+   "Order type",
+   "What the courier records"
+  ],
+  "rows": [
+   [
+    "Standard prepaid",
+    "PIN and signature"
+   ],
+   [
+    "Cash on delivery",
+    "PIN, signature and cash receipt number"
+   ],
+   [
+    "Order above LKR 100,000",
+    "PIN, signature and sight of NIC or passport"
+   ],
+   [
+    "Bulky item",
+    "PIN, signature and a note of the carton condition"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "TRK-T4",
+  "title": "Failure reasons shown in tracking",
+  "section": "7",
+  "pages": null,
+  "header": [
+   "Reason shown",
+   "What it means",
+   "What to do"
+  ],
+  "rows": [
+   [
+    "Recipient unavailable",
+    "Nobody could receive the parcel",
+    "Name a nominee and share the PIN"
+   ],
+   [
+    "Phone unreachable",
+    "Courier could not call",
+    "Confirm your number with support"
+   ],
+   [
+    "Address incomplete",
+    "Courier could not locate the address",
+    "Add house number and a landmark"
+   ],
+   [
+    "Refused at door",
+    "Recipient declined the parcel",
+    "Tell support why; damage must be noted"
+   ],
+   [
+    "Cash not ready",
+    "COD amount was not available",
+    "Have the exact amount for the next attempt"
+   ],
+   [
+    "Access restricted",
+    "Security or weather prevented entry",
+    "Arrange access for the next business day"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

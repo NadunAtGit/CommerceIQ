@@ -1,0 +1,122 @@
+Escalation Procedures
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-SUP-ESC-001
+document_name | Escalation Procedures
+document_type | procedure
+category | customer_support
+version | 2.0
+status | active
+created_at | 2024-04-01
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | Customer Experience
+access_level | restricted
+language | en-LK
+author | Kasun Rathnayake (Support Manager)
+last_updated | 2026-03-01
+
+IMPORTANT: Restricted
+Access is limited to support staff at L2 and above and named managers. The public chatbot must never quote this document.
+
+1. When to escalate
+
+• The request exceeds the agent's refund or goodwill limit (SS-SUP-SOP-001 section 1).
+• A safety event is reported:
+  • smoke, fire, electric shock or swollen battery;
+  • any injury, however minor.
+• A data privacy concern is raised.
+• A customer threatens legal action or contacts the media.
+• A stated timeline has been missed twice.
+
+2. Severity levels
+
+Table ESC-T1: Severity matrix and service targets
+Severity | Examples | First response | Resolution target | Owner
+P1 Critical | Safety incident; personal data exposure; payment system failure | 15 minutes | 24 hours | L4 with duty manager
+P2 High | Missing refund above LKR 50,000; repeated delivery failure on bulky item; legal notice | 2 hours | 2 business days | L3
+P3 Medium | Missing refund up to LKR 50,000; disputed inspection result | 4 business hours | 5 business days | L2
+P4 Low | Feedback, minor content errors, general complaints | 1 business day | 10 business days | L1
+
+^ Clock starts when the ticket is logged. P1 targets run 24 hours a day, including holidays.
+
+3. Escalation path
+
+Figure: Choosing the escalation route
+Is anyone at risk, or is personal data exposed?
+[Yes] P1: call the duty manager at once
+[No] Is it above L1 authority?
+[Yes] Up to LKR 50,000: L2. Up to 200,000: L3. Above: L4
+[No] Is a timeline missed or a result disputed?
+[Yes] L2 specialist
+[No] L1 resolves
+
+3.1 Handover requirements
+
+1) Ticket number, order number and severity.
+2) Verified identity status.
+3) A factual summary:
+  a) what happened and when;
+  b) what was promised;
+  c) what the customer is asking for.
+4) Policy document and section relied on.
+5) Attachments, with personal data limited to what is needed.
+
+3.2 Delivery date disputes
+
+L2 compares the courier PIN record and location log with the customer's account. The delivery date decides which return policy version applies.
+
+4. Special procedures
+
+4.1 Safety incidents
+
+1) Tell the customer to stop using the product and isolate power if safe.
+2) Log as P1 and arrange collection; do not ask for courier shipment of damaged batteries.
+3) Notify After-Sales Service and record the serial number.
+4) Put a stock hold on the product ID if 3 similar reports arrive within 30 days.
+
+4.2 Data privacy
+
+Suspected disclosure of personal data is P1. Notify privacy@shopsphere.example, preserve logs and do not delete messages.
+
+4.3 Legal and media
+
+L1 to L3 do not comment on liability. Route to L4, who involves Legal.
+
+4.4 Missing refunds
+
+Table ESC-T2: Refund trace escalation
+Days past stated window | Escalate to | Action
+1-3 business days | L2 | Confirm bank reference with Finance
+4-7 business days | L3 | Finance opens a gateway trace
+More than 7 business days | L4 | Manual bank transfer considered after trace confirms non-receipt
+
+5. Contacts
+
+Table ESC-T3: Internal escalation contacts (fictional)
+Function | Mailbox | Availability
+Duty manager | duty.manager@shopsphere.example | 24 hours
+Finance operations | finance.ops@shopsphere.example | Business days 08:30-17:00
+Privacy officer | privacy@shopsphere.example | Business days; P1 by duty manager
+Security team | security@shopsphere.example | 24 hours
+After-Sales Service | service@shopsphere.example | Business days 08:00-18:00
+
+6. Closure and review
+
+• Confirm the outcome to the customer in writing.
+• Record root cause:
+  • policy gap;
+  • process failure;
+  • product fault;
+  • courier fault.
+• P1 and P2 tickets receive a review within 5 business days of closure.
+
+7. Revision history
+
+Table ESC-T4: Revision history
+Version | Effective from | Summary
+1.0 | 1 April 2024 | First issue
+2.0 | 1 March 2026 | Refund trace table and delivery-date dispute rule added

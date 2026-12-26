@@ -1,0 +1,146 @@
+Return Policy (Legacy)
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-POL-RET-001
+document_name | Return Policy (Legacy)
+document_type | policy
+category | legacy
+version | 1.0
+status | expired
+created_at | 2023-11-28
+effective_from | 2024-01-01
+effective_until | 2026-02-28
+department | Customer Experience
+access_level | public
+language | en-LK
+author | Nadeesha Perera (Policy Lead)
+last_updated | 2026-02-28
+
+WARNING: Expired document
+This is Version 1.0 of the return policy. It expired on 28 February 2026 and was replaced by SS-POL-RET-002 (Version 2.0). Do not use it to answer current customer questions. It is retained for audit and for testing version-aware retrieval.
+
+1. Purpose and scope
+
+This policy, effective 1 January 2024 to 28 February 2026, governed returns of goods delivered by ShopSphere during that period.
+
+2. Eligibility
+
+2.1 Return window
+
+Customers may return eligible items within 14 calendar days of delivery. The window for clothing is also 14 days.
+
+2.2 Conditions
+
+• Unused, with original packaging.
+• Invoice printed or emailed.
+• Box seal intact for phones and laptops.
+
+2.3 Exceptions
+
+• Personal care products.
+• Digital products.
+• Innerwear and socks.
+• Earphones, opened.
+• Televisions once unboxed.
+
+3. Faulty items
+
+A fault must be reported within 3 calendar days of delivery to qualify for replacement. After 3 days the item goes to warranty service.
+
+4. Fees
+
+Table LEG-T1: Version 1.0 fees (expired)
+Return reason | Restocking fee
+Change of mind: electronics | 15%
+Change of mind: appliances | 15%
+Change of mind: clothing | 5%
+Faulty item | 0%
+
+Return pickup is charged to the customer in all cases, including faulty items; the amount is credited back if the fault is confirmed.
+
+5. Refunds
+
+Table LEG-T2: Version 1.0 refund times (expired)
+Payment method | Time
+Card | 14-21 business days
+Bank transfer | 7 business days
+Cash on delivery | 10 business days
+Instalments | 30 business days
+
+Refunds to a ShopSphere Wallet were not available under this version.
+
+6. How to return
+
+1) Email support@shopsphere.example with the order number.
+2) Wait for written approval, normally within 3 business days.
+3) Send the parcel at your own cost to the Returns Centre within 5 days.
+
+7. Category rules under Version 1.0
+
+Table LEG-T4: Version 1.0 category rules (expired)
+Category | Window | Condition required | Outcome
+Phones and laptops | 14 days | Seal intact; a broken seal meant no change-of-mind return | Refund less 15%
+Televisions | 14 days | Box unopened | Refund less 15%
+Audio and wearables | 14 days | Unused; earphones unopened | Refund less 15%
+Small appliances | 14 days | Unused, all packaging | Refund less 15%
+Large appliances | 14 days | Not installed, carton unopened | Refund less 15%
+Clothing | 14 days | Tags attached, unworn | Refund less 5%
+Accessories | 14 days | Unused | Refund in full
+Personal care | None | — | Not eligible
+
+8. Exchanges and missing parts
+
+An exchange under Version 1.0 was handled as a return followed by a new order at the price on the day of the new order. No direct swap was offered for change of mind.
+
+8.1 Missing items
+
+• Missing accessories: the list price was deducted from the refund.
+• Missing original box: the return was refused.
+• Missing invoice: the order number was accepted instead.
+
+8.2 Condition checks
+
+1) Returns staff checked the seal and serial number.
+2) Inspection took up to 7 business days.
+3) Rejected items were held for 14 days and could be collected from the Returns Centre.
+4) Uncollected items were sent back at the customer's cost.
+
+9. Responsibilities under Version 1.0
+
+Table LEG-T5: Roles (expired)
+Role | Responsibility
+Customer | Pay return shipping, pack the item and keep proof of posting
+Support agent | Send written approval within 3 business days
+Returns Centre | Inspect within 7 business days and record the result
+Finance | Release approved refunds in the weekly refund run on Thursdays
+
+10. Disputes
+
+A customer who disagreed with an inspection result could ask once for a second review by writing to support@shopsphere.example within 7 calendar days of the decision. The second review was final under this version.
+
+11. Worked examples under Version 1.0 (historical)
+
+Table LEG-T6: Historical examples (expired terms)
+Situation | Outcome under Version 1.0 | Current policy instead
+Opened phone priced LKR 79,900 returned on day 10 | 15% fee of LKR 11,985 deducted; customer paid return pickup | 10% under SS-POL-RET-002
+Unused jacket returned on day 20 | Refused: outside 14 days | Accepted within 30 days
+Faulty kettle reported on day 5 | Warranty service only: outside the 3-day replacement window | DOA within 7 days
+Card refund approved | Reached the card in 14-21 business days | 7-14 business days
+
+11.1 Orders still open at changeover
+
+Requests submitted on or before 28 February 2026 for deliveries made before 1 March 2026 were completed under Version 1.0 terms. All 14-day windows for those deliveries have closed, so no new request can be raised under this version.
+
+11.2 Retention
+
+This document is retained for seven years for audit. It must be indexed with status "expired" and excluded from default retrieval.
+
+12. Document history
+
+Table LEG-T3: Status history
+Date | Status | Note
+1 January 2024 | Active | Version 1.0 issued
+28 February 2026 | Expired | Superseded by SS-POL-RET-002

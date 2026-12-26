@@ -1,0 +1,18 @@
+{
+ "document_id": "SS-POL-RET-002",
+ "document_name": "Return and Refund Policy",
+ "document_type": "policy",
+ "category": "company_policy",
+ "version": "2.0",
+ "status": "active",
+ "created_at": "2026-01-20",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Customer Experience",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Nadeesha Perera (Policy Lead)",
+ "last_updated": "2026-02-12",
+ "derived_from": "policies/return_refund_policy_v2.pdf",
+ "content": "image only, no text layer"
+}

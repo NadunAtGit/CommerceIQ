@@ -1,0 +1,104 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. Summary",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. What changed",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3",
+  "heading": "3. Which version applies",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. What has not changed",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5",
+  "heading": "5. Questions customers ask",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Can I still use 14 days as my limit?",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Does the 30-day window include innerwear?",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.3",
+  "heading": "5.3 I paid cash on delivery. Can the refund go to my Wallet?",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Category-by-category guide under Version 2.0",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7",
+  "heading": "7. Worked scenarios",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7.1",
+  "heading": "7.1 Opened blender, change of mind",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.2",
+  "heading": "7.2 Faulty kettle on day 5",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.3",
+  "heading": "7.3 Late request",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "8",
+  "heading": "8. Exception approvals",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "9",
+  "heading": "9. Frequently misread points",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "10",
+  "heading": "10. Revision",
+  "level": 1,
+  "parent": null
+ }
+]

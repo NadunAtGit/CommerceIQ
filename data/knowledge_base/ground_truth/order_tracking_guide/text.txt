@@ -1,0 +1,130 @@
+Order Tracking Guide
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-TRB-TRK-001
+document_name | Order Tracking Guide
+document_type | guide
+category | troubleshooting
+version | 2.0
+status | active
+created_at | 2024-06-10
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | Logistics Operations
+access_level | public
+language | en-LK
+author | Ruwan Jayasinghe (Logistics Manager)
+last_updated | 2026-03-01
+
+1. Finding your order
+
+Every order has an order number (SS-ORD-YYYY-NNNNNN). Once dispatched it also has a tracking number made of SSX followed by 9 digits. Track in My Orders, through the link in the dispatch SMS, or by calling +94 11 000 4567.
+
+1.1 What you need
+
+• Order number or tracking number.
+• The mobile number or email used on the order.
+  • Support verifies identity before reading out an address.
+
+2. Order status lifecycle
+
+Figure: Normal order lifecycle
+Placed
+Payment or COD check successful? -> otherwise: Payment Pending, then Cancelled after 48 hours
+Confirmed
+Processing
+Packed
+Dispatched
+In Transit
+Delivered on attempt? -> otherwise: Delivery Failed, then Returned to Hub
+Delivered
+
+3. Status meanings
+
+Table TRK-T1: Order statuses, meaning and customer action
+Status | Meaning | Usual duration | What you can do
+Placed | Order received | Minutes | Cancel or edit
+Payment Pending | Awaiting payment or bank verification | Up to 48 hours | Upload the transfer slip
+Confirmed | Payment or COD check passed | Same day | Cancel free
+Processing | Items being picked | Up to 1 business day | Cancel free; same-zone address change
+Packed | Parcel sealed and labelled | Before the next courier run | Contact support to attempt cancellation
+Dispatched | Handed to courier; tracking number issued | Same day | Track the parcel
+In Transit | Moving between hubs | Zone delivery time | Wait; keep your phone reachable
+Out for Delivery | With the courier today | Same day | Have the delivery PIN ready
+Delivered | Handed over and signed | Final | Report damage within 48 hours
+Delivery Failed | Attempt unsuccessful | Until next business day | Confirm availability
+Returned to Hub | Two attempts failed; held at hub | 5 business days | Arrange redelivery or collection by nominee courier
+Cancelled | Order stopped | Final | Check refund status
+
+4. Tracking problems
+
+4.1 No movement
+
+1) Compare with the zone delivery time in SS-LOG-RAT-001.
+2) If there has been no tracking update for 5 business days, ask for a lost-parcel investigation.
+  a) The investigation takes up to 7 business days.
+  b) A confirmed loss gives a replacement or full refund.
+
+4.2 Marked Delivered but not received
+
+1) Check with household members, security desk or neighbours.
+2) Report within 48 hours of the Delivered time.
+3) Support requests the courier's PIN record and location log; the result is given within 3 business days.
+
+4.3 Split shipments
+
+An order with bulky and small items may arrive as two parcels with separate tracking numbers. The order shows Delivered only when all parcels are delivered.
+
+Table TRK-T2: Example tracking history
+Date and time | Status | Location or note
+2026-11-02 10:14 | Placed | Online, order SS-ORD-2026-004512 (sample)
+2026-11-02 10:15 | Confirmed | Card payment received
+2026-11-02 15:40 | Packed | Colombo warehouse
+2026-11-02 17:05 | Dispatched | Tracking SSX000045127
+2026-11-03 08:20 | In Transit | Kandy hub
+2026-11-04 09:05 | Out for Delivery | Kandy route 3
+2026-11-04 13:47 | Delivered | PIN verified
+
+NOTE: Sample data
+The history above is invented for illustration and belongs to no real customer.
+
+6. Delivery PIN and proof of delivery
+
+The 4-digit delivery PIN is sent by SMS on the morning the parcel goes Out for Delivery. It is valid for that attempt only; a second attempt issues a new PIN.
+
+Table TRK-T3: Proof of delivery by order type
+Order type | What the courier records
+Standard prepaid | PIN and signature
+Cash on delivery | PIN, signature and cash receipt number
+Order above LKR 100,000 | PIN, signature and sight of NIC or passport
+Bulky item | PIN, signature and a note of the carton condition
+
+7. Delivery Failed: reasons and fixes
+
+Table TRK-T4: Failure reasons shown in tracking
+Reason shown | What it means | What to do
+Recipient unavailable | Nobody could receive the parcel | Name a nominee and share the PIN
+Phone unreachable | Courier could not call | Confirm your number with support
+Address incomplete | Courier could not locate the address | Add house number and a landmark
+Refused at door | Recipient declined the parcel | Tell support why; damage must be noted
+Cash not ready | COD amount was not available | Have the exact amount for the next attempt
+Access restricted | Security or weather prevented entry | Arrange access for the next business day
+
+7.1 Redelivery
+
+1) The second attempt is made automatically on the next business day.
+2) After two failures the parcel waits at the hub for 5 business days.
+3) Once returned to the warehouse, redelivery is charged at the standard rate for the zone and weight.
+
+8. Notifications
+
+You receive an SMS and email at Confirmed, Dispatched, Out for Delivery and Delivered. ShopSphere messages never ask you to pay a fee through a link to release a parcel.
+
+9. Related documents
+
+• Delivery rules: SS-POL-SHP-001.
+• Rates and zones: SS-LOG-RAT-001.
+• Returns after delivery: SS-POL-RET-002.

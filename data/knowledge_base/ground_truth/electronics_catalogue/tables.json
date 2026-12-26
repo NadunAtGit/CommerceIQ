@@ -1,0 +1,1342 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-PRD-ELC-001"
+   ],
+   [
+    "document_name",
+    "Electronics Product Catalogue"
+   ],
+   [
+    "document_type",
+    "catalogue"
+   ],
+   [
+    "category",
+    "product_documentation"
+   ],
+   [
+    "version",
+    "2026.4"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2025-01-10"
+   ],
+   [
+    "effective_from",
+    "2026-10-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Merchandising"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Dinithi Silva (Category Manager)"
+   ],
+   [
+    "last_updated",
+    "2026-09-28"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "ELC-INDEX",
+  "title": "Electronics master index",
+  "section": "2",
+  "pages": [
+   2,
+   3
+  ],
+  "header": [
+   "Product ID",
+   "Product",
+   "Price (LKR)",
+   "Warranty (months)",
+   "Weight (kg)",
+   "Key specifications",
+   "Component cover"
+  ],
+  "rows": [
+   [
+    "SS-EL-101",
+    "Novex Pulse A3 Smartphone",
+    "42,900",
+    "12",
+    "0.4",
+    "Display: 6.5 in LCD, 90 Hz; Memory / storage: 4 GB / 128 GB; Battery: 5,000 mAh; Charging: 18 W USB-C; Camera: 50 MP dual",
+    "—"
+   ],
+   [
+    "SS-EL-102",
+    "Novex Pulse S5 Smartphone",
+    "79,900",
+    "12",
+    "0.4",
+    "Display: 6.6 in AMOLED, 120 Hz; Memory / storage: 8 GB / 256 GB; Battery: 5,000 mAh; Charging: 33 W USB-C; Camera: 64 MP triple",
+    "—"
+   ],
+   [
+    "SS-EL-103",
+    "Novex Pulse X9 Smartphone",
+    "189,900",
+    "12",
+    "0.5",
+    "Display: 6.7 in LTPO AMOLED, 1-120 Hz; Memory / storage: 12 GB / 512 GB; Battery: 5,200 mAh; Charging: 67 W wired, 30 W wireless; Camera: 50 MP triple with 3x zoom",
+    "—"
+   ],
+   [
+    "SS-EL-104",
+    "Auralis Note 4 Smartphone",
+    "56,500",
+    "12",
+    "0.4",
+    "Display: 6.7 in IPS, 90 Hz; Memory / storage: 6 GB / 128 GB; Battery: 6,000 mAh; Charging: 18 W USB-C; Camera: 48 MP dual",
+    "—"
+   ],
+   [
+    "SS-EL-201",
+    "Voltra LiteBook 14",
+    "159,000",
+    "24",
+    "1.9",
+    "Display: 14 in 1920x1080 IPS; Processor: 6-core mobile; Memory / storage: 8 GB / 512 GB SSD; Battery: 45 Wh; Ports: 2 USB-C, 2 USB-A, HDMI",
+    "—"
+   ],
+   [
+    "SS-EL-202",
+    "Voltra ProBook 15",
+    "289,000",
+    "24",
+    "2.6",
+    "Display: 15.6 in 2560x1440 IPS; Processor: 10-core performance; Memory / storage: 16 GB / 1 TB SSD; Battery: 70 Wh; Ports: 1 Thunderbolt, 1 USB-C, 2 USB-A, HDMI, SD",
+    "—"
+   ],
+   [
+    "SS-EL-203",
+    "Voltra Air 13",
+    "225,000",
+    "24",
+    "1.6",
+    "Display: 13.3 in 1920x1200 IPS; Processor: 8-core low power; Memory / storage: 16 GB / 512 GB SSD; Battery: 55 Wh; Ports: 2 USB-C",
+    "—"
+   ],
+   [
+    "SS-EL-301",
+    "Auralis Tab 10",
+    "64,900",
+    "12",
+    "0.8",
+    "Display: 10.4 in IPS; Memory / storage: 4 GB / 64 GB; Battery: 7,000 mAh; Charging: 15 W USB-C; Camera: 8 MP",
+    "—"
+   ],
+   [
+    "SS-EL-302",
+    "Auralis Tab 11 Pro",
+    "134,900",
+    "12",
+    "0.8",
+    "Display: 11 in AMOLED, 120 Hz; Memory / storage: 8 GB / 256 GB; Battery: 8,600 mAh; Charging: 45 W USB-C; Camera: 13 MP",
+    "—"
+   ],
+   [
+    "SS-EL-401",
+    "Voltra Vision 43 Smart TV",
+    "94,900",
+    "24",
+    "11",
+    "Screen: 43 in; Resolution: 1920x1080; Panel: LED; Refresh rate: 60 Hz; HDMI ports: 2",
+    "—"
+   ],
+   [
+    "SS-EL-402",
+    "Voltra Vision 55 4K Smart TV",
+    "184,900",
+    "24",
+    "19",
+    "Screen: 55 in; Resolution: 3840x2160; Panel: LED, HDR10; Refresh rate: 60 Hz; HDMI ports: 3",
+    "—"
+   ],
+   [
+    "SS-EL-403",
+    "Voltra Vision 65 QLED TV",
+    "329,900",
+    "24",
+    "34",
+    "Screen: 65 in; Resolution: 3840x2160; Panel: QLED, HDR10+; Refresh rate: 120 Hz; HDMI ports: 4",
+    "—"
+   ],
+   [
+    "SS-EL-501",
+    "Auralis Buds Lite",
+    "8,900",
+    "12",
+    "0.1",
+    "Type: In-ear wireless; Noise cancelling: No; Battery: 5 h + 15 h case; Charging: USB-C; Water resistance: IPX4",
+    "—"
+   ],
+   [
+    "SS-EL-502",
+    "Auralis Buds ANC",
+    "24,900",
+    "12",
+    "0.1",
+    "Type: In-ear wireless; Noise cancelling: Active; Battery: 7 h + 21 h case; Charging: USB-C and wireless; Water resistance: IP54",
+    "—"
+   ],
+   [
+    "SS-EL-503",
+    "Auralis Studio Headphones",
+    "38,900",
+    "12",
+    "0.6",
+    "Type: Over-ear wireless; Noise cancelling: Active; Battery: 35 h; Charging: USB-C; Water resistance: Not rated",
+    "—"
+   ],
+   [
+    "SS-EL-601",
+    "Novex Fit Band 2",
+    "9,900",
+    "12",
+    "0.1",
+    "Display: 1.47 in AMOLED; Battery life: 14 days; GPS: No; Heart rate: Yes; Water resistance: 5 ATM",
+    "—"
+   ],
+   [
+    "SS-EL-602",
+    "Novex Watch GT",
+    "34,900",
+    "12",
+    "0.2",
+    "Display: 1.43 in AMOLED; Battery life: 7 days; GPS: Yes; Heart rate: Yes; Water resistance: 5 ATM",
+    "—"
+   ],
+   [
+    "SS-EL-701",
+    "Voltra PowerCore 20000",
+    "7,500",
+    "6",
+    "0.5",
+    "Capacity: 20,000 mAh; Output: 22.5 W max; Input: USB-C 18 W; Ports: 1 USB-C, 2 USB-A; Recharge time: About 6 h",
+    "—"
+   ],
+   [
+    "SS-EL-801",
+    "Voltra HomeLink AX Router",
+    "18,900",
+    "24",
+    "0.9",
+    "Wi-Fi standard: Wi-Fi 6; Speed class: AX1800; LAN ports: 4 gigabit; WAN: 1 gigabit; Antennas: 4 external",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": [
+   "Prices include applicable taxes and exclude delivery. \"—\" means no separate component cover."
+  ]
+ },
+ {
+  "table_id": "SS-EL-101",
+  "title": "Novex Pulse A3 Smartphone: specifications",
+  "section": "3.1",
+  "pages": [
+   3
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-101",
+    "Battery",
+    "5,000 mAh"
+   ],
+   [
+    "Price",
+    "LKR 42,900",
+    "Charging",
+    "18 W USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Camera",
+    "50 MP dual"
+   ],
+   [
+    "Shipping weight",
+    "0.4 kg",
+    "Water resistance",
+    "Not rated"
+   ],
+   [
+    "Display",
+    "6.5 in LCD, 90 Hz",
+    "5G",
+    "No"
+   ],
+   [
+    "Memory / storage",
+    "4 GB / 128 GB",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-102",
+  "title": "Novex Pulse S5 Smartphone: specifications",
+  "section": "3.2",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-102",
+    "Battery",
+    "5,000 mAh"
+   ],
+   [
+    "Price",
+    "LKR 79,900",
+    "Charging",
+    "33 W USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Camera",
+    "64 MP triple"
+   ],
+   [
+    "Shipping weight",
+    "0.4 kg",
+    "Water resistance",
+    "IP54"
+   ],
+   [
+    "Display",
+    "6.6 in AMOLED, 120 Hz",
+    "5G",
+    "Yes"
+   ],
+   [
+    "Memory / storage",
+    "8 GB / 256 GB",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-103",
+  "title": "Novex Pulse X9 Smartphone: specifications",
+  "section": "3.3",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-103",
+    "Battery",
+    "5,200 mAh"
+   ],
+   [
+    "Price",
+    "LKR 189,900",
+    "Charging",
+    "67 W wired, 30 W wireless"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Camera",
+    "50 MP triple with 3x zoom"
+   ],
+   [
+    "Shipping weight",
+    "0.5 kg",
+    "Water resistance",
+    "IP68"
+   ],
+   [
+    "Display",
+    "6.7 in LTPO AMOLED, 1-120 Hz",
+    "5G",
+    "Yes"
+   ],
+   [
+    "Memory / storage",
+    "12 GB / 512 GB",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-104",
+  "title": "Auralis Note 4 Smartphone: specifications",
+  "section": "3.4",
+  "pages": [
+   5
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-104",
+    "Battery",
+    "6,000 mAh"
+   ],
+   [
+    "Price",
+    "LKR 56,500",
+    "Charging",
+    "18 W USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Camera",
+    "48 MP dual"
+   ],
+   [
+    "Shipping weight",
+    "0.4 kg",
+    "Water resistance",
+    "Not rated"
+   ],
+   [
+    "Display",
+    "6.7 in IPS, 90 Hz",
+    "5G",
+    "No"
+   ],
+   [
+    "Memory / storage",
+    "6 GB / 128 GB",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-201",
+  "title": "Voltra LiteBook 14: specifications",
+  "section": "4.1",
+  "pages": [
+   5
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-201",
+    "Memory / storage",
+    "8 GB / 512 GB SSD"
+   ],
+   [
+    "Price",
+    "LKR 159,000",
+    "Battery",
+    "45 Wh"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "Ports",
+    "2 USB-C, 2 USB-A, HDMI"
+   ],
+   [
+    "Shipping weight",
+    "1.9 kg",
+    "Weight",
+    "1.45 kg"
+   ],
+   [
+    "Display",
+    "14 in 1920x1080 IPS",
+    "Operating system",
+    "Included"
+   ],
+   [
+    "Processor",
+    "6-core mobile",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-202",
+  "title": "Voltra ProBook 15: specifications",
+  "section": "4.2",
+  "pages": [
+   6
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-202",
+    "Memory / storage",
+    "16 GB / 1 TB SSD"
+   ],
+   [
+    "Price",
+    "LKR 289,000",
+    "Battery",
+    "70 Wh"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "Ports",
+    "1 Thunderbolt, 1 USB-C, 2 USB-A, HDMI, SD"
+   ],
+   [
+    "Shipping weight",
+    "2.6 kg",
+    "Weight",
+    "1.95 kg"
+   ],
+   [
+    "Display",
+    "15.6 in 2560x1440 IPS",
+    "Operating system",
+    "Included"
+   ],
+   [
+    "Processor",
+    "10-core performance",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-203",
+  "title": "Voltra Air 13: specifications",
+  "section": "4.3",
+  "pages": [
+   6
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-203",
+    "Memory / storage",
+    "16 GB / 512 GB SSD"
+   ],
+   [
+    "Price",
+    "LKR 225,000",
+    "Battery",
+    "55 Wh"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "Ports",
+    "2 USB-C"
+   ],
+   [
+    "Shipping weight",
+    "1.6 kg",
+    "Weight",
+    "1.10 kg"
+   ],
+   [
+    "Display",
+    "13.3 in 1920x1200 IPS",
+    "Operating system",
+    "Included"
+   ],
+   [
+    "Processor",
+    "8-core low power",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-301",
+  "title": "Auralis Tab 10: specifications",
+  "section": "5.1",
+  "pages": [
+   7
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-301",
+    "Battery",
+    "7,000 mAh"
+   ],
+   [
+    "Price",
+    "LKR 64,900",
+    "Charging",
+    "15 W USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Camera",
+    "8 MP"
+   ],
+   [
+    "Shipping weight",
+    "0.8 kg",
+    "Connectivity",
+    "Wi-Fi only"
+   ],
+   [
+    "Display",
+    "10.4 in IPS",
+    "Stylus",
+    "Not supported"
+   ],
+   [
+    "Memory / storage",
+    "4 GB / 64 GB",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-302",
+  "title": "Auralis Tab 11 Pro: specifications",
+  "section": "5.2",
+  "pages": [
+   7
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-302",
+    "Battery",
+    "8,600 mAh"
+   ],
+   [
+    "Price",
+    "LKR 134,900",
+    "Charging",
+    "45 W USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Camera",
+    "13 MP"
+   ],
+   [
+    "Shipping weight",
+    "0.8 kg",
+    "Connectivity",
+    "Wi-Fi and LTE"
+   ],
+   [
+    "Display",
+    "11 in AMOLED, 120 Hz",
+    "Stylus",
+    "Supported, sold separately"
+   ],
+   [
+    "Memory / storage",
+    "8 GB / 256 GB",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-401",
+  "title": "Voltra Vision 43 Smart TV: specifications",
+  "section": "6.1",
+  "pages": [
+   7
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-401",
+    "Panel",
+    "LED"
+   ],
+   [
+    "Price",
+    "LKR 94,900",
+    "Refresh rate",
+    "60 Hz"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "HDMI ports",
+    "2"
+   ],
+   [
+    "Shipping weight",
+    "11 kg",
+    "Speakers",
+    "16 W"
+   ],
+   [
+    "Screen",
+    "43 in",
+    "Wall mount",
+    "Not included"
+   ],
+   [
+    "Resolution",
+    "1920x1080",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-402",
+  "title": "Voltra Vision 55 4K Smart TV: specifications",
+  "section": "6.2",
+  "pages": [
+   8
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-402",
+    "Panel",
+    "LED, HDR10"
+   ],
+   [
+    "Price",
+    "LKR 184,900",
+    "Refresh rate",
+    "60 Hz"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "HDMI ports",
+    "3"
+   ],
+   [
+    "Shipping weight",
+    "19 kg",
+    "Speakers",
+    "20 W"
+   ],
+   [
+    "Screen",
+    "55 in",
+    "Wall mount",
+    "Not included"
+   ],
+   [
+    "Resolution",
+    "3840x2160",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-403",
+  "title": "Voltra Vision 65 QLED TV: specifications",
+  "section": "6.3",
+  "pages": [
+   8
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-403",
+    "Panel",
+    "QLED, HDR10+"
+   ],
+   [
+    "Price",
+    "LKR 329,900",
+    "Refresh rate",
+    "120 Hz"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "HDMI ports",
+    "4"
+   ],
+   [
+    "Shipping weight",
+    "34 kg",
+    "Speakers",
+    "40 W"
+   ],
+   [
+    "Screen",
+    "65 in",
+    "Wall mount",
+    "Included"
+   ],
+   [
+    "Resolution",
+    "3840x2160",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-501",
+  "title": "Auralis Buds Lite: specifications",
+  "section": "7.1",
+  "pages": [
+   9
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-501",
+    "Battery",
+    "5 h + 15 h case"
+   ],
+   [
+    "Price",
+    "LKR 8,900",
+    "Charging",
+    "USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Water resistance",
+    "IPX4"
+   ],
+   [
+    "Shipping weight",
+    "0.1 kg",
+    "Microphones",
+    "2"
+   ],
+   [
+    "Type",
+    "In-ear wireless",
+    "App support",
+    "No"
+   ],
+   [
+    "Noise cancelling",
+    "No",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-502",
+  "title": "Auralis Buds ANC: specifications",
+  "section": "7.2",
+  "pages": [
+   9
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-502",
+    "Battery",
+    "7 h + 21 h case"
+   ],
+   [
+    "Price",
+    "LKR 24,900",
+    "Charging",
+    "USB-C and wireless"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Water resistance",
+    "IP54"
+   ],
+   [
+    "Shipping weight",
+    "0.1 kg",
+    "Microphones",
+    "6"
+   ],
+   [
+    "Type",
+    "In-ear wireless",
+    "App support",
+    "Yes"
+   ],
+   [
+    "Noise cancelling",
+    "Active",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-503",
+  "title": "Auralis Studio Headphones: specifications",
+  "section": "7.3",
+  "pages": [
+   10
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-503",
+    "Battery",
+    "35 h"
+   ],
+   [
+    "Price",
+    "LKR 38,900",
+    "Charging",
+    "USB-C"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Water resistance",
+    "Not rated"
+   ],
+   [
+    "Shipping weight",
+    "0.6 kg",
+    "Microphones",
+    "4"
+   ],
+   [
+    "Type",
+    "Over-ear wireless",
+    "App support",
+    "Yes"
+   ],
+   [
+    "Noise cancelling",
+    "Active",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-601",
+  "title": "Novex Fit Band 2: specifications",
+  "section": "8.1",
+  "pages": [
+   10
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-601",
+    "GPS",
+    "No"
+   ],
+   [
+    "Price",
+    "LKR 9,900",
+    "Heart rate",
+    "Yes"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Water resistance",
+    "5 ATM"
+   ],
+   [
+    "Shipping weight",
+    "0.1 kg",
+    "Calls",
+    "No"
+   ],
+   [
+    "Display",
+    "1.47 in AMOLED",
+    "Strap",
+    "Silicone, 18 mm"
+   ],
+   [
+    "Battery life",
+    "14 days",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-602",
+  "title": "Novex Watch GT: specifications",
+  "section": "8.2",
+  "pages": [
+   10
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-602",
+    "GPS",
+    "Yes"
+   ],
+   [
+    "Price",
+    "LKR 34,900",
+    "Heart rate",
+    "Yes"
+   ],
+   [
+    "Warranty",
+    "12 months",
+    "Water resistance",
+    "5 ATM"
+   ],
+   [
+    "Shipping weight",
+    "0.2 kg",
+    "Calls",
+    "Bluetooth calling"
+   ],
+   [
+    "Display",
+    "1.43 in AMOLED",
+    "Strap",
+    "22 mm, replaceable"
+   ],
+   [
+    "Battery life",
+    "7 days",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-701",
+  "title": "Voltra PowerCore 20000: specifications",
+  "section": "9.1",
+  "pages": [
+   11
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-701",
+    "Input",
+    "USB-C 18 W"
+   ],
+   [
+    "Price",
+    "LKR 7,500",
+    "Ports",
+    "1 USB-C, 2 USB-A"
+   ],
+   [
+    "Warranty",
+    "6 months",
+    "Recharge time",
+    "About 6 h"
+   ],
+   [
+    "Shipping weight",
+    "0.5 kg",
+    "Display",
+    "LED dots"
+   ],
+   [
+    "Capacity",
+    "20,000 mAh",
+    "Airline",
+    "Carry-on only"
+   ],
+   [
+    "Output",
+    "22.5 W max",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SS-EL-801",
+  "title": "Voltra HomeLink AX Router: specifications",
+  "section": "9.2",
+  "pages": [
+   11
+  ],
+  "header": [
+   "Specification",
+   "Value",
+   "Specification",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Product ID",
+    "SS-EL-801",
+    "LAN ports",
+    "4 gigabit"
+   ],
+   [
+    "Price",
+    "LKR 18,900",
+    "WAN",
+    "1 gigabit"
+   ],
+   [
+    "Warranty",
+    "24 months",
+    "Antennas",
+    "4 external"
+   ],
+   [
+    "Shipping weight",
+    "0.9 kg",
+    "Mesh",
+    "Supported"
+   ],
+   [
+    "Wi-Fi standard",
+    "Wi-Fi 6",
+    "USB port",
+    "None"
+   ],
+   [
+    "Speed class",
+    "AX1800",
+    "—",
+    "—"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "ELC-ACC",
+  "title": "Accessories for electronics",
+  "section": "10",
+  "pages": [
+   11
+  ],
+  "header": [
+   "Product ID",
+   "Accessory",
+   "Price (LKR)",
+   "Warranty",
+   "Compatibility"
+  ],
+  "rows": [
+   [
+    "SS-AC-201",
+    "Voltra Braided USB-C Cable 1 m",
+    "1,200",
+    "6 months",
+    "100 W rated"
+   ],
+   [
+    "SS-AC-204",
+    "Novex 67 W Fast Charger",
+    "6,900",
+    "6 months",
+    "USB-C"
+   ],
+   [
+    "SS-AC-207",
+    "Voltra 6-in-1 USB-C Hub",
+    "9,800",
+    "6 months",
+    "HDMI, 2 USB-A, SD, PD"
+   ],
+   [
+    "SS-AC-209",
+    "Auralis Tab Stylus",
+    "12,500",
+    "6 months",
+    "For SS-EL-302 only"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

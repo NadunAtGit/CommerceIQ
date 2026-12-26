@@ -1,0 +1,1103 @@
+{
+ "page_count": 11,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. How to use this catalogue",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Master price and specification index",
+   "pages": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Refrigerators",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "3.1",
+   "heading": "3.1 Kelvra CoolMax 190 Single-Door Refrigerator (SS-HA-101)",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "3.2",
+   "heading": "3.2 Kelvra FrostFree 300 Double-Door Refrigerator (SS-HA-102)",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "3.3",
+   "heading": "3.3 Homestra Grand 520 Side-by-Side Refrigerator (SS-HA-103)",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Washing machines",
+   "pages": [
+    5,
+    6
+   ]
+  },
+  {
+   "section": "4.1",
+   "heading": "4.1 Kelvra SpinPro 7 kg Top-Load Washer (SS-HA-201)",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "4.2",
+   "heading": "4.2 Homestra AquaSmart 8 kg Front-Load Washer (SS-HA-202)",
+   "pages": [
+    5,
+    6
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Air conditioners",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "5.1",
+   "heading": "5.1 Kelvra BreezeCool 12000 BTU Inverter AC (SS-HA-301)",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "5.2",
+   "heading": "5.2 Kelvra BreezeCool 18000 BTU Inverter AC (SS-HA-302)",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Microwave ovens",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "section": "6.1",
+   "heading": "6.1 Homestra QuickHeat 20 L Microwave (SS-HA-401)",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "6.2",
+   "heading": "6.2 Homestra ChefWave 28 L Convection Microwave (SS-HA-402)",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Kitchen appliances",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "section": "7.1",
+   "heading": "7.1 Kelvra RiceMate 1.8 L Rice Cooker (SS-HA-501)",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "section": "7.2",
+   "heading": "7.2 Homestra BlendForce 600 Blender (SS-HA-502)",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "section": "7.3",
+   "heading": "7.3 Kelvra SwiftBoil 1.7 L Kettle (SS-HA-503)",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "section": "8",
+   "heading": "8. Fans",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "section": "8.1",
+   "heading": "8.1 Homestra AirFlow 16 in Stand Fan (SS-HA-601)",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "section": "8.2",
+   "heading": "8.2 Kelvra SilentBreeze Ceiling Fan (SS-HA-602)",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "section": "9",
+   "heading": "9. Garment care",
+   "pages": [
+    9,
+    10
+   ]
+  },
+  {
+   "section": "9.1",
+   "heading": "9.1 Kelvra SteamGlide Iron (SS-HA-701)",
+   "pages": [
+    9,
+    10
+   ]
+  },
+  {
+   "section": "10",
+   "heading": "10. Cleaning and water",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "section": "10.1",
+   "heading": "10.1 Homestra CycloClean Vacuum (SS-HA-801)",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "section": "10.2",
+   "heading": "10.2 Homestra PureDrop Water Purifier (SS-HA-802)",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "section": "11",
+   "heading": "11. Delivery and installation summary",
+   "pages": [
+    11
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-PRD-APL-001\ndocument_name | Home Appliances Product Catalogue\ndocument_type | catalogue\ncategory | product_documentation\nversion | 2026.3\nstatus | active\ncreated_at | 2025-01-10\neffective_from | 2026-10-01\neffective_until | Not set (open ended)\ndepartment | Merchandising\naccess_level | public\nlanguage | en-LK\nauthor | Dinithi Silva (Category Manager)\nlast_updated | 2026-09-28",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. How to use this catalogue",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This catalogue lists the home appliances sold by ShopSphere in Sri Lanka. Prices are list prices in Sri Lankan Rupees, effective 1 October 2026, and can change without notice; the price on the order confirmation applies. Product IDs are the same in orders, warranty claims and support records.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "• Delivery charges and zones: SS-LOG-RAT-001.\n• Returns: SS-POL-RET-002 (30 days for eligible items).\n• Warranty: SS-POL-WAR-001.\n• Fault finding: SS-TRB-DEV-001.\n• Electronics: SS-PRD-ELC-001.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "WARNING: Electrical safety\nConnect appliances only to an earthed socket with the correct rating. Refrigerators and air conditioners should be protected with a suitable surge protector or stabiliser; surge damage without one is excluded from warranty.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    1
+   ],
+   "text": "2. Master price and specification index",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2",
+   "pages": [
+    1
+   ],
+   "text": "The index below continues over more than one page; column headings repeat on each page.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "2",
+   "pages": [
+    2,
+    3
+   ],
+   "text": "Table APL-INDEX: Home appliances master index\nProduct ID | Product | Price (LKR) | Warranty (months) | Weight (kg) | Key specifications | Component cover\nSS-HA-101 | Kelvra CoolMax 190 Single-Door Refrigerator | 78,900 | 24 | 36 | Capacity: 190 L; Type: Single door, direct cool; Annual energy: 198 kWh; Noise: 40 dB; Dimensions (WxDxH): 54 x 58 x 128 cm | Compressor 120 mo\nSS-HA-102 | Kelvra FrostFree 300 Double-Door Refrigerator | 164,900 | 24 | 58 | Capacity: 300 L; Type: Double door, frost free; Annual energy: 256 kWh; Noise: 39 dB; Dimensions (WxDxH): 60 x 66 x 170 cm | Compressor 120 mo\nSS-HA-103 | Homestra Grand 520 Side-by-Side Refrigerator | 389,000 | 24 | 98 | Capacity: 520 L; Type: Side by side, frost free; Annual energy: 410 kWh; Noise: 42 dB; Dimensions (WxDxH): 91 x 71 x 179 cm | Compressor 120 mo\nSS-HA-201 | Kelvra SpinPro 7 kg Top-Load Washer | 84,500 | 24 | 32 | Capacity: 7 kg; Type: Top load, fully automatic; Spin speed: 700 rpm; Water per cycle: 95 L; Programmes: 8 | Motor 120 mo\nSS-HA-202 | Homestra AquaSmart 8 kg Front-Load Washer | 189,900 | 24 | 68 | Capacity: 8 kg; Type: Front load; Spin speed: 1,400 rpm; Water per cycle: 52 L; Programmes: 15 | Motor 120 mo\nSS-HA-301 | Kelvra BreezeCool 12000 BTU Inverter AC | 159,900 | 24 | 42 | Cooling capacity: 12,000 BTU/h; Type: Split, inverter; Room size: Up to 18 m2; Noise (indoor): 24 dB; Refrigerant: R32 | Compressor 60 mo\nSS-HA-302 | Kelvra BreezeCool 18000 BTU Inverter AC | 224,900 | 24 | 51 | Cooling capacity: 18,000 BTU/h; Type: Split, inverter; Room size: Up to 28 m2; Noise (indoor): 29 dB; Refrigerant: R32 | Compressor 60 mo\nSS-HA-401 | Homestra QuickHeat 20 L Microwave | 26,900 | 12 | 11 | Capacity: 20 L; Type: Solo; Microwave power: 700 W; Power levels: 5; Turntable: 255 mm | Magnetron 36 mo\nSS-HA-402 | Homestra ChefWave 28 L Convection Microwave | 68,900 | 12 | 17 | Capacity: 28 L; Type: Convection and grill; Microwave power: 900 W; Power levels: 10; Turntable: 315 mm | Magnetron 36 mo\nSS-HA-501 | Kelvra RiceMate 1.8 L Rice Cooker | 11,900 | 12 | 3.2 | Capacity: 1.8 L (10 cups); Power: 700 W; Keep warm: Yes; Inner pot: Non-stick aluminium; Steamer tray: Included | —\nSS-HA-502 | Homestra BlendForce 600 Blender | 14,500 | 12 | 3.5 | Jar: 1.5 L glass; Power: 600 W; Speeds: 3 plus pulse; Grinder cup: Included; Ice crushing: Yes | —\nSS-HA-503 | Kelvra SwiftBoil 1.7 L Kettle | 6,900 | 12 | 1.4 | Capacity: 1.7 L; Power: 2,000 W; Body: Stainless steel; Auto shut-off: Yes; Boil-dry protection: Yes | —\nSS-HA-601 | Homestra AirFlow 16 in Stand Fan | 13,900 | 24 | 5.5 | Blade size: 16 in; Power: 55 W; Speeds: 3; Oscillation: 90 degrees; Timer: 2 h mechanical | —\nSS-HA-602 | Kelvra SilentBreeze Ceiling Fan | 24,900 | 24 | 7 | Sweep: 56 in; Power: 35 W; Speeds: 6; Motor: BLDC; Remote: Yes | —\nSS-HA-701 | Kelvra SteamGlide Iron | 8,400 | 12 | 1.5 | Power: 2,200 W; Soleplate: Ceramic; Water tank: 300 ml; Steam output: 30 g/min; Auto shut-off: Yes | —\nSS-HA-801 | Homestra CycloClean Vacuum | 32,900 | 12 | 6 | Type: Bagless canister; Power: 1,800 W; Dust capacity: 2 L; Filter: HEPA, washable; Cord: 5 m | —\nSS-HA-802 | Homestra PureDrop Water Purifier | 45,900 | 12 | 8 | Technology: 5-stage RO; Storage tank: 8 L; Flow: 12 L/h; Power: 36 W; Filter life: 6-12 months | —\nPrices include applicable taxes and exclude delivery. \"—\" means no separate component cover.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "3. Refrigerators",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "Capacity should match household size. All refrigerators listed are bulky items.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "3.1 Kelvra CoolMax 190 Single-Door Refrigerator (SS-HA-101)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "Compact refrigerator for one to two people.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "Table SS-HA-101: Kelvra CoolMax 190 Single-Door Refrigerator: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-101 | Annual energy | 198 kWh\nPrice | LKR 78,900 | Noise | 40 dB\nWarranty | 24 months; compressor 120 months | Dimensions (WxDxH) | 54 x 58 x 128 cm\nShipping weight | 36 kg | Inverter | No\nCapacity | 190 L | Refrigerant | R600a\nType | Single door, direct cool | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "NOTE: Before you buy\nLeave 10 cm ventilation clearance at the back.",
+   "in_image": false
+  },
+  {
+   "type": "diagram",
+   "section": "3.1",
+   "pages": [
+    4
+   ],
+   "text": "Figure: Kelvra CoolMax 190 Single-Door Refrigerator - key specification diagram\nCapacity: 190 L\nType: Single door, direct cool\nAnnual energy: 198 kWh\nNoise: 40 dB\nDimensions (WxDxH): 54 x 58 x 128 cm\nWeight: 36 kg",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.2",
+   "pages": [
+    4
+   ],
+   "text": "3.2 Kelvra FrostFree 300 Double-Door Refrigerator (SS-HA-102)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.2",
+   "pages": [
+    4
+   ],
+   "text": "Family refrigerator with inverter compressor.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3.2",
+   "pages": [
+    4
+   ],
+   "text": "Table SS-HA-102: Kelvra FrostFree 300 Double-Door Refrigerator: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-102 | Annual energy | 256 kWh\nPrice | LKR 164,900 | Noise | 39 dB\nWarranty | 24 months; compressor 120 months | Dimensions (WxDxH) | 60 x 66 x 170 cm\nShipping weight | 58 kg | Inverter | Yes\nCapacity | 300 L | Refrigerant | R600a\nType | Double door, frost free | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "3.2",
+   "pages": [
+    4
+   ],
+   "text": "NOTE: Before you buy\nWait 4 hours upright after delivery before switching on.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "3.3 Homestra Grand 520 Side-by-Side Refrigerator (SS-HA-103)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "Large side-by-side model with water dispenser.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "Table SS-HA-103: Homestra Grand 520 Side-by-Side Refrigerator: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-103 | Annual energy | 410 kWh\nPrice | LKR 389,000 | Noise | 42 dB\nWarranty | 24 months; compressor 120 months | Dimensions (WxDxH) | 91 x 71 x 179 cm\nShipping weight | 98 kg | Inverter | Yes\nCapacity | 520 L | Refrigerant | R600a\nType | Side by side, frost free | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "NOTE: Before you buy\nCheck doorway width before ordering; installation is by appointment.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    5
+   ],
+   "text": "4. Washing machines",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4",
+   "pages": [
+    5
+   ],
+   "text": "Plan the water inlet, drain and a level floor before delivery. Washers over 30 kg are bulky items.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": [
+    5
+   ],
+   "text": "4.1 Kelvra SpinPro 7 kg Top-Load Washer (SS-HA-201)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.1",
+   "pages": [
+    5
+   ],
+   "text": "Top-loading washer for households of three to four.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4.1",
+   "pages": [
+    5
+   ],
+   "text": "Table SS-HA-201: Kelvra SpinPro 7 kg Top-Load Washer: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-201 | Spin speed | 700 rpm\nPrice | LKR 84,500 | Water per cycle | 95 L\nWarranty | 24 months; motor 120 months | Programmes | 8\nShipping weight | 32 kg | Inverter | No\nCapacity | 7 kg | Heater | None\nType | Top load, fully automatic | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "4.1",
+   "pages": [
+    5
+   ],
+   "text": "NOTE: Before you buy\nNeeds water pressure of at least 0.03 MPa.",
+   "in_image": false
+  },
+  {
+   "type": "diagram",
+   "section": "4.1",
+   "pages": [
+    5
+   ],
+   "text": "Figure: Kelvra SpinPro 7 kg Top-Load Washer - key specification diagram\nCapacity: 7 kg\nType: Top load, fully automatic\nSpin speed: 700 rpm\nWater per cycle: 95 L\nProgrammes: 8\nWeight: 32 kg",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.2",
+   "pages": [
+    5
+   ],
+   "text": "4.2 Homestra AquaSmart 8 kg Front-Load Washer (SS-HA-202)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.2",
+   "pages": [
+    5
+   ],
+   "text": "Water-efficient front loader with steam cycle.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4.2",
+   "pages": [
+    5
+   ],
+   "text": "Table SS-HA-202: Homestra AquaSmart 8 kg Front-Load Washer: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-202 | Spin speed | 1,400 rpm\nPrice | LKR 189,900 | Water per cycle | 52 L\nWarranty | 24 months; motor 120 months | Programmes | 15\nShipping weight | 68 kg | Inverter | Yes\nCapacity | 8 kg | Heater | Built in\nType | Front load | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "4.2",
+   "pages": [
+    6
+   ],
+   "text": "NOTE: Before you buy\nRemove the four transit bolts before first use.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    6
+   ],
+   "text": "5. Air conditioners",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5",
+   "pages": [
+    6
+   ],
+   "text": "Prices are for the indoor and outdoor units. Installation, piping beyond 3 m and brackets are charged separately.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.1",
+   "pages": [
+    6
+   ],
+   "text": "5.1 Kelvra BreezeCool 12000 BTU Inverter AC (SS-HA-301)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.1",
+   "pages": [
+    6
+   ],
+   "text": "Split air conditioner for bedrooms.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5.1",
+   "pages": [
+    6
+   ],
+   "text": "Table SS-HA-301: Kelvra BreezeCool 12000 BTU Inverter AC: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-301 | Room size | Up to 18 m2\nPrice | LKR 159,900 | Noise (indoor) | 24 dB\nWarranty | 24 months; compressor 60 months | Refrigerant | R32\nShipping weight | 42 kg | Power | 1.0 kW typical\nCooling capacity | 12,000 BTU/h | Installation | Charged separately\nType | Split, inverter | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "5.1",
+   "pages": [
+    6
+   ],
+   "text": "NOTE: Before you buy\nInstallation must be done by an authorised technician.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.2",
+   "pages": [
+    6
+   ],
+   "text": "5.2 Kelvra BreezeCool 18000 BTU Inverter AC (SS-HA-302)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.2",
+   "pages": [
+    6
+   ],
+   "text": "Split air conditioner for living rooms.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5.2",
+   "pages": [
+    6
+   ],
+   "text": "Table SS-HA-302: Kelvra BreezeCool 18000 BTU Inverter AC: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-302 | Room size | Up to 28 m2\nPrice | LKR 224,900 | Noise (indoor) | 29 dB\nWarranty | 24 months; compressor 60 months | Refrigerant | R32\nShipping weight | 51 kg | Power | 1.6 kW typical\nCooling capacity | 18,000 BTU/h | Installation | Charged separately\nType | Split, inverter | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "5.2",
+   "pages": [
+    6
+   ],
+   "text": "NOTE: Before you buy\nUse a dedicated 20 A circuit.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    6
+   ],
+   "text": "6. Microwave ovens",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6",
+   "pages": [
+    6
+   ],
+   "text": "Use microwave-safe containers and keep vents clear.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.1",
+   "pages": [
+    7
+   ],
+   "text": "6.1 Homestra QuickHeat 20 L Microwave (SS-HA-401)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.1",
+   "pages": [
+    7
+   ],
+   "text": "Basic reheating and defrosting microwave.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "6.1",
+   "pages": [
+    7
+   ],
+   "text": "Table SS-HA-401: Homestra QuickHeat 20 L Microwave: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-401 | Microwave power | 700 W\nPrice | LKR 26,900 | Power levels | 5\nWarranty | 12 months; magnetron 36 months | Turntable | 255 mm\nShipping weight | 11 kg | Grill | No\nCapacity | 20 L | Child lock | Yes\nType | Solo | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "6.1",
+   "pages": [
+    7
+   ],
+   "text": "NOTE: Before you buy\nNever run it empty.",
+   "in_image": false
+  },
+  {
+   "type": "diagram",
+   "section": "6.1",
+   "pages": [
+    7
+   ],
+   "text": "Figure: Homestra QuickHeat 20 L Microwave - key specification diagram\nCapacity: 20 L\nType: Solo\nMicrowave power: 700 W\nPower levels: 5\nTurntable: 255 mm\nWeight: 11 kg",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.2",
+   "pages": [
+    7
+   ],
+   "text": "6.2 Homestra ChefWave 28 L Convection Microwave (SS-HA-402)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.2",
+   "pages": [
+    7
+   ],
+   "text": "Combined oven, grill and microwave.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "6.2",
+   "pages": [
+    7
+   ],
+   "text": "Table SS-HA-402: Homestra ChefWave 28 L Convection Microwave: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-402 | Microwave power | 900 W\nPrice | LKR 68,900 | Power levels | 10\nWarranty | 12 months; magnetron 36 months | Turntable | 315 mm\nShipping weight | 17 kg | Grill | Yes\nCapacity | 28 L | Child lock | Yes\nType | Convection and grill | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "6.2",
+   "pages": [
+    7
+   ],
+   "text": "NOTE: Before you buy\nUse only the supplied racks in convection mode.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    8
+   ],
+   "text": "7. Kitchen appliances",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7",
+   "pages": [
+    8
+   ],
+   "text": "Kitchen appliances are small appliances for return purposes.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.1",
+   "pages": [
+    8
+   ],
+   "text": "7.1 Kelvra RiceMate 1.8 L Rice Cooker (SS-HA-501)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.1",
+   "pages": [
+    8
+   ],
+   "text": "Everyday rice cooker for a family.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7.1",
+   "pages": [
+    8
+   ],
+   "text": "Table SS-HA-501: Kelvra RiceMate 1.8 L Rice Cooker: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-501 | Keep warm | Yes\nPrice | LKR 11,900 | Inner pot | Non-stick aluminium\nWarranty | 12 months | Steamer tray | Included\nShipping weight | 3.2 kg | Timer | No\nCapacity | 1.8 L (10 cups) | Lid | Glass\nPower | 700 W | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "7.1",
+   "pages": [
+    8
+   ],
+   "text": "NOTE: Before you buy\nDry the outside of the pot before placing it in the body.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.2",
+   "pages": [
+    8
+   ],
+   "text": "7.2 Homestra BlendForce 600 Blender (SS-HA-502)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.2",
+   "pages": [
+    8
+   ],
+   "text": "Blender with dry grinding cup for spices.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7.2",
+   "pages": [
+    8
+   ],
+   "text": "Table SS-HA-502: Homestra BlendForce 600 Blender: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-502 | Speeds | 3 plus pulse\nPrice | LKR 14,500 | Grinder cup | Included\nWarranty | 12 months | Ice crushing | Yes\nShipping weight | 3.5 kg | Dishwasher safe | Jar only\nJar | 1.5 L glass | Overload cut-off | Yes\nPower | 600 W | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "7.2",
+   "pages": [
+    8
+   ],
+   "text": "NOTE: Before you buy\nRun no longer than 2 minutes at a time.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.3",
+   "pages": [
+    8
+   ],
+   "text": "7.3 Kelvra SwiftBoil 1.7 L Kettle (SS-HA-503)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.3",
+   "pages": [
+    8
+   ],
+   "text": "Fast-boiling cordless kettle.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7.3",
+   "pages": [
+    8
+   ],
+   "text": "Table SS-HA-503: Kelvra SwiftBoil 1.7 L Kettle: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-503 | Body | Stainless steel\nPrice | LKR 6,900 | Auto shut-off | Yes\nWarranty | 12 months | Boil-dry protection | Yes\nShipping weight | 1.4 kg | Temperature control | No\nCapacity | 1.7 L | Filter | Removable\nPower | 2,000 W | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "7.3",
+   "pages": [
+    8
+   ],
+   "text": "NOTE: Before you buy\nDescale monthly in hard water areas.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": [
+    9
+   ],
+   "text": "8. Fans",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8",
+   "pages": [
+    9
+   ],
+   "text": "Ceiling fans need a secure mounting point and professional wiring.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.1",
+   "pages": [
+    9
+   ],
+   "text": "8.1 Homestra AirFlow 16 in Stand Fan (SS-HA-601)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.1",
+   "pages": [
+    9
+   ],
+   "text": "Adjustable stand fan.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "8.1",
+   "pages": [
+    9
+   ],
+   "text": "Table SS-HA-601: Homestra AirFlow 16 in Stand Fan: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-601 | Speeds | 3\nPrice | LKR 13,900 | Oscillation | 90 degrees\nWarranty | 24 months | Timer | 2 h mechanical\nShipping weight | 5.5 kg | Remote | No\nBlade size | 16 in | Height | 110-130 cm\nPower | 55 W | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "8.1",
+   "pages": [
+    9
+   ],
+   "text": "NOTE: Before you buy\nUnplug before removing the grille.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.2",
+   "pages": [
+    9
+   ],
+   "text": "8.2 Kelvra SilentBreeze Ceiling Fan (SS-HA-602)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.2",
+   "pages": [
+    9
+   ],
+   "text": "Low-energy ceiling fan.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "8.2",
+   "pages": [
+    9
+   ],
+   "text": "Table SS-HA-602: Kelvra SilentBreeze Ceiling Fan: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-602 | Speeds | 6\nPrice | LKR 24,900 | Motor | BLDC\nWarranty | 24 months | Remote | Yes\nShipping weight | 7 kg | Light | No\nSweep | 56 in | Installation | Charged separately\nPower | 35 W | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "8.2",
+   "pages": [
+    9
+   ],
+   "text": "NOTE: Before you buy\nIsolate mains power before any work.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9",
+   "pages": [
+    9
+   ],
+   "text": "9. Garment care",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9",
+   "pages": [
+    9
+   ],
+   "text": "Use clean water; distilled water extends soleplate life.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9.1",
+   "pages": [
+    9
+   ],
+   "text": "9.1 Kelvra SteamGlide Iron (SS-HA-701)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9.1",
+   "pages": [
+    9
+   ],
+   "text": "Steam iron with auto shut-off.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "9.1",
+   "pages": [
+    10
+   ],
+   "text": "Table SS-HA-701: Kelvra SteamGlide Iron: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-701 | Water tank | 300 ml\nPrice | LKR 8,400 | Steam output | 30 g/min\nWarranty | 12 months | Auto shut-off | Yes\nShipping weight | 1.5 kg | Anti-drip | Yes\nPower | 2,200 W | Cord | 2 m swivel\nSoleplate | Ceramic | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "9.1",
+   "pages": [
+    10
+   ],
+   "text": "NOTE: Before you buy\nEmpty the tank after use.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10",
+   "pages": [
+    10
+   ],
+   "text": "10. Cleaning and water",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10",
+   "pages": [
+    10
+   ],
+   "text": "Filters and cartridges are consumables.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10.1",
+   "pages": [
+    10
+   ],
+   "text": "10.1 Homestra CycloClean Vacuum (SS-HA-801)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.1",
+   "pages": [
+    10
+   ],
+   "text": "Bagless vacuum cleaner for tiles and rugs.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "10.1",
+   "pages": [
+    10
+   ],
+   "text": "Table SS-HA-801: Homestra CycloClean Vacuum: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-801 | Dust capacity | 2 L\nPrice | LKR 32,900 | Filter | HEPA, washable\nWarranty | 12 months | Cord | 5 m\nShipping weight | 6 kg | Noise | 78 dB\nType | Bagless canister | Wet use | No\nPower | 1,800 W | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "10.1",
+   "pages": [
+    10
+   ],
+   "text": "NOTE: Before you buy\nWash the filter monthly and dry fully.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10.2",
+   "pages": [
+    10
+   ],
+   "text": "10.2 Homestra PureDrop Water Purifier (SS-HA-802)",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.2",
+   "pages": [
+    10
+   ],
+   "text": "Under-sink or wall-mounted purifier.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "10.2",
+   "pages": [
+    10
+   ],
+   "text": "Table SS-HA-802: Homestra PureDrop Water Purifier: specifications\nSpecification | Value | Specification | Value\nProduct ID | SS-HA-802 | Flow | 12 L/h\nPrice | LKR 45,900 | Power | 36 W\nWarranty | 12 months | Filter life | 6-12 months\nShipping weight | 8 kg | UV stage | Yes\nTechnology | 5-stage RO | Installation | Included in Zone Z1 only\nStorage tank | 8 L | — | —",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "10.2",
+   "pages": [
+    10
+   ],
+   "text": "NOTE: Before you buy\nReplacement cartridges are consumables and not covered by warranty.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "11",
+   "pages": [
+    11
+   ],
+   "text": "11. Delivery and installation summary",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "11",
+   "pages": [
+    11
+   ],
+   "text": "Table APL-DEL: Installation and handling by appliance type\nAppliance type | Bulky (over 30 kg) | Installation\nRefrigerators | Yes | Placement only; wait before switching on\nWashing machines | Yes | Booked separately\nAir conditioners | Yes | Authorised technician, charged separately\nCeiling fans | No | Charged separately\nWater purifier | No | Included in Zone Z1 only\nAll other appliances | No | Not required",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

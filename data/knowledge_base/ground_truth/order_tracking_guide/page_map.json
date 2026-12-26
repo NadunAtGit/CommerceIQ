@@ -1,0 +1,217 @@
+{
+ "page_count": null,
+ "sections": null,
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": null,
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": null,
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-TRB-TRK-001\ndocument_name | Order Tracking Guide\ndocument_type | guide\ncategory | troubleshooting\nversion | 2.0\nstatus | active\ncreated_at | 2024-06-10\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Logistics Operations\naccess_level | public\nlanguage | en-LK\nauthor | Ruwan Jayasinghe (Logistics Manager)\nlast_updated | 2026-03-01",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": null,
+   "text": "1. Finding your order",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": null,
+   "text": "Every order has an order number (SS-ORD-YYYY-NNNNNN). Once dispatched it also has a tracking number made of SSX followed by 9 digits. Track in My Orders, through the link in the dispatch SMS, or by calling +94 11 000 4567.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1.1",
+   "pages": null,
+   "text": "1.1 What you need",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "1.1",
+   "pages": null,
+   "text": "• Order number or tracking number.\n• The mobile number or email used on the order.\n  • Support verifies identity before reading out an address.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": null,
+   "text": "2. Order status lifecycle",
+   "in_image": false
+  },
+  {
+   "type": "flow",
+   "section": "2",
+   "pages": null,
+   "text": "Figure: Normal order lifecycle\nPlaced\nPayment or COD check successful? -> otherwise: Payment Pending, then Cancelled after 48 hours\nConfirmed\nProcessing\nPacked\nDispatched\nIn Transit\nDelivered on attempt? -> otherwise: Delivery Failed, then Returned to Hub\nDelivered",
+   "in_image": true
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": null,
+   "text": "3. Status meanings",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3",
+   "pages": null,
+   "text": "Table TRK-T1: Order statuses, meaning and customer action\nStatus | Meaning | Usual duration | What you can do\nPlaced | Order received | Minutes | Cancel or edit\nPayment Pending | Awaiting payment or bank verification | Up to 48 hours | Upload the transfer slip\nConfirmed | Payment or COD check passed | Same day | Cancel free\nProcessing | Items being picked | Up to 1 business day | Cancel free; same-zone address change\nPacked | Parcel sealed and labelled | Before the next courier run | Contact support to attempt cancellation\nDispatched | Handed to courier; tracking number issued | Same day | Track the parcel\nIn Transit | Moving between hubs | Zone delivery time | Wait; keep your phone reachable\nOut for Delivery | With the courier today | Same day | Have the delivery PIN ready\nDelivered | Handed over and signed | Final | Report damage within 48 hours\nDelivery Failed | Attempt unsuccessful | Until next business day | Confirm availability\nReturned to Hub | Two attempts failed; held at hub | 5 business days | Arrange redelivery or collection by nominee courier\nCancelled | Order stopped | Final | Check refund status",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": null,
+   "text": "4. Tracking problems",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": null,
+   "text": "4.1 No movement",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.1",
+   "pages": null,
+   "text": "1) Compare with the zone delivery time in SS-LOG-RAT-001.\n2) If there has been no tracking update for 5 business days, ask for a lost-parcel investigation.\n  a) The investigation takes up to 7 business days.\n  b) A confirmed loss gives a replacement or full refund.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.2",
+   "pages": null,
+   "text": "4.2 Marked Delivered but not received",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.2",
+   "pages": null,
+   "text": "1) Check with household members, security desk or neighbours.\n2) Report within 48 hours of the Delivered time.\n3) Support requests the courier's PIN record and location log; the result is given within 3 business days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.3",
+   "pages": null,
+   "text": "4.3 Split shipments",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.3",
+   "pages": null,
+   "text": "An order with bulky and small items may arrive as two parcels with separate tracking numbers. The order shows Delivered only when all parcels are delivered.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4.3",
+   "pages": null,
+   "text": "Table TRK-T2: Example tracking history\nDate and time | Status | Location or note\n2026-11-02 10:14 | Placed | Online, order SS-ORD-2026-004512 (sample)\n2026-11-02 10:15 | Confirmed | Card payment received\n2026-11-02 15:40 | Packed | Colombo warehouse\n2026-11-02 17:05 | Dispatched | Tracking SSX000045127\n2026-11-03 08:20 | In Transit | Kandy hub\n2026-11-04 09:05 | Out for Delivery | Kandy route 3\n2026-11-04 13:47 | Delivered | PIN verified",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "4.3",
+   "pages": null,
+   "text": "NOTE: Sample data\nThe history above is invented for illustration and belongs to no real customer.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": null,
+   "text": "6. Delivery PIN and proof of delivery",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6",
+   "pages": null,
+   "text": "The 4-digit delivery PIN is sent by SMS on the morning the parcel goes Out for Delivery. It is valid for that attempt only; a second attempt issues a new PIN.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "6",
+   "pages": null,
+   "text": "Table TRK-T3: Proof of delivery by order type\nOrder type | What the courier records\nStandard prepaid | PIN and signature\nCash on delivery | PIN, signature and cash receipt number\nOrder above LKR 100,000 | PIN, signature and sight of NIC or passport\nBulky item | PIN, signature and a note of the carton condition",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": null,
+   "text": "7. Delivery Failed: reasons and fixes",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7",
+   "pages": null,
+   "text": "Table TRK-T4: Failure reasons shown in tracking\nReason shown | What it means | What to do\nRecipient unavailable | Nobody could receive the parcel | Name a nominee and share the PIN\nPhone unreachable | Courier could not call | Confirm your number with support\nAddress incomplete | Courier could not locate the address | Add house number and a landmark\nRefused at door | Recipient declined the parcel | Tell support why; damage must be noted\nCash not ready | COD amount was not available | Have the exact amount for the next attempt\nAccess restricted | Security or weather prevented entry | Arrange access for the next business day",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.1",
+   "pages": null,
+   "text": "7.1 Redelivery",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "7.1",
+   "pages": null,
+   "text": "1) The second attempt is made automatically on the next business day.\n2) After two failures the parcel waits at the hub for 5 business days.\n3) Once returned to the warehouse, redelivery is charged at the standard rate for the zone and weight.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": null,
+   "text": "8. Notifications",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8",
+   "pages": null,
+   "text": "You receive an SMS and email at Confirmed, Dispatched, Out for Delivery and Delivered. ShopSphere messages never ask you to pay a fee through a link to release a parcel.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9",
+   "pages": null,
+   "text": "9. Related documents",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "9",
+   "pages": null,
+   "text": "• Delivery rules: SS-POL-SHP-001.\n• Rates and zones: SS-LOG-RAT-001.\n• Returns after delivery: SS-POL-RET-002.",
+   "in_image": false
+  }
+ ],
+ "note": "Page positions depend on the renderer for this format, so none are asserted."
+}

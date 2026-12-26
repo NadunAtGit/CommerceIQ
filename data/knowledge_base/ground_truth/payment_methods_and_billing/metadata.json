@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-FIN-PAY-001",
+ "document_name": "Payment Methods and Billing Guide",
+ "document_type": "guide",
+ "category": "payments",
+ "version": "2.2",
+ "status": "active",
+ "created_at": "2024-02-01",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Finance",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Sanjeewa Bandara (Finance Operations)",
+ "last_updated": "2026-03-01"
+}

@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-SUP-FAQ-001",
+ "document_name": "Customer FAQ",
+ "document_type": "faq",
+ "category": "customer_support",
+ "version": "5.4",
+ "status": "active",
+ "created_at": "2024-03-01",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Customer Experience",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Tharushi Wickramasinghe (Content Lead)",
+ "last_updated": "2026-10-10"
+}

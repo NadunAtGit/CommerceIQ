@@ -1,0 +1,92 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. Purpose and roles",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Identity verification",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3",
+  "heading": "3. Standard contact flow",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. Procedures",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 Return requests",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.2",
+  "heading": "4.2 Damaged on arrival",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.3",
+  "heading": "4.3 Missing refund",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.4",
+  "heading": "4.4 COD verification failures",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.5",
+  "heading": "4.5 Cancellations",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.6",
+  "heading": "4.6 Warranty enquiries",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.7",
+  "heading": "4.7 Approved wording for common situations",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.8",
+  "heading": "4.8 Ticket notes",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Response and quality standards",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6",
+  "heading": "6. Using the CommerceIQ assistant",
+  "level": 1,
+  "parent": null
+ }
+]

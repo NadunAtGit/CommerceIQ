@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-PRD-CMP-001",
+ "document_name": "Product Comparison Guide",
+ "document_type": "guide",
+ "category": "product_documentation",
+ "version": "1.3",
+ "status": "active",
+ "created_at": "2025-03-05",
+ "effective_from": "2026-10-01",
+ "effective_until": null,
+ "department": "Merchandising",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Dinithi Silva (Category Manager)",
+ "last_updated": "2026-10-02"
+}

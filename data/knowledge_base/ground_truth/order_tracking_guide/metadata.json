@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-TRB-TRK-001",
+ "document_name": "Order Tracking Guide",
+ "document_type": "guide",
+ "category": "troubleshooting",
+ "version": "2.0",
+ "status": "active",
+ "created_at": "2024-06-10",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Logistics Operations",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Ruwan Jayasinghe (Logistics Manager)",
+ "last_updated": "2026-03-01"
+}

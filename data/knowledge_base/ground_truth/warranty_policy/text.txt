@@ -1,0 +1,166 @@
+Product Warranty Policy
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-POL-WAR-001
+document_name | Product Warranty Policy
+document_type | policy
+category | company_policy
+version | 3.1
+status | active
+created_at | 2023-12-01
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | After-Sales Service
+access_level | public
+language | en-LK
+author | Imalka Fernando (Service Head)
+last_updated | 2026-02-20
+
+1. About this warranty
+
+ShopSphere provides the warranty below on goods it sells, in addition to the return rights in SS-POL-RET-002. The warranty covers defects in materials and workmanship that appear during normal household use in Sri Lanka. It starts on the delivery date.
+
+2. Coverage principles
+
+2.1 What is covered
+
+• Faults caused by manufacturing defects.
+• Failure of parts under normal use.
+• Dead pixels above the limit in section 2.3.
+• Labour and genuine spare parts for covered faults.
+
+2.2 Remedies
+
+ShopSphere chooses, in this order:
+
+1) repair;
+2) replacement with the same or an equivalent model;
+3) refund of the price paid, only when repair and replacement are both impossible.
+
+A replaced product keeps the remaining warranty of the original, or 90 days, whichever is longer.
+
+2.3 Display pixels
+
+Televisions and laptops qualify when there are 4 or more stuck or dead pixels, or any one within the central third of the screen. Phones and tablets qualify with 2 or more.
+
+3. Exclusions
+
+• Accidental or physical damage:
+  • cracked screens and bodies;
+  • bent ports.
+• Liquid damage, including damage to water-resistant devices beyond their rating.
+• Repair or modification by anyone other than an authorised service centre.
+• Power surge damage to appliances used without a suitable surge protector or stabiliser.
+• Consumables:
+  • filters, cartridges, ear tips, straps and bulbs.
+• Cosmetic wear that does not affect function.
+• Commercial or industrial use of household appliances.
+• Removed or altered serial number.
+
+4. Battery and software
+
+Batteries in phones, tablets, laptops, earbuds and watches are covered for 12 months or the product warranty, whichever is shorter, when capacity falls below 80% of the rated value. Software problems are handled by reset or update and are not a hardware defect. Data recovery is not included.
+
+5. Warranty periods
+
+5.1 Electronics
+
+Table WAR-T1: Electronics warranty periods
+Product ID | Product | Standard warranty | Extended component cover
+SS-EL-101 | Novex Pulse A3 Smartphone | 12 months | —
+SS-EL-102 | Novex Pulse S5 Smartphone | 12 months | —
+SS-EL-103 | Novex Pulse X9 Smartphone | 12 months | —
+SS-EL-104 | Auralis Note 4 Smartphone | 12 months | —
+SS-EL-201 | Voltra LiteBook 14 | 24 months | —
+SS-EL-202 | Voltra ProBook 15 | 24 months | —
+SS-EL-203 | Voltra Air 13 | 24 months | —
+SS-EL-301 | Auralis Tab 10 | 12 months | —
+SS-EL-302 | Auralis Tab 11 Pro | 12 months | —
+SS-EL-401 | Voltra Vision 43 Smart TV | 24 months | —
+SS-EL-402 | Voltra Vision 55 4K Smart TV | 24 months | —
+SS-EL-403 | Voltra Vision 65 QLED TV | 24 months | —
+SS-EL-501 | Auralis Buds Lite | 12 months | —
+SS-EL-502 | Auralis Buds ANC | 12 months | —
+SS-EL-503 | Auralis Studio Headphones | 12 months | —
+SS-EL-601 | Novex Fit Band 2 | 12 months | —
+SS-EL-602 | Novex Watch GT | 12 months | —
+SS-EL-701 | Voltra PowerCore 20000 | 6 months | —
+SS-EL-801 | Voltra HomeLink AX Router | 24 months | —
+
+5.2 Home appliances
+
+Table WAR-T2: Home appliance warranty periods
+Product ID | Product | Standard warranty | Extended component cover*
+SS-HA-101 | Kelvra CoolMax 190 Single-Door Refrigerator | 24 months | Compressor: 120 months
+SS-HA-102 | Kelvra FrostFree 300 Double-Door Refrigerator | 24 months | Compressor: 120 months
+SS-HA-103 | Homestra Grand 520 Side-by-Side Refrigerator | 24 months | Compressor: 120 months
+SS-HA-201 | Kelvra SpinPro 7 kg Top-Load Washer | 24 months | Motor: 120 months
+SS-HA-202 | Homestra AquaSmart 8 kg Front-Load Washer | 24 months | Motor: 120 months
+SS-HA-301 | Kelvra BreezeCool 12000 BTU Inverter AC | 24 months | Compressor: 60 months
+SS-HA-302 | Kelvra BreezeCool 18000 BTU Inverter AC | 24 months | Compressor: 60 months
+SS-HA-401 | Homestra QuickHeat 20 L Microwave | 12 months | Magnetron: 36 months
+SS-HA-402 | Homestra ChefWave 28 L Convection Microwave | 12 months | Magnetron: 36 months
+SS-HA-501 | Kelvra RiceMate 1.8 L Rice Cooker | 12 months | —
+SS-HA-502 | Homestra BlendForce 600 Blender | 12 months | —
+SS-HA-503 | Kelvra SwiftBoil 1.7 L Kettle | 12 months | —
+SS-HA-601 | Homestra AirFlow 16 in Stand Fan | 24 months | —
+SS-HA-602 | Kelvra SilentBreeze Ceiling Fan | 24 months | —
+SS-HA-701 | Kelvra SteamGlide Iron | 12 months | —
+SS-HA-801 | Homestra CycloClean Vacuum | 12 months | —
+SS-HA-802 | Homestra PureDrop Water Purifier | 12 months | —
+* Component cover applies to the named part only. Labour and call-out charges apply after the standard warranty ends.
+
+5.3 Accessories and clothing
+
+Voltra, Novex, Auralis and ShopSphere accessories carry 6 months, except SS-AC-410 which carries 12 months. Clothing has no extended warranty; manufacturing defects are handled within the 30-day window of SS-POL-RET-002.
+
+6. Making a claim
+
+Figure: Which route applies to a faulty product?
+How many days since delivery?
+[0-7] DOA: customer chooses replacement or refund (RET-002 s4)
+[8-30] Return inspection: repair, replace or refund (RET-002 s4)
+[31+] Is the product inside warranty?
+[Yes] Warranty claim: service centre assessment
+[No] Paid repair quotation
+
+6.1 Documents needed
+
+• Invoice or order number.
+• Serial number or IMEI.
+• Description of the fault, and photos or video if it is intermittent.
+
+6.2 Steps
+
+1) Try the checks in SS-TRB-DEV-001.
+2) Open a claim online or on +94 11 000 4567.
+3) Send the item in, or book a home visit:
+  a) home visits are for refrigerators, washers, air conditioners and TVs of 55 inches or more;
+  b) all other products are sent to the Returns Centre.
+4) Receive the assessment and approve any chargeable work.
+
+6.3 Service timelines
+
+Table WAR-T3: Target service times
+Stage | Target
+Assessment | 3 business days
+Repair | 14 business days
+Home visit, Z1-Z2 | Within 3 business days
+Home visit, Z3-Z5 | Within 7 business days
+Replacement offered if not repaired | After 30 calendar days
+
+ShopSphere does not provide loan devices. Transport for covered faults is free; if no fault is found, or the fault is excluded, an inspection fee of LKR 1,500 and return shipping apply.
+
+WARNING: Swollen battery
+Stop using and charging a device with a swollen or hot battery. Do not send it by courier; call the hotline for safe collection.
+
+7. References and revision
+
+Table WAR-T4: Revision history
+Version | Effective from | Summary
+2.0 | 1 January 2024 | Consolidated electronics and appliance terms
+3.0 | 1 September 2025 | Added battery capacity rule and component cover
+3.1 | 1 March 2026 | Cross-references updated to Return Policy 2.0

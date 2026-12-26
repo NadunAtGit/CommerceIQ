@@ -1,0 +1,176 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. How to use this catalogue",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Master price and specification index",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3",
+  "heading": "3. Refrigerators",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3.1",
+  "heading": "3.1 Kelvra CoolMax 190 Single-Door Refrigerator (SS-HA-101)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.2",
+  "heading": "3.2 Kelvra FrostFree 300 Double-Door Refrigerator (SS-HA-102)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.3",
+  "heading": "3.3 Homestra Grand 520 Side-by-Side Refrigerator (SS-HA-103)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "4",
+  "heading": "4. Washing machines",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 Kelvra SpinPro 7 kg Top-Load Washer (SS-HA-201)",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.2",
+  "heading": "4.2 Homestra AquaSmart 8 kg Front-Load Washer (SS-HA-202)",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Air conditioners",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Kelvra BreezeCool 12000 BTU Inverter AC (SS-HA-301)",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Kelvra BreezeCool 18000 BTU Inverter AC (SS-HA-302)",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Microwave ovens",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6.1",
+  "heading": "6.1 Homestra QuickHeat 20 L Microwave (SS-HA-401)",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.2",
+  "heading": "6.2 Homestra ChefWave 28 L Convection Microwave (SS-HA-402)",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "7",
+  "heading": "7. Kitchen appliances",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7.1",
+  "heading": "7.1 Kelvra RiceMate 1.8 L Rice Cooker (SS-HA-501)",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.2",
+  "heading": "7.2 Homestra BlendForce 600 Blender (SS-HA-502)",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.3",
+  "heading": "7.3 Kelvra SwiftBoil 1.7 L Kettle (SS-HA-503)",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "8",
+  "heading": "8. Fans",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8.1",
+  "heading": "8.1 Homestra AirFlow 16 in Stand Fan (SS-HA-601)",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "8.2",
+  "heading": "8.2 Kelvra SilentBreeze Ceiling Fan (SS-HA-602)",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "9",
+  "heading": "9. Garment care",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "9.1",
+  "heading": "9.1 Kelvra SteamGlide Iron (SS-HA-701)",
+  "level": 2,
+  "parent": "9"
+ },
+ {
+  "section": "10",
+  "heading": "10. Cleaning and water",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "10.1",
+  "heading": "10.1 Homestra CycloClean Vacuum (SS-HA-801)",
+  "level": 2,
+  "parent": "10"
+ },
+ {
+  "section": "10.2",
+  "heading": "10.2 Homestra PureDrop Water Purifier (SS-HA-802)",
+  "level": 2,
+  "parent": "10"
+ },
+ {
+  "section": "11",
+  "heading": "11. Delivery and installation summary",
+  "level": 1,
+  "parent": null
+ }
+]

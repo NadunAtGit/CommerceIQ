@@ -1,0 +1,182 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. How to use this catalogue",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Master price and specification index",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3",
+  "heading": "3. Smartphones",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3.1",
+  "heading": "3.1 Novex Pulse A3 Smartphone (SS-EL-101)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.2",
+  "heading": "3.2 Novex Pulse S5 Smartphone (SS-EL-102)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.3",
+  "heading": "3.3 Novex Pulse X9 Smartphone (SS-EL-103)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.4",
+  "heading": "3.4 Auralis Note 4 Smartphone (SS-EL-104)",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "4",
+  "heading": "4. Laptops",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 Voltra LiteBook 14 (SS-EL-201)",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.2",
+  "heading": "4.2 Voltra ProBook 15 (SS-EL-202)",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.3",
+  "heading": "4.3 Voltra Air 13 (SS-EL-203)",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Tablets",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Auralis Tab 10 (SS-EL-301)",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Auralis Tab 11 Pro (SS-EL-302)",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Televisions",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6.1",
+  "heading": "6.1 Voltra Vision 43 Smart TV (SS-EL-401)",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.2",
+  "heading": "6.2 Voltra Vision 55 4K Smart TV (SS-EL-402)",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.3",
+  "heading": "6.3 Voltra Vision 65 QLED TV (SS-EL-403)",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "7",
+  "heading": "7. Audio",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7.1",
+  "heading": "7.1 Auralis Buds Lite (SS-EL-501)",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.2",
+  "heading": "7.2 Auralis Buds ANC (SS-EL-502)",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.3",
+  "heading": "7.3 Auralis Studio Headphones (SS-EL-503)",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "8",
+  "heading": "8. Wearables",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8.1",
+  "heading": "8.1 Novex Fit Band 2 (SS-EL-601)",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "8.2",
+  "heading": "8.2 Novex Watch GT (SS-EL-602)",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "9",
+  "heading": "9. Power and networking",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "9.1",
+  "heading": "9.1 Voltra PowerCore 20000 (SS-EL-701)",
+  "level": 2,
+  "parent": "9"
+ },
+ {
+  "section": "9.2",
+  "heading": "9.2 Voltra HomeLink AX Router (SS-EL-801)",
+  "level": 2,
+  "parent": "9"
+ },
+ {
+  "section": "10",
+  "heading": "10. Compatible accessories",
+  "level": 1,
+  "parent": null
+ }
+]

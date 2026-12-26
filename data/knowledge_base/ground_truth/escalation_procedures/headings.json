@@ -1,0 +1,86 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. When to escalate",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Severity levels",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3",
+  "heading": "3. Escalation path",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3.1",
+  "heading": "3.1 Handover requirements",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.2",
+  "heading": "3.2 Delivery date disputes",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "4",
+  "heading": "4. Special procedures",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 Safety incidents",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.2",
+  "heading": "4.2 Data privacy",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.3",
+  "heading": "4.3 Legal and media",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.4",
+  "heading": "4.4 Missing refunds",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Contacts",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6",
+  "heading": "6. Closure and review",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7",
+  "heading": "7. Revision history",
+  "level": 1,
+  "parent": null
+ }
+]

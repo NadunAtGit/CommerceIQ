@@ -1,0 +1,104 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. About this warranty",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Coverage principles",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2.1",
+  "heading": "2.1 What is covered",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.2",
+  "heading": "2.2 Remedies",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.3",
+  "heading": "2.3 Display pixels",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "3",
+  "heading": "3. Exclusions",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. Battery and software",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5",
+  "heading": "5. Warranty periods",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Electronics",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Home appliances",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.3",
+  "heading": "5.3 Accessories and clothing",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Making a claim",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6.1",
+  "heading": "6.1 Documents needed",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.2",
+  "heading": "6.2 Steps",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.3",
+  "heading": "6.3 Service timelines",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "7",
+  "heading": "7. References and revision",
+  "level": 1,
+  "parent": null
+ }
+]

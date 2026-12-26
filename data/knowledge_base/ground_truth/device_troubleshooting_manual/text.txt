@@ -1,0 +1,385 @@
+Device Troubleshooting Manual
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-TRB-DEV-001
+document_name | Device Troubleshooting Manual
+document_type | manual
+category | troubleshooting
+version | 4.2
+status | active
+created_at | 2024-05-01
+effective_from | 2026-10-01
+effective_until | Not set (open ended)
+department | After-Sales Service
+access_level | public
+language | en-LK
+author | Imalka Fernando (Service Head)
+last_updated | 2026-10-05
+
+1. Using this manual
+
+This manual gives safe first-line checks for products sold by ShopSphere (SS-PRD-ELC-001 and SS-PRD-APL-001). Follow steps in order and stop when the fault clears. If it does not, see the "Raise a claim if" line. Within 7 days of delivery a confirmed fault is DOA under SS-POL-RET-002 section 4; after 30 days it is handled under SS-POL-WAR-001.
+
+WARNING: Stop immediately
+Unplug and call +94 11 000 4567 if you notice smoke, a burning smell, sparking, a swollen battery or water inside a mains appliance. Never open a sealed appliance: high voltage can remain after unplugging.
+
+Figure: General diagnosis
+Note the model, product ID, serial number and what changed before the fault
+Check power, cables and settings
+Fault still present after the section checks? -> otherwise: Finish: record the cause
+Restart or reset (back up data first)
+Still faulty? -> otherwise: Finish: monitor for 48 hours
+Raise a claim: DOA, return or warranty route
+
+2. Smartphones and tablets
+
+Applies to: SS-EL-101 to SS-EL-104, SS-EL-301, SS-EL-302. Back up data before any reset.
+
+2.1 Device does not switch on
+
+Likely causes: empty battery, faulty charger or a frozen system.
+
+1) Charge for 30 minutes with a known good USB-C charger.
+2) Hold Power and Volume Down for 10 seconds to force a restart.
+  • Release when the logo appears.
+4) Try a second cable and wall socket.
+
+Raise a claim if: no charging indicator after 30 minutes with two chargers.
+
+2.2 Battery drains quickly
+
+Likely causes: screen brightness, background apps, weak signal or an ageing battery.
+
+1) Open Settings > Battery and note the top three consumers.
+2) Set adaptive brightness and lower refresh rate on SS-EL-102, SS-EL-103 or SS-EL-302.
+3) Update the system and restart.
+4) Test for one full day in safe mode.
+
+Raise a claim if: capacity is below 80% within 12 months.
+
+2.3 Does not charge or charges slowly
+
+Likely causes: lint in the port, a low-power adapter or heat.
+
+1) Inspect the port with a torch; do not insert metal.
+2) Use an adapter that matches the rating: 33 W for SS-EL-102, 67 W (SS-AC-204) for SS-EL-103.
+3) Remove the case and charge in a cool place.
+
+Raise a claim if: the port is loose or charging stops with every cable.
+
+2.4 Wi-Fi or mobile data drops
+
+Likely causes: router fault, saved network profile or SIM setting.
+
+1) Toggle flight mode for 10 seconds.
+2) Forget the network and join again.
+3) Test with another network.
+4) Reset network settings.
+
+Raise a claim if: other devices work on the same network but this one drops after a reset.
+
+Figure: Phone will not charge
+Does the charging icon appear with a second charger?
+[Yes] Original charger or cable faulty
+[ ] Replace the accessory
+[No] Is there lint or damage in the port?
+[Yes] Lint: service centre cleaning. Damage: physical damage is excluded
+[No] Raise a claim
+
+3. Laptops
+
+Applies to: SS-EL-201, SS-EL-202, SS-EL-203. Disconnect peripherals before testing.
+
+3.1 No power
+
+Likely causes: flat battery, adapter fault or a stuck power state.
+
+1) Connect the supplied adapter and wait 15 minutes.
+2) Hold the power button for 15 seconds, then press once.
+3) Try another wall socket without an extension cord.
+
+Raise a claim if: the charging light stays off with a working socket.
+
+3.2 Overheating or loud fan
+
+Likely causes: blocked vents, heavy background load or soft surfaces.
+
+1) Place on a hard flat surface.
+2) Check Task Manager for processes above 50% load.
+3) Apply system updates and restart.
+  • The SS-EL-203 is fanless; warmth under load is normal.
+
+Raise a claim if: it shuts down from heat during light use.
+
+3.3 External display not detected
+
+Likely causes: wrong input, adapter or driver.
+
+1) Select the correct input on the monitor.
+2) Try the HDMI port; on SS-EL-203 use the SS-AC-207 hub.
+3) Press Windows key + P and choose Extend.
+
+Raise a claim if: no output on two different displays.
+
+NOTE: Do not open the base
+Opening the SS-EL-201 base yourself voids the warranty, even to upgrade memory.
+
+4. Televisions
+
+Applies to: SS-EL-401, SS-EL-402, SS-EL-403. Keep the remote and power cord accessible.
+
+4.1 No picture but sound works
+
+Likely causes: wrong source or a failed backlight.
+
+1) Press Source and select the right HDMI input.
+2) Shine a torch on the screen; a faint image indicates backlight failure.
+3) Unplug for 60 seconds and retry.
+
+Raise a claim if: a faint image is visible: this is a backlight fault.
+
+4.2 No sound
+
+Likely causes: mute, output set to external speaker.
+
+1) Check Mute and volume.
+2) Set Sound output to TV speakers.
+3) Test with a built-in app.
+
+Raise a claim if: no sound from any source with TV speakers selected.
+
+4.3 Remote not responding
+
+Likely causes: batteries or obstruction.
+
+1) Fit new batteries.
+2) Point directly at the sensor from under 5 m.
+3) Use the TV side button to confirm the set responds.
+
+Raise a claim if: new batteries make no difference.
+
+IMPORTANT: Panel damage
+A cracked panel is physical damage and is excluded from warranty. Transit damage must be reported within 48 hours of delivery.
+
+5. Audio and wearables
+
+Applies to: SS-EL-501 to SS-EL-503, SS-EL-601, SS-EL-602. Charge fully before diagnosing.
+
+5.1 One earbud silent
+
+Likely causes: uneven charge, pairing fault or a blocked mesh.
+
+1) Place both buds in the case for 10 minutes.
+2) Forget the device in Bluetooth settings.
+3) Hold the case button for 10 seconds until the light flashes, then pair again.
+4) Brush the mesh with a dry soft brush.
+
+Raise a claim if: the same bud stays silent after re-pairing.
+
+5.2 Watch or band not syncing
+
+Likely causes: Bluetooth permissions or an outdated app.
+
+1) Keep the phone within 1 m.
+2) Allow background activity for the companion app.
+3) Remove and re-add the device.
+
+Raise a claim if: it cannot pair with two different phones.
+
+6. Power bank and router
+
+Applies to: SS-EL-701, SS-EL-801.
+
+6.1 Power bank does not recharge
+
+Likely causes: weak adapter or a deeply discharged cell.
+
+1) Use an adapter of at least 10 W.
+2) Leave connected for 1 hour before judging.
+3) Check that the LED dots light.
+
+Raise a claim if: no LEDs after 1 hour (6-month warranty applies).
+
+6.2 Router has no internet
+
+Likely causes: modem or ISP fault, wrong cable.
+
+1) Check that the modem is online first.
+2) Connect modem to the WAN port, not a LAN port.
+3) Restart modem, then router.
+4) Hold Reset for 10 seconds only as a last step.
+
+Raise a claim if: the WAN light stays off with a cable proven to work.
+
+7. Refrigerators
+
+Applies to: SS-HA-101, SS-HA-102, SS-HA-103. After moving a refrigerator keep it upright for 4 hours before switching on.
+
+7.1 Not cooling
+
+Likely causes: power, thermostat, door seal or blocked vents.
+
+1) Confirm the socket works with another appliance.
+2) Set the thermostat to medium.
+3) Close a sheet of paper in the door; it should resist when pulled.
+4) Leave 10 cm ventilation behind the cabinet.
+5) Wait 24 hours after adjustments.
+
+Raise a claim if: the compressor does not start or is too hot to touch.
+
+7.2 Unusual noise or water on the floor
+
+Likely causes: uneven floor or blocked drain.
+
+1) Level the feet.
+2) Clear the defrost drain with warm water.
+3) Empty and reseat the drain tray.
+
+Raise a claim if: a continuous loud buzz remains after levelling.
+
+8. Washing machines
+
+Applies to: SS-HA-201, SS-HA-202. Turn off the tap before moving hoses.
+
+8.1 Machine will not start
+
+Likely causes: open lid or door, child lock or no water.
+
+1) Close the lid or door until it clicks.
+2) Turn off child lock.
+3) Open the tap and clean the inlet filter.
+
+Raise a claim if: the panel is dead with a working socket.
+
+8.2 Heavy vibration
+
+Likely causes: unbalanced load, transit bolts or uneven floor.
+
+1) On SS-HA-202 confirm all four transit bolts were removed.
+2) Redistribute the load.
+3) Level all feet.
+
+Raise a claim if: vibration continues with an empty drum.
+
+8.3 Water does not drain
+
+Likely causes: kinked hose or blocked filter.
+
+1) Straighten the drain hose; end height 60-100 cm.
+2) Clean the pump filter on SS-HA-202.
+3) Run a Spin cycle.
+
+Raise a claim if: the pump hums but water stays.
+
+9. Air conditioners
+
+Applies to: SS-HA-301, SS-HA-302. Only clean filters yourself; refrigerant and wiring work needs a technician.
+
+9.1 Weak cooling
+
+Likely causes: dirty filter, open windows or undersized unit.
+
+1) Set Cool mode at 24 degrees.
+2) Wash the filters and let them dry.
+3) Close doors and windows.
+4) Check the room size against the catalogue.
+
+Raise a claim if: ice forms on pipes or cooling stays weak after cleaning.
+
+9.2 Water dripping indoors
+
+Likely causes: blocked drain or dirty filter.
+
+1) Clean the filter.
+2) Switch off for 2 hours to defrost.
+
+Raise a claim if: dripping returns within a day.
+
+10. Kitchen and small appliances
+
+Applies to: SS-HA-401, SS-HA-402, SS-HA-501 to SS-HA-503, SS-HA-801, SS-HA-802.
+
+10.1 Microwave runs but does not heat
+
+Likely causes: power level set low or magnetron fault.
+
+1) Set full power and heat a cup of water for 1 minute.
+2) Check the door closes firmly.
+3) Do not remove the cover.
+
+Raise a claim if: water stays cold (magnetron has 36-month component cover).
+
+10.2 Blender stops mid-use
+
+Likely causes: overload cut-off tripped.
+
+1) Unplug and wait 15 minutes.
+2) Reduce the load and add liquid.
+
+Raise a claim if: it does not restart after 30 minutes.
+
+10.3 Vacuum loses suction
+
+Likely causes: full container or clogged filter.
+
+1) Empty the 2 L container.
+2) Wash the HEPA filter and dry for 24 hours.
+3) Check the hose for blockage.
+
+Raise a claim if: motor smells of burning.
+
+10.4 Purifier flow is slow
+
+Likely causes: exhausted cartridges or low inlet pressure.
+
+1) Check the inlet valve is open.
+2) Replace cartridges older than 12 months.
+
+Raise a claim if: flow stays slow with new cartridges.
+
+11. Error and indicator code reference
+
+The table continues across pages with repeated headings. Codes are specific to the device type: E1 means different faults on a washer and a refrigerator.
+
+Table TRB-CODES: Error and indicator codes
+Device | Code or indicator | Meaning | First action | Raise a claim when
+TV | E-HDMI | Handshake failure on HDMI input | Reseat cable, try another port | Fails on two different ports and cables
+TV | E-NET | App cannot reach network | Restart router and TV | Other devices connect but the TV does not
+TV | E-OTA | Software update failed | Retry on a stable connection | Update fails three times on a stable network
+Washer | E1 | No water inlet | Open tap, clean inlet filter | Inlet filter is clean and water pressure is normal but E1 returns
+Washer | E2 | Drain timeout | Check hose and pump filter | Water remains after the pump filter is cleaned
+Washer | E3 | Unbalanced load | Redistribute laundry | Returns with an evenly spread load on a level floor
+Washer | E4 | Door or lid not locked | Close firmly, restart | Door is shut firmly and the code stays
+Washer | F8 | Water sensor fault | Book a technician | Appears again after one restart
+AC | F1 | Indoor temperature sensor fault | Book a technician | Any occurrence; do not reset repeatedly
+AC | F2 | Indoor coil sensor fault | Book a technician | Any occurrence; note when the unit last cooled
+AC | E5 | Over-current protection | Switch off 30 minutes; if repeated, book | Trips a second time the same day
+AC | H6 | Indoor fan motor not responding | Book a technician | Fan does not spin after a power cycle
+AC | C5 | Communication setting error | Book a technician | Persists after isolating power for 10 minutes
+Microwave | SE | Keypad stuck | Unplug for 5 minutes | Key remains stuck after the panel is cleaned and dry
+Microwave | E-03 | Humidity or temperature sensor | Book service | Code returns after the cavity has cooled
+Router | LED red | No WAN connection | Check modem and cable | Cable is proven good and the modem is online
+Router | LED blinking amber | Firmware update in progress | Wait 5 minutes; do not unplug | Amber continues for more than 15 minutes
+Earbuds | Red flash x3 | Battery critically low | Charge the case 30 minutes | Still flashes after a full charge of the case
+Power bank | All LEDs blinking | Protection mode | Disconnect, charge for 1 hour | LEDs still blink after one hour on a 10 W adapter
+Laptop | 2 beeps | Memory not detected | Service centre | Beeps continue at every start
+Laptop | Amber blink | Battery fault | Service centre | Blinks with the supplied adapter connected
+Fridge | E0 | Freezer sensor fault | Book a technician | Any occurrence; keep the door closed to protect food
+Fridge | E1 | Fresh food sensor fault | Book a technician | Any occurrence; move perishable food if warming
+Fridge | dH | Defrost heater fault | Book a technician | Frost builds up again after a manual defrost
+Vacuum | Motor stops | Thermal cut-out | Cool 30 minutes, clear blockage | Cuts out again after filter and hose are cleared
+Purifier | Red indicator | Filter life ended | Replace cartridge | Indicator stays red after a new cartridge is fitted
+Kettle | Switches off at once | Boil-dry protection | Add water, wait 10 minutes | Switches off with water above the minimum mark
+Rice cooker | Stays on Warm | Pot not seated or wet base | Dry and reseat the pot | Stays on Warm with a dry, correctly seated pot
+Watch | Charging icon loop | Dirty contacts | Wipe contacts with a dry cloth | Loop continues after contacts are cleaned
+If a code is not listed, record it exactly and contact support.
+
+12. What to tell support
+
+• Order number and product ID.
+• Serial number or IMEI.
+• Exact code or symptom and when it started.
+• Steps already tried, with section numbers from this manual.

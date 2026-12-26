@@ -1,0 +1,207 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": null,
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-SUP-SOP-001"
+   ],
+   [
+    "document_name",
+    "Customer Support Standard Operating Procedure"
+   ],
+   [
+    "document_type",
+    "sop"
+   ],
+   [
+    "category",
+    "customer_support"
+   ],
+   [
+    "version",
+    "3.0"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2024-04-01"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Customer Experience"
+   ],
+   [
+    "access_level",
+    "internal"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Kasun Rathnayake (Support Manager)"
+   ],
+   [
+    "last_updated",
+    "2026-03-01"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SOP-T1",
+  "title": "Support levels and authority",
+  "section": "1",
+  "pages": null,
+  "header": [
+   "Level",
+   "Role",
+   "Refund approval limit",
+   "Goodwill credit limit"
+  ],
+  "rows": [
+   [
+    "L1",
+    "Support agent",
+    "Up to LKR 10,000",
+    "LKR 500"
+   ],
+   [
+    "L2",
+    "Senior specialist",
+    "Up to LKR 50,000",
+    "LKR 2,000"
+   ],
+   [
+    "L3",
+    "Team lead",
+    "Up to LKR 200,000",
+    "LKR 10,000"
+   ],
+   [
+    "L4",
+    "Support manager",
+    "Above LKR 200,000 (with Finance)",
+    "Above LKR 10,000"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SOP-T4",
+  "title": "Phrases for difficult moments",
+  "section": "4.7",
+  "pages": null,
+  "header": [
+   "Situation",
+   "Suggested wording"
+  ],
+  "rows": [
+   [
+    "Outside return window",
+    "\"The 30-day return period has ended, but let me check your warranty cover.\""
+   ],
+   [
+    "Fee questioned",
+    "\"The fee applies because the box was opened and the item is not faulty.\""
+   ],
+   [
+    "Delay apology",
+    "\"I'm sorry this is later than we said. Here is what happens next, and by when.\""
+   ],
+   [
+    "Verification failed",
+    "\"For your security I can only share general information until we confirm your details.\""
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SOP-T2",
+  "title": "Channel targets",
+  "section": "5",
+  "pages": null,
+  "header": [
+   "Channel",
+   "First response",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "Phone",
+    "Answer within 60 seconds",
+    "Offer callback if the queue exceeds 5 minutes"
+   ],
+   [
+    "Chat and WhatsApp",
+    "2 minutes",
+    "No more than 3 concurrent chats per agent"
+   ],
+   [
+    "Email",
+    "1 business day",
+    "Use the ticket number in the subject"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SOP-T3",
+  "title": "Quality scorecard",
+  "section": "5",
+  "pages": null,
+  "header": [
+   "Criterion",
+   "Weight",
+   "Pass condition"
+  ],
+  "rows": [
+   [
+    "Identity verification",
+    "25%",
+    "Completed before any account detail is shared"
+   ],
+   [
+    "Policy accuracy",
+    "30%",
+    "Correct version and section applied"
+   ],
+   [
+    "Resolution and next step",
+    "25%",
+    "Owner and date stated"
+   ],
+   [
+    "Tone and clarity",
+    "20%",
+    "Plain language, no blame"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

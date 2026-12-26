@@ -1,0 +1,560 @@
+{
+ "page_count": 5,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. Purpose and scope",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1.1",
+   "heading": "1.1 Definitions",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Eligibility",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "section": "2.1",
+   "heading": "2.1 General conditions",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2.2",
+   "heading": "2.2 Return periods by category",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2.3",
+   "heading": "2.3 Required documents",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2.4",
+   "heading": "2.4 Exceptions",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. How to return an item",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Faulty, damaged and wrong items",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "4.1",
+   "heading": "4.1 Reporting time limits",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "4.2",
+   "heading": "4.2 Remedy by age of fault",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Fees and deductions",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Refunds",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "section": "6.1",
+   "heading": "6.1 Method and timing",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "6.2",
+   "heading": "6.2 What is refunded",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "6.3",
+   "heading": "6.3 Replacements",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Relationship with warranty",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "8",
+   "heading": "8. Revision history and references",
+   "pages": [
+    5
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-POL-RET-002\ndocument_name | Return and Refund Policy\ndocument_type | policy\ncategory | company_policy\nversion | 2.0\nstatus | active\ncreated_at | 2026-01-20\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Customer Experience\naccess_level | public\nlanguage | en-LK\nauthor | Nadeesha Perera (Policy Lead)\nlast_updated | 2026-02-12",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. Purpose and scope",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This policy sets out how customers of ShopSphere may return goods bought through www.shopsphere.example, the ShopSphere app or the telephone sales desk, and how refunds, replacements and repairs are decided. It covers electronics, home appliances, clothing and accessories delivered anywhere in Sri Lanka. All amounts are in Sri Lankan Rupees (LKR).",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This is Version 2.0. It is effective from 1 March 2026 and applies to every order delivered on or after that date. It supersedes SS-POL-RET-001 (Version 1.0), which expired on 28 February 2026. Where any older document, message or web page disagrees with this policy, this policy takes precedence.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "IMPORTANT: Current return window\nEligible items may be returned within 30 calendar days of the delivery date. The former 14-day window belongs to the expired Version 1.0 and must not be applied.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1.1",
+   "pages": [
+    1
+   ],
+   "text": "1.1 Definitions",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "1.1",
+   "pages": [
+    1
+   ],
+   "text": "• Delivery date: the date the courier records the parcel as Delivered (see SS-TRB-TRK-001).\n• Return window: the number of calendar days, counted from the day after delivery, in which a return request must be submitted.\n• Change-of-mind return: a return where the item is not faulty, damaged or wrongly supplied.\n• DOA (dead on arrival): a fault found and reported within 7 calendar days of delivery.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "2. Eligibility",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "2.1 General conditions",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "A return is accepted when all of the following are true:",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "1) The request is submitted inside the return window.\n2) The customer can show proof of purchase (see section 2.3).\n3) The item is complete, including:\n  a) the original box and protective inserts;\n  b) all chargers, cables, remotes, manuals and free gifts;\n    i) a missing free gift is deducted from the refund at its listed value.\n4) The item is unused apart from reasonable testing, unless it is faulty.\n5) Any account lock, screen lock or activation lock has been removed from the device.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.2",
+   "pages": [
+    2
+   ],
+   "text": "2.2 Return periods by category",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "2.2",
+   "pages": [
+    2
+   ],
+   "text": "Table RET-T1: Return periods, conditions and refund eligibility\nProduct category | Return period | Condition | Refund eligibility\nElectronics (phones, laptops, tablets, TVs, audio, wearables) | 30 days | Unused, complete, locks removed | Eligible\nSmall home appliances (30 kg or less) | 30 days | Unused, complete, original packaging | Eligible\nLarge home appliances (over 30 kg) | 30 days | Not installed or run* | Eligible*\nClothing | 30 days | Unworn, unwashed, tags attached | Eligible\nAccessories (bags, watches, cables, chargers) | 30 days | Unused, complete | Eligible\nInnerwear, swimwear and socks | Not accepted | Any | Not eligible\nPersonal care | Not accepted | Opened | Not eligible\nDigital products (software keys, gift cards) | Not accepted | Delivered or revealed | Not eligible\n* An installed or used large appliance can be returned only if it is faulty. See section 4.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.3",
+   "pages": [
+    2
+   ],
+   "text": "2.3 Required documents",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.3",
+   "pages": [
+    2
+   ],
+   "text": "• Order number in the form SS-ORD-YYYY-NNNNNN.\n• Invoice or order confirmation email.\n• For faults: a short description and, where possible, a photo or video.\n  • Transit damage needs photos of the outer carton and the item.\n  • Wrong item needs a photo of the shipping label.\n• For cash on delivery refunds: bank account details, entered only in the secure returns form.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.4",
+   "pages": [
+    2
+   ],
+   "text": "2.4 Exceptions",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.4",
+   "pages": [
+    2
+   ],
+   "text": "The following cannot be returned for change of mind:",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.4",
+   "pages": [
+    2,
+    3
+   ],
+   "text": "• Personal care products and personal care appliances once the seal is opened.\n• Digital products, including software licences, game codes and gift cards.\n• Earphones and earbuds (for example SS-EL-501 and SS-EL-502) once the hygiene seal is broken.\n• Innerwear, swimwear and socks (for example SS-CL-301).\n• Items marked Final Sale on the product page and on the invoice.\n• Items damaged by the customer, including liquid damage and unauthorised repair.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "2.4",
+   "pages": [
+    3
+   ],
+   "text": "NOTE: Faulty items are different\nAn exception to change-of-mind returns never removes the rights for a faulty, damaged or wrong item. Opened earbuds that are defective are still covered by section 4 and by the warranty.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "3. How to return an item",
+   "in_image": false
+  },
+  {
+   "type": "flow",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "Figure: Return request process\nCustomer submits request online, in app or by phone\nInside the 30-day window? -> otherwise: Check warranty cover under SS-POL-WAR-001\nCategory and condition eligible? -> otherwise: Explain the exception in section 2.4; faulty items go to section 4\nReturn Merchandise Authorisation (RMA) issued, valid for 7 days\nCourier pickup, or drop-off at the Returns Centre\nInspection passed (within 3 business days)? -> otherwise: Item sent back to customer with written reasons\nRefund initiated within 2 business days of approval",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "1) Submit the request from \"My Orders\", or call +94 11 000 4567.\n2) Receive an RMA number. The RMA is valid for 7 calendar days; hand over the parcel within that time.\n3) Pack the item:\n  a) use the original box inside an outer carton;\n  b) write the RMA number on the outer carton, not on the product box.\n4) Hand the parcel to the ShopSphere courier or drop it at ShopSphere Returns Centre, Warehouse 2, Sample Industrial Road, Peliyagoda.\n5) Keep the pickup receipt until the refund arrives.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    3
+   ],
+   "text": "4. Faulty, damaged and wrong items",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": [
+    4
+   ],
+   "text": "4.1 Reporting time limits",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.1",
+   "pages": [
+    4
+   ],
+   "text": "Visible transit damage must be reported within 48 hours of delivery (see SS-POL-SHP-001 section 6). A wrong or incomplete item should be reported as soon as noticed and no later than 30 days after delivery.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "4.2 Remedy by age of fault",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "Table RET-T2: Remedies for faulty items\nDays after delivery | Remedy | Who chooses | Inspection\n0-7 (DOA) | Replacement or full refund | Customer | Required\n8-30 | Repair, replacement or refund after inspection | ShopSphere, after assessment | Required\n31 onwards | Warranty service under SS-POL-WAR-001 | As per warranty terms | Service centre assessment",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "Delivery charges are refunded, and return pickup is free, when the item is faulty, transit damaged or wrongly supplied.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    4
+   ],
+   "text": "5. Fees and deductions",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5",
+   "pages": [
+    4
+   ],
+   "text": "Table RET-T3: Restocking fees and return shipping for Version 2.0\nReturn reason | Restocking fee | Return pickup charge\nChange of mind: electronics, box opened | 10% of item price | Standard rate for the customer's zone†\nChange of mind: home appliances, box opened | 10% of item price | Standard rate for the customer's zone†\nChange of mind: electronics or appliances, factory sealed | 0% | Standard rate for the customer's zone†\nChange of mind: clothing and accessories | 0% | Standard rate for the customer's zone†\nFaulty, damaged in transit or wrong item | 0% | Free\n† Rates by zone and weight are in SS-LOG-RAT-001 section 2. Drop-off at the Returns Centre is free.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5",
+   "pages": [
+    4
+   ],
+   "text": "Example: an opened SS-EL-102 bought for LKR 79,900 and returned for change of mind loses a 10% restocking fee of LKR 7,990, so the item refund is LKR 71,910 before any pickup charge.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    4
+   ],
+   "text": "6. Refunds",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.1",
+   "pages": [
+    4
+   ],
+   "text": "6.1 Method and timing",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.1",
+   "pages": [
+    4
+   ],
+   "text": "Refunds go back to the original payment method where possible. The full rules are in SS-FIN-PAY-001 section 5.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "6.1",
+   "pages": [
+    4
+   ],
+   "text": "Table RET-T4: Refund timelines after approval\nOriginal payment method | Refund destination | Time after initiation\nCredit or debit card | Same card | 7-14 business days\nBank transfer | Customer bank account | 3-5 business days\nShopSphere Wallet | Wallet | Within 24 hours\nCash on delivery | Bank account or Wallet (customer choice) | 5-7 business days (bank); within 24 hours (Wallet)\nCard instalment plan | Instalment reversal by issuing bank | 14-21 business days",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.2",
+   "pages": [
+    5
+   ],
+   "text": "6.2 What is refunded",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6.2",
+   "pages": [
+    5
+   ],
+   "text": "• Item price paid, after discounts.\n• Original delivery fee only for faulty, damaged or wrong items.\n• Cash on delivery handling fee only for faulty, damaged or wrong items.\n• Less any restocking fee or missing-gift deduction.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.3",
+   "pages": [
+    5
+   ],
+   "text": "6.3 Replacements",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.3",
+   "pages": [
+    5
+   ],
+   "text": "A replacement is dispatched within 2 business days of inspection approval, subject to stock. If no stock is available within 10 business days, a full refund is offered.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    5
+   ],
+   "text": "7. Relationship with warranty",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7",
+   "pages": [
+    5
+   ],
+   "text": "The return window and the warranty are separate. A return decides whether ShopSphere takes the item back; a warranty covers repair of manufacturing faults for a longer period. Warranty conditions, including exclusions for liquid and physical damage, are in SS-POL-WAR-001. A return rejected only because the window has closed may still qualify for warranty service.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "7",
+   "pages": [
+    5
+   ],
+   "text": "WARNING: Data and accounts\nBack up and erase personal data before handing over a phone, tablet, laptop or watch. ShopSphere cannot recover data, and a device with an activation lock will be sent back uninspected.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": [
+    5
+   ],
+   "text": "8. Revision history and references",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "8",
+   "pages": [
+    5
+   ],
+   "text": "Table RET-T5: Revision history\nVersion | Effective from | Effective until | Summary of change\n1.0 | 1 January 2024 | 28 February 2026 | Original policy (SS-POL-RET-001), 14-day window. Expired.\n2.0 | 1 March 2026 | Open ended | 30-day window, lower restocking fee, Wallet refunds, free pickup for faults. Current.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8",
+   "pages": [
+    5
+   ],
+   "text": "• Change summary for customers: SS-POL-RET-UPD-001.\n• Shipping and damage reporting: SS-POL-SHP-001.\n• Warranty: SS-POL-WAR-001.\n• Payments and refunds: SS-FIN-PAY-001.",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

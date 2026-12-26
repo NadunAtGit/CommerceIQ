@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-PRD-APL-001",
+ "document_name": "Home Appliances Product Catalogue",
+ "document_type": "catalogue",
+ "category": "product_documentation",
+ "version": "2026.3",
+ "status": "active",
+ "created_at": "2025-01-10",
+ "effective_from": "2026-10-01",
+ "effective_until": null,
+ "department": "Merchandising",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Dinithi Silva (Category Manager)",
+ "last_updated": "2026-09-28"
+}

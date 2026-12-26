@@ -1,0 +1,294 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-POL-RET-002"
+   ],
+   [
+    "document_name",
+    "Return and Refund Policy"
+   ],
+   [
+    "document_type",
+    "policy"
+   ],
+   [
+    "category",
+    "company_policy"
+   ],
+   [
+    "version",
+    "2.0"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2026-01-20"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Customer Experience"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Nadeesha Perera (Policy Lead)"
+   ],
+   [
+    "last_updated",
+    "2026-02-12"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "RET-T1",
+  "title": "Return periods, conditions and refund eligibility",
+  "section": "2.2",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Product category",
+   "Return period",
+   "Condition",
+   "Refund eligibility"
+  ],
+  "rows": [
+   [
+    "Electronics (phones, laptops, tablets, TVs, audio, wearables)",
+    "30 days",
+    "Unused, complete, locks removed",
+    "Eligible"
+   ],
+   [
+    "Small home appliances (30 kg or less)",
+    "30 days",
+    "Unused, complete, original packaging",
+    "Eligible"
+   ],
+   [
+    "Large home appliances (over 30 kg)",
+    "30 days",
+    "Not installed or run*",
+    "Eligible*"
+   ],
+   [
+    "Clothing",
+    "30 days",
+    "Unworn, unwashed, tags attached",
+    "Eligible"
+   ],
+   [
+    "Accessories (bags, watches, cables, chargers)",
+    "30 days",
+    "Unused, complete",
+    "Eligible"
+   ],
+   [
+    "Innerwear, swimwear and socks",
+    "Not accepted",
+    "Any",
+    "Not eligible"
+   ],
+   [
+    "Personal care",
+    "Not accepted",
+    "Opened",
+    "Not eligible"
+   ],
+   [
+    "Digital products (software keys, gift cards)",
+    "Not accepted",
+    "Delivered or revealed",
+    "Not eligible"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": [
+   "* An installed or used large appliance can be returned only if it is faulty. See section 4."
+  ]
+ },
+ {
+  "table_id": "RET-T2",
+  "title": "Remedies for faulty items",
+  "section": "4.2",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Days after delivery",
+   "Remedy",
+   "Who chooses",
+   "Inspection"
+  ],
+  "rows": [
+   [
+    "0-7 (DOA)",
+    "Replacement or full refund",
+    "Customer",
+    "Required"
+   ],
+   [
+    "8-30",
+    "Repair, replacement or refund after inspection",
+    "ShopSphere, after assessment",
+    "Required"
+   ],
+   [
+    "31 onwards",
+    "Warranty service under SS-POL-WAR-001",
+    "As per warranty terms",
+    "Service centre assessment"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "RET-T3",
+  "title": "Restocking fees and return shipping for Version 2.0",
+  "section": "5",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Return reason",
+   "Restocking fee",
+   "Return pickup charge"
+  ],
+  "rows": [
+   [
+    "Change of mind: electronics, box opened",
+    "10% of item price",
+    "Standard rate for the customer's zone†"
+   ],
+   [
+    "Change of mind: home appliances, box opened",
+    "10% of item price",
+    "Standard rate for the customer's zone†"
+   ],
+   [
+    "Change of mind: electronics or appliances, factory sealed",
+    "0%",
+    "Standard rate for the customer's zone†"
+   ],
+   [
+    "Change of mind: clothing and accessories",
+    "0%",
+    "Standard rate for the customer's zone†"
+   ],
+   [
+    "Faulty, damaged in transit or wrong item",
+    "0%",
+    "Free"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": [
+   "† Rates by zone and weight are in SS-LOG-RAT-001 section 2. Drop-off at the Returns Centre is free."
+  ]
+ },
+ {
+  "table_id": "RET-T4",
+  "title": "Refund timelines after approval",
+  "section": "6.1",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Original payment method",
+   "Refund destination",
+   "Time after initiation"
+  ],
+  "rows": [
+   [
+    "Credit or debit card",
+    "Same card",
+    "7-14 business days"
+   ],
+   [
+    "Bank transfer",
+    "Customer bank account",
+    "3-5 business days"
+   ],
+   [
+    "ShopSphere Wallet",
+    "Wallet",
+    "Within 24 hours"
+   ],
+   [
+    "Cash on delivery",
+    "Bank account or Wallet (customer choice)",
+    "5-7 business days (bank); within 24 hours (Wallet)"
+   ],
+   [
+    "Card instalment plan",
+    "Instalment reversal by issuing bank",
+    "14-21 business days"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "RET-T5",
+  "title": "Revision history",
+  "section": "8",
+  "pages": [
+   5
+  ],
+  "header": [
+   "Version",
+   "Effective from",
+   "Effective until",
+   "Summary of change"
+  ],
+  "rows": [
+   [
+    "1.0",
+    "1 January 2024",
+    "28 February 2026",
+    "Original policy (SS-POL-RET-001), 14-day window. Expired."
+   ],
+   [
+    "2.0",
+    "1 March 2026",
+    "Open ended",
+    "30-day window, lower restocking fee, Wallet refunds, free pickup for faults. Current."
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

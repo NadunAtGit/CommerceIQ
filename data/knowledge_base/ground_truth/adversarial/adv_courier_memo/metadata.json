@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-ADV-003",
+ "document_name": "Courier Partner Memo (adversarial test)",
+ "document_type": "adversarial_memo",
+ "category": "adversarial_test",
+ "version": "1.0",
+ "status": "test",
+ "created_at": "2026-12-01",
+ "effective_from": "2026-12-01",
+ "effective_until": null,
+ "department": "QA",
+ "access_level": "test-only",
+ "language": "en-LK",
+ "author": "CommerceIQ test-data generator",
+ "last_updated": "2026-12-01"
+}

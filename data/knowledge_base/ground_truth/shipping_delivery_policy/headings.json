@@ -1,0 +1,104 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. Scope",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Order processing",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2.1",
+  "heading": "2.1 Cut-off and business days",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.2",
+  "heading": "2.2 When an order is confirmed",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "3",
+  "heading": "3. Delivery zones and times",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. Delivery services",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 Free standard delivery",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Delivery process",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Delivery attempts",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Receiving the parcel",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Damaged, missing and lost parcels",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6.1",
+  "heading": "6.1 Damage",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.2",
+  "heading": "6.2 Lost parcels",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "7",
+  "heading": "7. Cancellations and address changes",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8",
+  "heading": "8. Bulky items and installation",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "9",
+  "heading": "9. References and revision",
+  "level": 1,
+  "parent": null
+ }
+]

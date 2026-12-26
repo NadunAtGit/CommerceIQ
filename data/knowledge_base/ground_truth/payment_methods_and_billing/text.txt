@@ -1,0 +1,160 @@
+Payment Methods and Billing Guide
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-FIN-PAY-001
+document_name | Payment Methods and Billing Guide
+document_type | guide
+category | payments
+version | 2.2
+status | active
+created_at | 2024-02-01
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | Finance
+access_level | public
+language | en-LK
+author | Sanjeewa Bandara (Finance Operations)
+last_updated | 2026-03-01
+
+1. Overview
+
+This guide explains how to pay ShopSphere, how invoices work and how refunds are processed. All prices are charged in Sri Lankan Rupees and include applicable taxes. ShopSphere staff never ask for a full card number, CVV, PIN or one-time password.
+
+WARNING: Payment scams
+ShopSphere will never ask you to pay into a personal bank account or to share an OTP by phone, SMS or chat.
+
+2. Payment methods
+
+2.1 Cards
+
+Visa, Mastercard and American Express credit and debit cards are accepted online. Cards are verified with a one-time password from the issuing bank. Card details are handled by the payment gateway and are not stored by ShopSphere.
+
+2.2 Bank transfer
+
+1) Choose Bank Transfer at checkout.
+2) Transfer the exact total within 48 hours.
+3) Use the order number as the reference.
+4) Upload the slip in My Orders.
+
+Verification takes up to 1 business day. The order is cancelled if payment is not received within 48 hours.
+
+2.3 ShopSphere Wallet
+
+A stored balance used for refunds and gift cards. It cannot be withdrawn as cash, except where it holds a refund that the customer asks to move to a bank account within 30 days.
+
+2.4 Gift cards
+
+Gift cards are digital products: valid for 12 months and not returnable.
+
+3. Cash on delivery
+
+• Maximum order value: LKR 50,000.
+• Handling fee: LKR 250.
+• Not available for:
+  • gift cards and software keys;
+  • Same-day delivery;
+  • parcels over 30 kg.
+• Pay the courier in cash; keep the printed receipt.
+• After 2 refused COD orders, the option may be withdrawn from the account.
+
+4. Instalment plans
+
+Available on card orders of LKR 25,000 or more with participating banks.
+
+Table PAY-T1: Instalment plans
+Tenure | Handling fee | Minimum order | Participating banks*
+3 months | 0% | LKR 25,000 | Lanka Unity Bank; Serendib Commercial Bank; Harbour Savings Bank
+6 months | 3% | LKR 25,000 | Lanka Unity Bank; Serendib Commercial Bank
+12 months | 8% | LKR 50,000 | Lanka Unity Bank
+* Fictional banks used for this dataset. The handling fee is charged once on the order total and is added to the first instalment.
+
+Table PAY-T2: Payment method comparison
+Method | Order limit | Extra fee | Order confirmed | Refund time after initiation
+Credit or debit card | No ShopSphere limit | None | Immediately | 7-14 business days
+Bank transfer | No ShopSphere limit | Bank charges, if any | Within 1 business day | 3-5 business days
+ShopSphere Wallet | Wallet balance | None | Immediately | Within 24 hours
+Cash on delivery | LKR 50,000 | LKR 250 | After checks | 5-7 business days (bank) or 24 hours (Wallet)
+Instalments | From LKR 25,000 | 0%, 3% or 8% | Immediately | 14-21 business days
+
+5. Refund processing
+
+Refund eligibility is decided under SS-POL-RET-002. This section describes how an approved refund is paid.
+
+Figure: Refund processing
+Return inspected and approved (within 3 business days of receipt)
+Refund initiated by Finance within 2 business days
+Original method able to receive funds? -> otherwise: Offer ShopSphere Wallet or verified bank transfer
+Refund sent; customer receives a reference number by email
+Received within the stated time? -> otherwise: Support opens a trace with the reference number (SS-SUP-ESC-001)
+Case closed
+
+5.1 Refunds for cancelled orders
+
+A prepaid order cancelled before dispatch is refunded in full. The refund is initiated within 2 business days and follows the timelines in Table PAY-T2.
+
+5.2 Split payments
+
+Where an order was paid partly from Wallet and partly by card, each part is refunded to its source, Wallet first.
+
+5.3 Instalment refunds
+
+The bank reverses the instalment plan. The handling fee is refunded only when the return is for a faulty, damaged or wrong item.
+
+6. Billing and invoices
+
+• An electronic invoice is emailed when the order is dispatched.
+• Invoices can be downloaded from My Orders for 24 months.
+• Company invoices:
+  • add the registered company name before payment;
+  • the name cannot be changed after dispatch.
+• The invoice is the proof of purchase for returns and warranty.
+
+7. Failed and duplicate payments
+
+7.1 Failed payment with money deducted
+
+The gateway hold is released by the bank, usually within 7 business days. No order is created, so no refund is raised by ShopSphere.
+
+7.2 Charged twice
+
+Send both transaction references. Finance verifies within 2 business days and refunds the duplicate to the same card.
+
+7.3 Declined card
+
+Check the card's online payment setting and limit, then retry after 15 minutes. After 5 failed attempts checkout is locked for 1 hour.
+
+8. Billing queries and security
+
+Table PAY-T3: Common billing queries
+Query | What to do | Response time
+Invoice shows the wrong name | Ask before dispatch; an issued invoice is corrected by credit note and reissue | 2 business days
+Price changed after ordering | The price on the order confirmation applies; no action needed | Immediate
+Promo code not applied | Contact support before the order is Packed with the code and order number | 1 business day
+Wallet balance looks wrong | Request a Wallet statement showing credits, debits and reference numbers | 2 business days
+Unknown ShopSphere charge on card | Report to the card issuer and to ShopSphere with the last 4 digits only | 1 business day
+COD receipt lost | Download the invoice from My Orders | Immediate
+
+8.1 Disputes and chargebacks
+
+1) Contact ShopSphere first; most cases are a pending hold that has not yet been released.
+2) If a chargeback is raised with the bank, ShopSphere pauses any parallel refund to avoid paying twice.
+3) Finance supplies the invoice and delivery proof to the gateway within 5 business days.
+4) The bank's decision is final for the chargeback; ShopSphere policy rights are unaffected.
+
+8.2 Protecting your account
+
+• Use a password that you do not use elsewhere.
+• Check that the address bar shows www.shopsphere.example before paying.
+• Never send card photos or OTPs to anyone, including someone claiming to be support.
+• Report a suspicious message to support@shopsphere.example.
+  • Keep the message and the sender's number.
+  • Do not click its links.
+
+9. References
+
+• Returns: SS-POL-RET-002.
+• Delivery charges: SS-LOG-RAT-001.
+• Escalation of missing refunds: SS-SUP-ESC-001.

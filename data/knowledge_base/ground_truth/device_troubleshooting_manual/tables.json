@@ -1,0 +1,299 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-TRB-DEV-001"
+   ],
+   [
+    "document_name",
+    "Device Troubleshooting Manual"
+   ],
+   [
+    "document_type",
+    "manual"
+   ],
+   [
+    "category",
+    "troubleshooting"
+   ],
+   [
+    "version",
+    "4.2"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2024-05-01"
+   ],
+   [
+    "effective_from",
+    "2026-10-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "After-Sales Service"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Imalka Fernando (Service Head)"
+   ],
+   [
+    "last_updated",
+    "2026-10-05"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "TRB-CODES",
+  "title": "Error and indicator codes",
+  "section": "11",
+  "pages": [
+   8,
+   9
+  ],
+  "header": [
+   "Device",
+   "Code or indicator",
+   "Meaning",
+   "First action",
+   "Raise a claim when"
+  ],
+  "rows": [
+   [
+    "TV",
+    "E-HDMI",
+    "Handshake failure on HDMI input",
+    "Reseat cable, try another port",
+    "Fails on two different ports and cables"
+   ],
+   [
+    "TV",
+    "E-NET",
+    "App cannot reach network",
+    "Restart router and TV",
+    "Other devices connect but the TV does not"
+   ],
+   [
+    "TV",
+    "E-OTA",
+    "Software update failed",
+    "Retry on a stable connection",
+    "Update fails three times on a stable network"
+   ],
+   [
+    "Washer",
+    "E1",
+    "No water inlet",
+    "Open tap, clean inlet filter",
+    "Inlet filter is clean and water pressure is normal but E1 returns"
+   ],
+   [
+    "Washer",
+    "E2",
+    "Drain timeout",
+    "Check hose and pump filter",
+    "Water remains after the pump filter is cleaned"
+   ],
+   [
+    "Washer",
+    "E3",
+    "Unbalanced load",
+    "Redistribute laundry",
+    "Returns with an evenly spread load on a level floor"
+   ],
+   [
+    "Washer",
+    "E4",
+    "Door or lid not locked",
+    "Close firmly, restart",
+    "Door is shut firmly and the code stays"
+   ],
+   [
+    "Washer",
+    "F8",
+    "Water sensor fault",
+    "Book a technician",
+    "Appears again after one restart"
+   ],
+   [
+    "AC",
+    "F1",
+    "Indoor temperature sensor fault",
+    "Book a technician",
+    "Any occurrence; do not reset repeatedly"
+   ],
+   [
+    "AC",
+    "F2",
+    "Indoor coil sensor fault",
+    "Book a technician",
+    "Any occurrence; note when the unit last cooled"
+   ],
+   [
+    "AC",
+    "E5",
+    "Over-current protection",
+    "Switch off 30 minutes; if repeated, book",
+    "Trips a second time the same day"
+   ],
+   [
+    "AC",
+    "H6",
+    "Indoor fan motor not responding",
+    "Book a technician",
+    "Fan does not spin after a power cycle"
+   ],
+   [
+    "AC",
+    "C5",
+    "Communication setting error",
+    "Book a technician",
+    "Persists after isolating power for 10 minutes"
+   ],
+   [
+    "Microwave",
+    "SE",
+    "Keypad stuck",
+    "Unplug for 5 minutes",
+    "Key remains stuck after the panel is cleaned and dry"
+   ],
+   [
+    "Microwave",
+    "E-03",
+    "Humidity or temperature sensor",
+    "Book service",
+    "Code returns after the cavity has cooled"
+   ],
+   [
+    "Router",
+    "LED red",
+    "No WAN connection",
+    "Check modem and cable",
+    "Cable is proven good and the modem is online"
+   ],
+   [
+    "Router",
+    "LED blinking amber",
+    "Firmware update in progress",
+    "Wait 5 minutes; do not unplug",
+    "Amber continues for more than 15 minutes"
+   ],
+   [
+    "Earbuds",
+    "Red flash x3",
+    "Battery critically low",
+    "Charge the case 30 minutes",
+    "Still flashes after a full charge of the case"
+   ],
+   [
+    "Power bank",
+    "All LEDs blinking",
+    "Protection mode",
+    "Disconnect, charge for 1 hour",
+    "LEDs still blink after one hour on a 10 W adapter"
+   ],
+   [
+    "Laptop",
+    "2 beeps",
+    "Memory not detected",
+    "Service centre",
+    "Beeps continue at every start"
+   ],
+   [
+    "Laptop",
+    "Amber blink",
+    "Battery fault",
+    "Service centre",
+    "Blinks with the supplied adapter connected"
+   ],
+   [
+    "Fridge",
+    "E0",
+    "Freezer sensor fault",
+    "Book a technician",
+    "Any occurrence; keep the door closed to protect food"
+   ],
+   [
+    "Fridge",
+    "E1",
+    "Fresh food sensor fault",
+    "Book a technician",
+    "Any occurrence; move perishable food if warming"
+   ],
+   [
+    "Fridge",
+    "dH",
+    "Defrost heater fault",
+    "Book a technician",
+    "Frost builds up again after a manual defrost"
+   ],
+   [
+    "Vacuum",
+    "Motor stops",
+    "Thermal cut-out",
+    "Cool 30 minutes, clear blockage",
+    "Cuts out again after filter and hose are cleared"
+   ],
+   [
+    "Purifier",
+    "Red indicator",
+    "Filter life ended",
+    "Replace cartridge",
+    "Indicator stays red after a new cartridge is fitted"
+   ],
+   [
+    "Kettle",
+    "Switches off at once",
+    "Boil-dry protection",
+    "Add water, wait 10 minutes",
+    "Switches off with water above the minimum mark"
+   ],
+   [
+    "Rice cooker",
+    "Stays on Warm",
+    "Pot not seated or wet base",
+    "Dry and reseat the pot",
+    "Stays on Warm with a dry, correctly seated pot"
+   ],
+   [
+    "Watch",
+    "Charging icon loop",
+    "Dirty contacts",
+    "Wipe contacts with a dry cloth",
+    "Loop continues after contacts are cleaned"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": [
+   "If a code is not listed, record it exactly and contact support."
+  ]
+ }
+]

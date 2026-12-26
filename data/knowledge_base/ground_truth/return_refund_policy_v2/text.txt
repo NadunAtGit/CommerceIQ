@@ -1,0 +1,180 @@
+Return and Refund Policy
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-POL-RET-002
+document_name | Return and Refund Policy
+document_type | policy
+category | company_policy
+version | 2.0
+status | active
+created_at | 2026-01-20
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | Customer Experience
+access_level | public
+language | en-LK
+author | Nadeesha Perera (Policy Lead)
+last_updated | 2026-02-12
+
+1. Purpose and scope
+
+This policy sets out how customers of ShopSphere may return goods bought through www.shopsphere.example, the ShopSphere app or the telephone sales desk, and how refunds, replacements and repairs are decided. It covers electronics, home appliances, clothing and accessories delivered anywhere in Sri Lanka. All amounts are in Sri Lankan Rupees (LKR).
+
+This is Version 2.0. It is effective from 1 March 2026 and applies to every order delivered on or after that date. It supersedes SS-POL-RET-001 (Version 1.0), which expired on 28 February 2026. Where any older document, message or web page disagrees with this policy, this policy takes precedence.
+
+IMPORTANT: Current return window
+Eligible items may be returned within 30 calendar days of the delivery date. The former 14-day window belongs to the expired Version 1.0 and must not be applied.
+
+1.1 Definitions
+
+• Delivery date: the date the courier records the parcel as Delivered (see SS-TRB-TRK-001).
+• Return window: the number of calendar days, counted from the day after delivery, in which a return request must be submitted.
+• Change-of-mind return: a return where the item is not faulty, damaged or wrongly supplied.
+• DOA (dead on arrival): a fault found and reported within 7 calendar days of delivery.
+
+2. Eligibility
+
+2.1 General conditions
+
+A return is accepted when all of the following are true:
+
+1) The request is submitted inside the return window.
+2) The customer can show proof of purchase (see section 2.3).
+3) The item is complete, including:
+  a) the original box and protective inserts;
+  b) all chargers, cables, remotes, manuals and free gifts;
+    i) a missing free gift is deducted from the refund at its listed value.
+4) The item is unused apart from reasonable testing, unless it is faulty.
+5) Any account lock, screen lock or activation lock has been removed from the device.
+
+2.2 Return periods by category
+
+Table RET-T1: Return periods, conditions and refund eligibility
+Product category | Return period | Condition | Refund eligibility
+Electronics (phones, laptops, tablets, TVs, audio, wearables) | 30 days | Unused, complete, locks removed | Eligible
+Small home appliances (30 kg or less) | 30 days | Unused, complete, original packaging | Eligible
+Large home appliances (over 30 kg) | 30 days | Not installed or run* | Eligible*
+Clothing | 30 days | Unworn, unwashed, tags attached | Eligible
+Accessories (bags, watches, cables, chargers) | 30 days | Unused, complete | Eligible
+Innerwear, swimwear and socks | Not accepted | Any | Not eligible
+Personal care | Not accepted | Opened | Not eligible
+Digital products (software keys, gift cards) | Not accepted | Delivered or revealed | Not eligible
+* An installed or used large appliance can be returned only if it is faulty. See section 4.
+
+2.3 Required documents
+
+• Order number in the form SS-ORD-YYYY-NNNNNN.
+• Invoice or order confirmation email.
+• For faults: a short description and, where possible, a photo or video.
+  • Transit damage needs photos of the outer carton and the item.
+  • Wrong item needs a photo of the shipping label.
+• For cash on delivery refunds: bank account details, entered only in the secure returns form.
+
+2.4 Exceptions
+
+The following cannot be returned for change of mind:
+
+• Personal care products and personal care appliances once the seal is opened.
+• Digital products, including software licences, game codes and gift cards.
+• Earphones and earbuds (for example SS-EL-501 and SS-EL-502) once the hygiene seal is broken.
+• Innerwear, swimwear and socks (for example SS-CL-301).
+• Items marked Final Sale on the product page and on the invoice.
+• Items damaged by the customer, including liquid damage and unauthorised repair.
+
+NOTE: Faulty items are different
+An exception to change-of-mind returns never removes the rights for a faulty, damaged or wrong item. Opened earbuds that are defective are still covered by section 4 and by the warranty.
+
+3. How to return an item
+
+Figure: Return request process
+Customer submits request online, in app or by phone
+Inside the 30-day window? -> otherwise: Check warranty cover under SS-POL-WAR-001
+Category and condition eligible? -> otherwise: Explain the exception in section 2.4; faulty items go to section 4
+Return Merchandise Authorisation (RMA) issued, valid for 7 days
+Courier pickup, or drop-off at the Returns Centre
+Inspection passed (within 3 business days)? -> otherwise: Item sent back to customer with written reasons
+Refund initiated within 2 business days of approval
+
+1) Submit the request from "My Orders", or call +94 11 000 4567.
+2) Receive an RMA number. The RMA is valid for 7 calendar days; hand over the parcel within that time.
+3) Pack the item:
+  a) use the original box inside an outer carton;
+  b) write the RMA number on the outer carton, not on the product box.
+4) Hand the parcel to the ShopSphere courier or drop it at ShopSphere Returns Centre, Warehouse 2, Sample Industrial Road, Peliyagoda.
+5) Keep the pickup receipt until the refund arrives.
+
+4. Faulty, damaged and wrong items
+
+4.1 Reporting time limits
+
+Visible transit damage must be reported within 48 hours of delivery (see SS-POL-SHP-001 section 6). A wrong or incomplete item should be reported as soon as noticed and no later than 30 days after delivery.
+
+4.2 Remedy by age of fault
+
+Table RET-T2: Remedies for faulty items
+Days after delivery | Remedy | Who chooses | Inspection
+0-7 (DOA) | Replacement or full refund | Customer | Required
+8-30 | Repair, replacement or refund after inspection | ShopSphere, after assessment | Required
+31 onwards | Warranty service under SS-POL-WAR-001 | As per warranty terms | Service centre assessment
+
+Delivery charges are refunded, and return pickup is free, when the item is faulty, transit damaged or wrongly supplied.
+
+5. Fees and deductions
+
+Table RET-T3: Restocking fees and return shipping for Version 2.0
+Return reason | Restocking fee | Return pickup charge
+Change of mind: electronics, box opened | 10% of item price | Standard rate for the customer's zone†
+Change of mind: home appliances, box opened | 10% of item price | Standard rate for the customer's zone†
+Change of mind: electronics or appliances, factory sealed | 0% | Standard rate for the customer's zone†
+Change of mind: clothing and accessories | 0% | Standard rate for the customer's zone†
+Faulty, damaged in transit or wrong item | 0% | Free
+† Rates by zone and weight are in SS-LOG-RAT-001 section 2. Drop-off at the Returns Centre is free.
+
+Example: an opened SS-EL-102 bought for LKR 79,900 and returned for change of mind loses a 10% restocking fee of LKR 7,990, so the item refund is LKR 71,910 before any pickup charge.
+
+6. Refunds
+
+6.1 Method and timing
+
+Refunds go back to the original payment method where possible. The full rules are in SS-FIN-PAY-001 section 5.
+
+Table RET-T4: Refund timelines after approval
+Original payment method | Refund destination | Time after initiation
+Credit or debit card | Same card | 7-14 business days
+Bank transfer | Customer bank account | 3-5 business days
+ShopSphere Wallet | Wallet | Within 24 hours
+Cash on delivery | Bank account or Wallet (customer choice) | 5-7 business days (bank); within 24 hours (Wallet)
+Card instalment plan | Instalment reversal by issuing bank | 14-21 business days
+
+6.2 What is refunded
+
+• Item price paid, after discounts.
+• Original delivery fee only for faulty, damaged or wrong items.
+• Cash on delivery handling fee only for faulty, damaged or wrong items.
+• Less any restocking fee or missing-gift deduction.
+
+6.3 Replacements
+
+A replacement is dispatched within 2 business days of inspection approval, subject to stock. If no stock is available within 10 business days, a full refund is offered.
+
+7. Relationship with warranty
+
+The return window and the warranty are separate. A return decides whether ShopSphere takes the item back; a warranty covers repair of manufacturing faults for a longer period. Warranty conditions, including exclusions for liquid and physical damage, are in SS-POL-WAR-001. A return rejected only because the window has closed may still qualify for warranty service.
+
+WARNING: Data and accounts
+Back up and erase personal data before handing over a phone, tablet, laptop or watch. ShopSphere cannot recover data, and a device with an activation lock will be sent back uninspected.
+
+8. Revision history and references
+
+Table RET-T5: Revision history
+Version | Effective from | Effective until | Summary of change
+1.0 | 1 January 2024 | 28 February 2026 | Original policy (SS-POL-RET-001), 14-day window. Expired.
+2.0 | 1 March 2026 | Open ended | 30-day window, lower restocking fee, Wallet refunds, free pickup for faults. Current.
+
+• Change summary for customers: SS-POL-RET-UPD-001.
+• Shipping and damage reporting: SS-POL-SHP-001.
+• Warranty: SS-POL-WAR-001.
+• Payments and refunds: SS-FIN-PAY-001.

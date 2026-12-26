@@ -1,0 +1,1472 @@
+{
+ "page_count": 9,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. Using this manual",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Smartphones and tablets",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "section": "2.1",
+   "heading": "2.1 Device does not switch on",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2.2",
+   "heading": "2.2 Battery drains quickly",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2.3",
+   "heading": "2.3 Does not charge or charges slowly",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "2.4",
+   "heading": "2.4 Wi-Fi or mobile data drops",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Laptops",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "3.1",
+   "heading": "3.1 No power",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "3.2",
+   "heading": "3.2 Overheating or loud fan",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "3.3",
+   "heading": "3.3 External display not detected",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Televisions",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "4.1",
+   "heading": "4.1 No picture but sound works",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "4.2",
+   "heading": "4.2 No sound",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "4.3",
+   "heading": "4.3 Remote not responding",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Audio and wearables",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "section": "5.1",
+   "heading": "5.1 One earbud silent",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "section": "5.2",
+   "heading": "5.2 Watch or band not syncing",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Power bank and router",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "6.1",
+   "heading": "6.1 Power bank does not recharge",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "6.2",
+   "heading": "6.2 Router has no internet",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Refrigerators",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "7.1",
+   "heading": "7.1 Not cooling",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "7.2",
+   "heading": "7.2 Unusual noise or water on the floor",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "section": "8",
+   "heading": "8. Washing machines",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "8.1",
+   "heading": "8.1 Machine will not start",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "8.2",
+   "heading": "8.2 Heavy vibration",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "8.3",
+   "heading": "8.3 Water does not drain",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "9",
+   "heading": "9. Air conditioners",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "9.1",
+   "heading": "9.1 Weak cooling",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "9.2",
+   "heading": "9.2 Water dripping indoors",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "section": "10",
+   "heading": "10. Kitchen and small appliances",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "section": "10.1",
+   "heading": "10.1 Microwave runs but does not heat",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "10.2",
+   "heading": "10.2 Blender stops mid-use",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "10.3",
+   "heading": "10.3 Vacuum loses suction",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "10.4",
+   "heading": "10.4 Purifier flow is slow",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "section": "11",
+   "heading": "11. Error and indicator code reference",
+   "pages": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "section": "12",
+   "heading": "12. What to tell support",
+   "pages": [
+    9
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-TRB-DEV-001\ndocument_name | Device Troubleshooting Manual\ndocument_type | manual\ncategory | troubleshooting\nversion | 4.2\nstatus | active\ncreated_at | 2024-05-01\neffective_from | 2026-10-01\neffective_until | Not set (open ended)\ndepartment | After-Sales Service\naccess_level | public\nlanguage | en-LK\nauthor | Imalka Fernando (Service Head)\nlast_updated | 2026-10-05",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. Using this manual",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This manual gives safe first-line checks for products sold by ShopSphere (SS-PRD-ELC-001 and SS-PRD-APL-001). Follow steps in order and stop when the fault clears. If it does not, see the \"Raise a claim if\" line. Within 7 days of delivery a confirmed fault is DOA under SS-POL-RET-002 section 4; after 30 days it is handled under SS-POL-WAR-001.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "WARNING: Stop immediately\nUnplug and call +94 11 000 4567 if you notice smoke, a burning smell, sparking, a swollen battery or water inside a mains appliance. Never open a sealed appliance: high voltage can remain after unplugging.",
+   "in_image": false
+  },
+  {
+   "type": "flow",
+   "section": "1",
+   "pages": [
+    2
+   ],
+   "text": "Figure: General diagnosis\nNote the model, product ID, serial number and what changed before the fault\nCheck power, cables and settings\nFault still present after the section checks? -> otherwise: Finish: record the cause\nRestart or reset (back up data first)\nStill faulty? -> otherwise: Finish: monitor for 48 hours\nRaise a claim: DOA, return or warranty route",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "2. Smartphones and tablets",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2",
+   "pages": [
+    2
+   ],
+   "text": "Applies to: SS-EL-101 to SS-EL-104, SS-EL-301, SS-EL-302. Back up data before any reset.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "2.1 Device does not switch on",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "Likely causes: empty battery, faulty charger or a frozen system.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "1) Charge for 30 minutes with a known good USB-C charger.\n2) Hold Power and Volume Down for 10 seconds to force a restart.\n  • Release when the logo appears.\n4) Try a second cable and wall socket.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.1",
+   "pages": [
+    2
+   ],
+   "text": "Raise a claim if: no charging indicator after 30 minutes with two chargers.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.2",
+   "pages": [
+    2
+   ],
+   "text": "2.2 Battery drains quickly",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.2",
+   "pages": [
+    2
+   ],
+   "text": "Likely causes: screen brightness, background apps, weak signal or an ageing battery.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.2",
+   "pages": [
+    2
+   ],
+   "text": "1) Open Settings > Battery and note the top three consumers.\n2) Set adaptive brightness and lower refresh rate on SS-EL-102, SS-EL-103 or SS-EL-302.\n3) Update the system and restart.\n4) Test for one full day in safe mode.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.2",
+   "pages": [
+    2
+   ],
+   "text": "Raise a claim if: capacity is below 80% within 12 months.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.3",
+   "pages": [
+    2
+   ],
+   "text": "2.3 Does not charge or charges slowly",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.3",
+   "pages": [
+    2
+   ],
+   "text": "Likely causes: lint in the port, a low-power adapter or heat.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.3",
+   "pages": [
+    2
+   ],
+   "text": "1) Inspect the port with a torch; do not insert metal.\n2) Use an adapter that matches the rating: 33 W for SS-EL-102, 67 W (SS-AC-204) for SS-EL-103.\n3) Remove the case and charge in a cool place.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.3",
+   "pages": [
+    2
+   ],
+   "text": "Raise a claim if: the port is loose or charging stops with every cable.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.4",
+   "pages": [
+    3
+   ],
+   "text": "2.4 Wi-Fi or mobile data drops",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.4",
+   "pages": [
+    3
+   ],
+   "text": "Likely causes: router fault, saved network profile or SIM setting.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.4",
+   "pages": [
+    3
+   ],
+   "text": "1) Toggle flight mode for 10 seconds.\n2) Forget the network and join again.\n3) Test with another network.\n4) Reset network settings.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.4",
+   "pages": [
+    3
+   ],
+   "text": "Raise a claim if: other devices work on the same network but this one drops after a reset.",
+   "in_image": false
+  },
+  {
+   "type": "tree",
+   "section": "2.4",
+   "pages": [
+    3
+   ],
+   "text": "Figure: Phone will not charge\nDoes the charging icon appear with a second charger?\n[Yes] Original charger or cable faulty\n[ ] Replace the accessory\n[No] Is there lint or damage in the port?\n[Yes] Lint: service centre cleaning. Damage: physical damage is excluded\n[No] Raise a claim",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "3. Laptops",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3",
+   "pages": [
+    3
+   ],
+   "text": "Applies to: SS-EL-201, SS-EL-202, SS-EL-203. Disconnect peripherals before testing.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "3.1 No power",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "Likely causes: flat battery, adapter fault or a stuck power state.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "1) Connect the supplied adapter and wait 15 minutes.\n2) Hold the power button for 15 seconds, then press once.\n3) Try another wall socket without an extension cord.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.1",
+   "pages": [
+    3
+   ],
+   "text": "Raise a claim if: the charging light stays off with a working socket.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.2",
+   "pages": [
+    3
+   ],
+   "text": "3.2 Overheating or loud fan",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.2",
+   "pages": [
+    3
+   ],
+   "text": "Likely causes: blocked vents, heavy background load or soft surfaces.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "3.2",
+   "pages": [
+    3
+   ],
+   "text": "1) Place on a hard flat surface.\n2) Check Task Manager for processes above 50% load.\n3) Apply system updates and restart.\n  • The SS-EL-203 is fanless; warmth under load is normal.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.2",
+   "pages": [
+    3
+   ],
+   "text": "Raise a claim if: it shuts down from heat during light use.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "3.3 External display not detected",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "Likely causes: wrong input, adapter or driver.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "1) Select the correct input on the monitor.\n2) Try the HDMI port; on SS-EL-203 use the SS-AC-207 hub.\n3) Press Windows key + P and choose Extend.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "Raise a claim if: no output on two different displays.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "3.3",
+   "pages": [
+    4
+   ],
+   "text": "NOTE: Do not open the base\nOpening the SS-EL-201 base yourself voids the warranty, even to upgrade memory.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    4
+   ],
+   "text": "4. Televisions",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4",
+   "pages": [
+    4
+   ],
+   "text": "Applies to: SS-EL-401, SS-EL-402, SS-EL-403. Keep the remote and power cord accessible.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": [
+    4
+   ],
+   "text": "4.1 No picture but sound works",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.1",
+   "pages": [
+    4
+   ],
+   "text": "Likely causes: wrong source or a failed backlight.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.1",
+   "pages": [
+    4
+   ],
+   "text": "1) Press Source and select the right HDMI input.\n2) Shine a torch on the screen; a faint image indicates backlight failure.\n3) Unplug for 60 seconds and retry.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.1",
+   "pages": [
+    4
+   ],
+   "text": "Raise a claim if: a faint image is visible: this is a backlight fault.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "4.2 No sound",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "Likely causes: mute, output set to external speaker.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "1) Check Mute and volume.\n2) Set Sound output to TV speakers.\n3) Test with a built-in app.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.2",
+   "pages": [
+    4
+   ],
+   "text": "Raise a claim if: no sound from any source with TV speakers selected.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.3",
+   "pages": [
+    4
+   ],
+   "text": "4.3 Remote not responding",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.3",
+   "pages": [
+    4
+   ],
+   "text": "Likely causes: batteries or obstruction.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.3",
+   "pages": [
+    4
+   ],
+   "text": "1) Fit new batteries.\n2) Point directly at the sensor from under 5 m.\n3) Use the TV side button to confirm the set responds.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4.3",
+   "pages": [
+    4
+   ],
+   "text": "Raise a claim if: new batteries make no difference.",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "4.3",
+   "pages": [
+    4
+   ],
+   "text": "IMPORTANT: Panel damage\nA cracked panel is physical damage and is excluded from warranty. Transit damage must be reported within 48 hours of delivery.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    4
+   ],
+   "text": "5. Audio and wearables",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5",
+   "pages": [
+    4
+   ],
+   "text": "Applies to: SS-EL-501 to SS-EL-503, SS-EL-601, SS-EL-602. Charge fully before diagnosing.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.1",
+   "pages": [
+    4
+   ],
+   "text": "5.1 One earbud silent",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.1",
+   "pages": [
+    4
+   ],
+   "text": "Likely causes: uneven charge, pairing fault or a blocked mesh.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "5.1",
+   "pages": [
+    4,
+    5
+   ],
+   "text": "1) Place both buds in the case for 10 minutes.\n2) Forget the device in Bluetooth settings.\n3) Hold the case button for 10 seconds until the light flashes, then pair again.\n4) Brush the mesh with a dry soft brush.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.1",
+   "pages": [
+    5
+   ],
+   "text": "Raise a claim if: the same bud stays silent after re-pairing.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.2",
+   "pages": [
+    5
+   ],
+   "text": "5.2 Watch or band not syncing",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.2",
+   "pages": [
+    5
+   ],
+   "text": "Likely causes: Bluetooth permissions or an outdated app.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "5.2",
+   "pages": [
+    5
+   ],
+   "text": "1) Keep the phone within 1 m.\n2) Allow background activity for the companion app.\n3) Remove and re-add the device.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.2",
+   "pages": [
+    5
+   ],
+   "text": "Raise a claim if: it cannot pair with two different phones.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    5
+   ],
+   "text": "6. Power bank and router",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6",
+   "pages": [
+    5
+   ],
+   "text": "Applies to: SS-EL-701, SS-EL-801.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.1",
+   "pages": [
+    5
+   ],
+   "text": "6.1 Power bank does not recharge",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.1",
+   "pages": [
+    5
+   ],
+   "text": "Likely causes: weak adapter or a deeply discharged cell.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6.1",
+   "pages": [
+    5
+   ],
+   "text": "1) Use an adapter of at least 10 W.\n2) Leave connected for 1 hour before judging.\n3) Check that the LED dots light.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.1",
+   "pages": [
+    5
+   ],
+   "text": "Raise a claim if: no LEDs after 1 hour (6-month warranty applies).",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.2",
+   "pages": [
+    5
+   ],
+   "text": "6.2 Router has no internet",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.2",
+   "pages": [
+    5
+   ],
+   "text": "Likely causes: modem or ISP fault, wrong cable.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6.2",
+   "pages": [
+    5
+   ],
+   "text": "1) Check that the modem is online first.\n2) Connect modem to the WAN port, not a LAN port.\n3) Restart modem, then router.\n4) Hold Reset for 10 seconds only as a last step.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.2",
+   "pages": [
+    5
+   ],
+   "text": "Raise a claim if: the WAN light stays off with a cable proven to work.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    5
+   ],
+   "text": "7. Refrigerators",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7",
+   "pages": [
+    5
+   ],
+   "text": "Applies to: SS-HA-101, SS-HA-102, SS-HA-103. After moving a refrigerator keep it upright for 4 hours before switching on.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.1",
+   "pages": [
+    5
+   ],
+   "text": "7.1 Not cooling",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.1",
+   "pages": [
+    5
+   ],
+   "text": "Likely causes: power, thermostat, door seal or blocked vents.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "7.1",
+   "pages": [
+    5
+   ],
+   "text": "1) Confirm the socket works with another appliance.\n2) Set the thermostat to medium.\n3) Close a sheet of paper in the door; it should resist when pulled.\n4) Leave 10 cm ventilation behind the cabinet.\n5) Wait 24 hours after adjustments.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.1",
+   "pages": [
+    5
+   ],
+   "text": "Raise a claim if: the compressor does not start or is too hot to touch.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7.2",
+   "pages": [
+    5
+   ],
+   "text": "7.2 Unusual noise or water on the floor",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.2",
+   "pages": [
+    5
+   ],
+   "text": "Likely causes: uneven floor or blocked drain.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "7.2",
+   "pages": [
+    5
+   ],
+   "text": "1) Level the feet.\n2) Clear the defrost drain with warm water.\n3) Empty and reseat the drain tray.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "7.2",
+   "pages": [
+    5
+   ],
+   "text": "Raise a claim if: a continuous loud buzz remains after levelling.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": [
+    6
+   ],
+   "text": "8. Washing machines",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8",
+   "pages": [
+    6
+   ],
+   "text": "Applies to: SS-HA-201, SS-HA-202. Turn off the tap before moving hoses.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.1",
+   "pages": [
+    6
+   ],
+   "text": "8.1 Machine will not start",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.1",
+   "pages": [
+    6
+   ],
+   "text": "Likely causes: open lid or door, child lock or no water.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.1",
+   "pages": [
+    6
+   ],
+   "text": "1) Close the lid or door until it clicks.\n2) Turn off child lock.\n3) Open the tap and clean the inlet filter.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.1",
+   "pages": [
+    6
+   ],
+   "text": "Raise a claim if: the panel is dead with a working socket.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.2",
+   "pages": [
+    6
+   ],
+   "text": "8.2 Heavy vibration",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.2",
+   "pages": [
+    6
+   ],
+   "text": "Likely causes: unbalanced load, transit bolts or uneven floor.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.2",
+   "pages": [
+    6
+   ],
+   "text": "1) On SS-HA-202 confirm all four transit bolts were removed.\n2) Redistribute the load.\n3) Level all feet.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.2",
+   "pages": [
+    6
+   ],
+   "text": "Raise a claim if: vibration continues with an empty drum.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.3",
+   "pages": [
+    6
+   ],
+   "text": "8.3 Water does not drain",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.3",
+   "pages": [
+    6
+   ],
+   "text": "Likely causes: kinked hose or blocked filter.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.3",
+   "pages": [
+    6
+   ],
+   "text": "1) Straighten the drain hose; end height 60-100 cm.\n2) Clean the pump filter on SS-HA-202.\n3) Run a Spin cycle.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8.3",
+   "pages": [
+    6
+   ],
+   "text": "Raise a claim if: the pump hums but water stays.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9",
+   "pages": [
+    6
+   ],
+   "text": "9. Air conditioners",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9",
+   "pages": [
+    6
+   ],
+   "text": "Applies to: SS-HA-301, SS-HA-302. Only clean filters yourself; refrigerant and wiring work needs a technician.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9.1",
+   "pages": [
+    6
+   ],
+   "text": "9.1 Weak cooling",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9.1",
+   "pages": [
+    6
+   ],
+   "text": "Likely causes: dirty filter, open windows or undersized unit.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "9.1",
+   "pages": [
+    6
+   ],
+   "text": "1) Set Cool mode at 24 degrees.\n2) Wash the filters and let them dry.\n3) Close doors and windows.\n4) Check the room size against the catalogue.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9.1",
+   "pages": [
+    6
+   ],
+   "text": "Raise a claim if: ice forms on pipes or cooling stays weak after cleaning.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9.2",
+   "pages": [
+    6
+   ],
+   "text": "9.2 Water dripping indoors",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9.2",
+   "pages": [
+    6
+   ],
+   "text": "Likely causes: blocked drain or dirty filter.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "9.2",
+   "pages": [
+    6
+   ],
+   "text": "1) Clean the filter.\n2) Switch off for 2 hours to defrost.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "9.2",
+   "pages": [
+    6
+   ],
+   "text": "Raise a claim if: dripping returns within a day.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10",
+   "pages": [
+    6
+   ],
+   "text": "10. Kitchen and small appliances",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10",
+   "pages": [
+    6
+   ],
+   "text": "Applies to: SS-HA-401, SS-HA-402, SS-HA-501 to SS-HA-503, SS-HA-801, SS-HA-802.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10.1",
+   "pages": [
+    7
+   ],
+   "text": "10.1 Microwave runs but does not heat",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.1",
+   "pages": [
+    7
+   ],
+   "text": "Likely causes: power level set low or magnetron fault.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "10.1",
+   "pages": [
+    7
+   ],
+   "text": "1) Set full power and heat a cup of water for 1 minute.\n2) Check the door closes firmly.\n3) Do not remove the cover.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.1",
+   "pages": [
+    7
+   ],
+   "text": "Raise a claim if: water stays cold (magnetron has 36-month component cover).",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10.2",
+   "pages": [
+    7
+   ],
+   "text": "10.2 Blender stops mid-use",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.2",
+   "pages": [
+    7
+   ],
+   "text": "Likely causes: overload cut-off tripped.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "10.2",
+   "pages": [
+    7
+   ],
+   "text": "1) Unplug and wait 15 minutes.\n2) Reduce the load and add liquid.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.2",
+   "pages": [
+    7
+   ],
+   "text": "Raise a claim if: it does not restart after 30 minutes.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10.3",
+   "pages": [
+    7
+   ],
+   "text": "10.3 Vacuum loses suction",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.3",
+   "pages": [
+    7
+   ],
+   "text": "Likely causes: full container or clogged filter.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "10.3",
+   "pages": [
+    7
+   ],
+   "text": "1) Empty the 2 L container.\n2) Wash the HEPA filter and dry for 24 hours.\n3) Check the hose for blockage.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.3",
+   "pages": [
+    7
+   ],
+   "text": "Raise a claim if: motor smells of burning.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10.4",
+   "pages": [
+    7
+   ],
+   "text": "10.4 Purifier flow is slow",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.4",
+   "pages": [
+    7
+   ],
+   "text": "Likely causes: exhausted cartridges or low inlet pressure.",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "10.4",
+   "pages": [
+    7
+   ],
+   "text": "1) Check the inlet valve is open.\n2) Replace cartridges older than 12 months.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10.4",
+   "pages": [
+    7
+   ],
+   "text": "Raise a claim if: flow stays slow with new cartridges.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "11",
+   "pages": [
+    7
+   ],
+   "text": "11. Error and indicator code reference",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "11",
+   "pages": [
+    7
+   ],
+   "text": "The table continues across pages with repeated headings. Codes are specific to the device type: E1 means different faults on a washer and a refrigerator.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "11",
+   "pages": [
+    8,
+    9
+   ],
+   "text": "Table TRB-CODES: Error and indicator codes\nDevice | Code or indicator | Meaning | First action | Raise a claim when\nTV | E-HDMI | Handshake failure on HDMI input | Reseat cable, try another port | Fails on two different ports and cables\nTV | E-NET | App cannot reach network | Restart router and TV | Other devices connect but the TV does not\nTV | E-OTA | Software update failed | Retry on a stable connection | Update fails three times on a stable network\nWasher | E1 | No water inlet | Open tap, clean inlet filter | Inlet filter is clean and water pressure is normal but E1 returns\nWasher | E2 | Drain timeout | Check hose and pump filter | Water remains after the pump filter is cleaned\nWasher | E3 | Unbalanced load | Redistribute laundry | Returns with an evenly spread load on a level floor\nWasher | E4 | Door or lid not locked | Close firmly, restart | Door is shut firmly and the code stays\nWasher | F8 | Water sensor fault | Book a technician | Appears again after one restart\nAC | F1 | Indoor temperature sensor fault | Book a technician | Any occurrence; do not reset repeatedly\nAC | F2 | Indoor coil sensor fault | Book a technician | Any occurrence; note when the unit last cooled\nAC | E5 | Over-current protection | Switch off 30 minutes; if repeated, book | Trips a second time the same day\nAC | H6 | Indoor fan motor not responding | Book a technician | Fan does not spin after a power cycle\nAC | C5 | Communication setting error | Book a technician | Persists after isolating power for 10 minutes\nMicrowave | SE | Keypad stuck | Unplug for 5 minutes | Key remains stuck after the panel is cleaned and dry\nMicrowave | E-03 | Humidity or temperature sensor | Book service | Code returns after the cavity has cooled\nRouter | LED red | No WAN connection | Check modem and cable | Cable is proven good and the modem is online\nRouter | LED blinking amber | Firmware update in progress | Wait 5 minutes; do not unplug | Amber continues for more than 15 minutes\nEarbuds | Red flash x3 | Battery critically low | Charge the case 30 minutes | Still flashes after a full charge of the case\nPower bank | All LEDs blinking | Protection mode | Disconnect, charge for 1 hour | LEDs still blink after one hour on a 10 W adapter\nLaptop | 2 beeps | Memory not detected | Service centre | Beeps continue at every start\nLaptop | Amber blink | Battery fault | Service centre | Blinks with the supplied adapter connected\nFridge | E0 | Freezer sensor fault | Book a technician | Any occurrence; keep the door closed to protect food\nFridge | E1 | Fresh food sensor fault | Book a technician | Any occurrence; move perishable food if warming\nFridge | dH | Defrost heater fault | Book a technician | Frost builds up again after a manual defrost\nVacuum | Motor stops | Thermal cut-out | Cool 30 minutes, clear blockage | Cuts out again after filter and hose are cleared\nPurifier | Red indicator | Filter life ended | Replace cartridge | Indicator stays red after a new cartridge is fitted\nKettle | Switches off at once | Boil-dry protection | Add water, wait 10 minutes | Switches off with water above the minimum mark\nRice cooker | Stays on Warm | Pot not seated or wet base | Dry and reseat the pot | Stays on Warm with a dry, correctly seated pot\nWatch | Charging icon loop | Dirty contacts | Wipe contacts with a dry cloth | Loop continues after contacts are cleaned\nIf a code is not listed, record it exactly and contact support.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "12",
+   "pages": [
+    9
+   ],
+   "text": "12. What to tell support",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "12",
+   "pages": [
+    9
+   ],
+   "text": "• Order number and product ID.\n• Serial number or IMEI.\n• Exact code or symptom and when it started.\n• Steps already tried, with section numbers from this manual.",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

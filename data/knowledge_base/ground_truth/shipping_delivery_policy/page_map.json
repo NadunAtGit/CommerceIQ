@@ -1,0 +1,434 @@
+{
+ "page_count": 4,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. Scope",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Order processing",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.1",
+   "heading": "2.1 Cut-off and business days",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.2",
+   "heading": "2.2 When an order is confirmed",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Delivery zones and times",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Delivery services",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "4.1",
+   "heading": "4.1 Free standard delivery",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Delivery process",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "5.1",
+   "heading": "5.1 Delivery attempts",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "5.2",
+   "heading": "5.2 Receiving the parcel",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. Damaged, missing and lost parcels",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "6.1",
+   "heading": "6.1 Damage",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "6.2",
+   "heading": "6.2 Lost parcels",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Cancellations and address changes",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "8",
+   "heading": "8. Bulky items and installation",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "9",
+   "heading": "9. References and revision",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-POL-SHP-001\ndocument_name | Shipping and Delivery Policy\ndocument_type | policy\ncategory | company_policy\nversion | 2.1\nstatus | active\ncreated_at | 2024-01-15\neffective_from | 2026-03-01\neffective_until | Not set (open ended)\ndepartment | Logistics Operations\naccess_level | public\nlanguage | en-LK\nauthor | Ruwan Jayasinghe (Logistics Manager)\nlast_updated | 2026-02-18",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. Scope",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This policy describes how ShopSphere processes, dispatches and delivers orders within Sri Lanka. Prices and the full locality list are kept in SS-LOG-RAT-001, which is the single source for delivery charges. ShopSphere does not ship outside Sri Lanka.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    1
+   ],
+   "text": "2. Order processing",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.1",
+   "pages": [
+    1
+   ],
+   "text": "2.1 Cut-off and business days",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.1",
+   "pages": [
+    1
+   ],
+   "text": "Business days are Monday to Saturday, excluding Sundays, Poya days and public holidays. Orders confirmed before 14:00 on a business day are dispatched the same day when stock is in the Colombo warehouse; later orders are dispatched on the next business day.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "2.2 When an order is confirmed",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "• Card and Wallet orders: immediately after successful payment.\n• Cash on delivery orders: after automated checks; some are verified by a phone call.\n  • If three call attempts over 2 business days fail, the order is cancelled.\n• Bank transfer orders: after the transfer is verified, normally within 1 business day.\n  • Stock is held for 48 hours awaiting payment.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    2
+   ],
+   "text": "3. Delivery zones and times",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "3",
+   "pages": [
+    2
+   ],
+   "text": "Table SHP-T1: Delivery zones and standard delivery times\nZone | Name | Coverage summary | Standard delivery (business days)\nZ1 | Colombo Metro | Colombo 1-15, Dehiwala, Mount Lavinia, Sri Jayawardenepura Kotte, Nugegoda | 1-2\nZ2 | Greater Western | Rest of Colombo District, Gampaha District, Kalutara District | 1-3\nZ3 | Regional Cities | Municipal areas of Kandy, Galle, Matara, Kurunegala, Ratnapura and Anuradhapura | 2-4\nZ4 | Other Districts | All other areas not in Z1, Z2, Z3 or Z5 | 3-5\nZ5 | Northern and Eastern | Northern Province and Eastern Province | 4-7*\n* Delivery times are estimates counted from dispatch, not from order placement. Island and remote addresses in Z5 may need an extra 2 business days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "4. Delivery services",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "Table SHP-T2: Delivery service options\nService | Availability | Weight limit | Conditions\nStandard | All zones | No fixed limit in Z1-Z4; Z5 up to 30 kg (heavier by freight quotation) | Free above the threshold in section 4.1\nExpress (next business day) | Z1, Z2, Z3 | 10 kg | Order before 14:00; not for COD above LKR 50,000\nSame-day | Z1 only | 5 kg | Order before 11:00; fee LKR 1,500; prepaid orders only\nStore pickup | Not available | Not available | ShopSphere has no retail stores",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4.1",
+   "pages": [
+    2
+   ],
+   "text": "4.1 Free standard delivery",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "4.1",
+   "pages": [
+    2
+   ],
+   "text": "• Zones Z1, Z2 and Z3: order subtotal of LKR 15,000 or more.\n• Zones Z4 and Z5: order subtotal of LKR 25,000 or more.\n• Exclusions:\n  • bulky items over 30 kg;\n  • Express and Same-day services, which are always charged.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "5. Delivery process",
+   "in_image": false
+  },
+  {
+   "type": "flow",
+   "section": "5",
+   "pages": [
+    3
+   ],
+   "text": "Figure: Delivery from dispatch to handover\nOrder packed and dispatched; tracking number sent by SMS and email\nParcel moves through regional hubs\nCourier calls the customer on the day of delivery\nCustomer or nominee available? -> otherwise: Second attempt next business day\nRecipient checks the parcel, gives the delivery PIN and signs\nOrder status changes to Delivered",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.1",
+   "pages": [
+    3
+   ],
+   "text": "5.1 Delivery attempts",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5.1",
+   "pages": [
+    3
+   ],
+   "text": "ShopSphere makes 2 delivery attempts. After the second failed attempt the parcel is held at the local hub for 5 business days and then returned to the warehouse. Redelivery after return is charged at the standard rate. A prepaid order that is returned and not redelivered is refunded less the original and return delivery charges.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5.2",
+   "pages": [
+    3
+   ],
+   "text": "5.2 Receiving the parcel",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "5.2",
+   "pages": [
+    3
+   ],
+   "text": "• The recipient must be 18 or older.\n• A nominee may receive the parcel if the customer has shared the 4-digit delivery PIN.\n• Orders above LKR 100,000 require the recipient to show a National Identity Card or passport; the courier views it and does not copy it.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    3
+   ],
+   "text": "6. Damaged, missing and lost parcels",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.1",
+   "pages": [
+    3
+   ],
+   "text": "6.1 Damage",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "6.1",
+   "pages": [
+    3
+   ],
+   "text": "WARNING: 48-hour limit\nReport transit damage or missing contents within 48 hours of delivery with photos of the carton, label and item. Claims made later are assessed as ordinary fault or warranty claims.",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.1",
+   "pages": [
+    3
+   ],
+   "text": "If the carton is crushed, torn or wet, the customer may refuse the parcel and note the reason with the courier.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6.2",
+   "pages": [
+    4
+   ],
+   "text": "6.2 Lost parcels",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "6.2",
+   "pages": [
+    4
+   ],
+   "text": "A parcel with no tracking update for 5 business days is investigated. The investigation takes up to 7 business days. If the parcel is confirmed lost, the customer chooses a free replacement or a full refund including delivery charges.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    4
+   ],
+   "text": "7. Cancellations and address changes",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7",
+   "pages": [
+    4
+   ],
+   "text": "Table SHP-T3: What can be changed at each order stage\nOrder status | Cancel | Change address | Notes\nPlaced / Payment Pending | Yes, free | Yes | Self-service in My Orders\nConfirmed / Processing | Yes, free | Yes, within the same zone | Zone change needs re-ordering\nPacked | Contact support | No | Cancellation not guaranteed\nDispatched / In Transit | No | No | Refuse at delivery; return shipping is deducted from refund\nDelivered | No | No | Use SS-POL-RET-002",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": [
+    4
+   ],
+   "text": "8. Bulky items and installation",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8",
+   "pages": [
+    4
+   ],
+   "text": "Items over 30 kg, such as SS-EL-403, SS-HA-101 or SS-HA-103, travel by two-person delivery to the ground-floor entrance. Carrying above the ground floor without a lift costs LKR 750 per floor. Installation of air conditioners, ceiling fans and washing machines is booked separately; large appliances that have been installed can be returned only if faulty (SS-POL-RET-002 section 2.2).",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9",
+   "pages": [
+    4
+   ],
+   "text": "9. References and revision",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "9",
+   "pages": [
+    4
+   ],
+   "text": "• Returns and refunds: SS-POL-RET-002.\n• Rates and localities: SS-LOG-RAT-001.\n• Status meanings: SS-TRB-TRK-001.",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "9",
+   "pages": [
+    4
+   ],
+   "text": "Table SHP-T4: Revision history\nVersion | Effective from | Summary\n1.0 | 1 February 2024 | First issue with four zones\n2.0 | 1 June 2025 | Northern and Eastern split into Zone Z5; Express extended to Z3\n2.1 | 1 March 2026 | Aligned damage reporting with Return Policy 2.0",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

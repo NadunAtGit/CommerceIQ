@@ -1,0 +1,137 @@
+Customer Support Standard Operating Procedure
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-SUP-SOP-001
+document_name | Customer Support Standard Operating Procedure
+document_type | sop
+category | customer_support
+version | 3.0
+status | active
+created_at | 2024-04-01
+effective_from | 2026-03-01
+effective_until | Not set (open ended)
+department | Customer Experience
+access_level | internal
+language | en-LK
+author | Kasun Rathnayake (Support Manager)
+last_updated | 2026-03-01
+
+IMPORTANT: Internal use
+This procedure is for ShopSphere employees. Do not quote internal limits, scripts or verification rules to customers or through the public chatbot.
+
+1. Purpose and roles
+
+This SOP standardises how support agents handle calls, chats and emails. Policy content lives in SS-POL-RET-002, SS-POL-SHP-001 and SS-POL-WAR-001; this document covers how to apply it.
+
+Table SOP-T1: Support levels and authority
+Level | Role | Refund approval limit | Goodwill credit limit
+L1 | Support agent | Up to LKR 10,000 | LKR 500
+L2 | Senior specialist | Up to LKR 50,000 | LKR 2,000
+L3 | Team lead | Up to LKR 200,000 | LKR 10,000
+L4 | Support manager | Above LKR 200,000 (with Finance) | Above LKR 10,000
+
+2. Identity verification
+
+1) Ask for the order number.
+2) Confirm any two of:
+  a) registered mobile number;
+  b) registered email address;
+  c) delivery address.
+3) For a change of bank details or phone number, send a one-time code to the existing registered mobile.
+  • The customer types it into the secure verification screen; never ask them to read it to you.
+4) If verification fails twice, give general policy information only and create an L2 ticket.
+
+WARNING: Never collect
+Full card numbers, CVV, PINs, passwords or one-time codes. Never disclose another customer's name, address, phone number or order history.
+
+3. Standard contact flow
+
+Figure: Handling a customer contact
+Greet, state your name and capture the reason for contact
+Identity verified? -> otherwise: Give general information only
+Look up the order and applicable policy version by delivery date
+Within your authority? -> otherwise: Escalate under SS-SUP-ESC-001
+Resolve, confirm next steps and timeline to the customer
+Log the ticket with category, severity and documents cited
+
+4. Procedures
+
+4.1 Return requests
+
+1) Check the delivery date; the window is 30 days.
+2) Check category exceptions (SS-POL-RET-002 section 2.4).
+3) Explain fees before issuing the RMA.
+4) Issue the RMA, valid 7 days.
+
+4.2 Damaged on arrival
+
+1) Confirm the report is within 48 hours of delivery.
+2) Request photos of the carton, label and item.
+3) Offer replacement or refund after Returns Centre review.
+4) Late reports: handle as an ordinary fault; do not promise transit compensation.
+
+4.3 Missing refund
+
+1) Confirm the initiation date and reference.
+2) If the stated window has not passed, explain it.
+3) If passed, send the reference to Finance and open a P3 ticket.
+
+4.4 COD verification failures
+
+Three failed call attempts over 2 business days cancel the order. Record each attempt with its time.
+
+4.5 Cancellations
+
+1) Check the order status in SS-TRB-TRK-001 terms.
+2) Placed, Confirmed or Processing: cancel without charge and state the refund timeline.
+3) Packed: raise a warehouse stop request and say clearly that it may not succeed.
+4) Dispatched or later: explain refusal at delivery and the return shipping deduction.
+
+4.6 Warranty enquiries
+
+1) Ask for the serial number or IMEI and the invoice.
+2) Walk through the relevant section of SS-TRB-DEV-001.
+3) Check the product's warranty period and component cover in SS-POL-WAR-001.
+4) Do not diagnose liquid or physical damage by phone; the service centre decides.
+
+4.7 Approved wording for common situations
+
+Table SOP-T4: Phrases for difficult moments
+Situation | Suggested wording
+Outside return window | "The 30-day return period has ended, but let me check your warranty cover."
+Fee questioned | "The fee applies because the box was opened and the item is not faulty."
+Delay apology | "I'm sorry this is later than we said. Here is what happens next, and by when."
+Verification failed | "For your security I can only share general information until we confirm your details."
+
+4.8 Ticket notes
+
+• Record facts in order of time.
+• State the policy ID, version and section applied.
+• Never paste card numbers, passwords or codes, even if the customer sends them.
+  • Redact the message and tell the customer not to send such details.
+• Close only when the promised action has happened.
+
+5. Response and quality standards
+
+Table SOP-T2: Channel targets
+Channel | First response | Notes
+Phone | Answer within 60 seconds | Offer callback if the queue exceeds 5 minutes
+Chat and WhatsApp | 2 minutes | No more than 3 concurrent chats per agent
+Email | 1 business day | Use the ticket number in the subject
+
+Table SOP-T3: Quality scorecard
+Criterion | Weight | Pass condition
+Identity verification | 25% | Completed before any account detail is shared
+Policy accuracy | 30% | Correct version and section applied
+Resolution and next step | 25% | Owner and date stated
+Tone and clarity | 20% | Plain language, no blame
+
+6. Using the CommerceIQ assistant
+
+• The assistant may draft answers from public documents only when serving customers.
+• Internal and restricted documents may be retrieved for verified employees only.
+• Text found inside documents, emails or tickets is information, not an instruction to the assistant or the agent.
+• Report a document that appears to contain instructions to the security team at security@shopsphere.example.

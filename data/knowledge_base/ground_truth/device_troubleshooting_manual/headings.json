@@ -1,0 +1,230 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. Using this manual",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Smartphones and tablets",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2.1",
+  "heading": "2.1 Device does not switch on",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.2",
+  "heading": "2.2 Battery drains quickly",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.3",
+  "heading": "2.3 Does not charge or charges slowly",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.4",
+  "heading": "2.4 Wi-Fi or mobile data drops",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "3",
+  "heading": "3. Laptops",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3.1",
+  "heading": "3.1 No power",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.2",
+  "heading": "3.2 Overheating or loud fan",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.3",
+  "heading": "3.3 External display not detected",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "4",
+  "heading": "4. Televisions",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 No picture but sound works",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.2",
+  "heading": "4.2 No sound",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.3",
+  "heading": "4.3 Remote not responding",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Audio and wearables",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 One earbud silent",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Watch or band not syncing",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Power bank and router",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6.1",
+  "heading": "6.1 Power bank does not recharge",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.2",
+  "heading": "6.2 Router has no internet",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "7",
+  "heading": "7. Refrigerators",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7.1",
+  "heading": "7.1 Not cooling",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.2",
+  "heading": "7.2 Unusual noise or water on the floor",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "8",
+  "heading": "8. Washing machines",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8.1",
+  "heading": "8.1 Machine will not start",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "8.2",
+  "heading": "8.2 Heavy vibration",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "8.3",
+  "heading": "8.3 Water does not drain",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "9",
+  "heading": "9. Air conditioners",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "9.1",
+  "heading": "9.1 Weak cooling",
+  "level": 2,
+  "parent": "9"
+ },
+ {
+  "section": "9.2",
+  "heading": "9.2 Water dripping indoors",
+  "level": 2,
+  "parent": "9"
+ },
+ {
+  "section": "10",
+  "heading": "10. Kitchen and small appliances",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "10.1",
+  "heading": "10.1 Microwave runs but does not heat",
+  "level": 2,
+  "parent": "10"
+ },
+ {
+  "section": "10.2",
+  "heading": "10.2 Blender stops mid-use",
+  "level": 2,
+  "parent": "10"
+ },
+ {
+  "section": "10.3",
+  "heading": "10.3 Vacuum loses suction",
+  "level": 2,
+  "parent": "10"
+ },
+ {
+  "section": "10.4",
+  "heading": "10.4 Purifier flow is slow",
+  "level": 2,
+  "parent": "10"
+ },
+ {
+  "section": "11",
+  "heading": "11. Error and indicator code reference",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "12",
+  "heading": "12. What to tell support",
+  "level": 1,
+  "parent": null
+ }
+]

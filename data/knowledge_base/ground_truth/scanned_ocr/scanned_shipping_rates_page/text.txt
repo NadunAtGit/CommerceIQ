@@ -1,0 +1,21 @@
+1.1 How to calculate a charge
+1) Find the delivery zone for the address in section 4.
+2) Add the shipping weights of all items in the parcel (see the product catalogues).
+3) Read the standard or express rate from section 2 or 3.
+4) Apply free standard delivery if the order qualifies.
+5) Add handling fees for cash on delivery or floor carrying where relevant.
+2. Standard delivery rates
+Table RAT-T1: Standard delivery rates by weight band and zone (LKR)
+Parcel weight Z1 Colombo Metro Z2 Greater Western Z3 Regional Cities Z4 Other Districts Z5 Northern and
+Eastern
+0-2 kg 300 400 500 600 750
+2.01-10 kg 500 650 800 950 1,200
+10.01-30 kg 1,200 1,500 1,900 2,300 2,800
+30.01-50 kg 2,500 3,000 3,800 4,500 N/A
+Each extra kg above 50 kg* 60 70 90 110 N/A
+* Added to the 30.01-50 kg rate. N/A: no standard quote; parcels over 30 kg to Zone Z5 need a manual freight quotation from the hotline.
+3. Premium services
+Table RAT-T2: Express and same-day rates (LKR)
+Service Z1 Z2 Z3 Z4 Z5 Weight limit
+Express, next business day 900 1,200 1,600 N/A N/A 10 kg
+Same-day 1,500 N/A N/A N/A N/A 5 kg

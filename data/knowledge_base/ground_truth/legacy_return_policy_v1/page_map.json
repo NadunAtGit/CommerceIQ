@@ -1,0 +1,529 @@
+{
+ "page_count": 4,
+ "sections": [
+  {
+   "section": "meta",
+   "heading": "Document control and metadata",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "1",
+   "heading": "1. Purpose and scope",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2",
+   "heading": "2. Eligibility",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.1",
+   "heading": "2.1 Return window",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.2",
+   "heading": "2.2 Conditions",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "2.3",
+   "heading": "2.3 Exceptions",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "section": "3",
+   "heading": "3. Faulty items",
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "section": "4",
+   "heading": "4. Fees",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "5",
+   "heading": "5. Refunds",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "6",
+   "heading": "6. How to return",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "7",
+   "heading": "7. Category rules under Version 1.0",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "section": "8",
+   "heading": "8. Exchanges and missing parts",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "8.1",
+   "heading": "8.1 Missing items",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "8.2",
+   "heading": "8.2 Condition checks",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "9",
+   "heading": "9. Responsibilities under Version 1.0",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "10",
+   "heading": "10. Disputes",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "section": "11",
+   "heading": "11. Worked examples under Version 1.0 (historical)",
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "section": "11.1",
+   "heading": "11.1 Orders still open at changeover",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "11.2",
+   "heading": "11.2 Retention",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "section": "12",
+   "heading": "12. Document history",
+   "pages": [
+    4
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Document control and metadata",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "Table META: Document metadata\nField | Value\ndocument_id | SS-POL-RET-001\ndocument_name | Return Policy (Legacy)\ndocument_type | policy\ncategory | legacy\nversion | 1.0\nstatus | expired\ncreated_at | 2023-11-28\neffective_from | 2024-01-01\neffective_until | 2026-02-28\ndepartment | Customer Experience\naccess_level | public\nlanguage | en-LK\nauthor | Nadeesha Perera (Policy Lead)\nlast_updated | 2026-02-28",
+   "in_image": false
+  },
+  {
+   "type": "box",
+   "section": "meta",
+   "pages": [
+    1
+   ],
+   "text": "WARNING: Expired document\nThis is Version 1.0 of the return policy. It expired on 28 February 2026 and was replaced by SS-POL-RET-002 (Version 2.0). Do not use it to answer current customer questions. It is retained for audit and for testing version-aware retrieval.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "1. Purpose and scope",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "1",
+   "pages": [
+    1
+   ],
+   "text": "This policy, effective 1 January 2024 to 28 February 2026, governed returns of goods delivered by ShopSphere during that period.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2",
+   "pages": [
+    1
+   ],
+   "text": "2. Eligibility",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.1",
+   "pages": [
+    1
+   ],
+   "text": "2.1 Return window",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "2.1",
+   "pages": [
+    1
+   ],
+   "text": "Customers may return eligible items within 14 calendar days of delivery. The window for clothing is also 14 days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "2.2 Conditions",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.2",
+   "pages": [
+    1
+   ],
+   "text": "• Unused, with original packaging.\n• Invoice printed or emailed.\n• Box seal intact for phones and laptops.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "2.3",
+   "pages": [
+    1
+   ],
+   "text": "2.3 Exceptions",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "2.3",
+   "pages": [
+    1
+   ],
+   "text": "• Personal care products.\n• Digital products.\n• Innerwear and socks.\n• Earphones, opened.\n• Televisions once unboxed.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "3",
+   "pages": [
+    1
+   ],
+   "text": "3. Faulty items",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "3",
+   "pages": [
+    1,
+    2
+   ],
+   "text": "A fault must be reported within 3 calendar days of delivery to qualify for replacement. After 3 days the item goes to warranty service.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "4. Fees",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "Table LEG-T1: Version 1.0 fees (expired)\nReturn reason | Restocking fee\nChange of mind: electronics | 15%\nChange of mind: appliances | 15%\nChange of mind: clothing | 5%\nFaulty item | 0%",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "4",
+   "pages": [
+    2
+   ],
+   "text": "Return pickup is charged to the customer in all cases, including faulty items; the amount is credited back if the fault is confirmed.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "5",
+   "pages": [
+    2
+   ],
+   "text": "5. Refunds",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "5",
+   "pages": [
+    2
+   ],
+   "text": "Table LEG-T2: Version 1.0 refund times (expired)\nPayment method | Time\nCard | 14-21 business days\nBank transfer | 7 business days\nCash on delivery | 10 business days\nInstalments | 30 business days",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "5",
+   "pages": [
+    2
+   ],
+   "text": "Refunds to a ShopSphere Wallet were not available under this version.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "6",
+   "pages": [
+    2
+   ],
+   "text": "6. How to return",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "6",
+   "pages": [
+    2
+   ],
+   "text": "1) Email support@shopsphere.example with the order number.\n2) Wait for written approval, normally within 3 business days.\n3) Send the parcel at your own cost to the Returns Centre within 5 days.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "7",
+   "pages": [
+    2
+   ],
+   "text": "7. Category rules under Version 1.0",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "7",
+   "pages": [
+    2
+   ],
+   "text": "Table LEG-T4: Version 1.0 category rules (expired)\nCategory | Window | Condition required | Outcome\nPhones and laptops | 14 days | Seal intact; a broken seal meant no change-of-mind return | Refund less 15%\nTelevisions | 14 days | Box unopened | Refund less 15%\nAudio and wearables | 14 days | Unused; earphones unopened | Refund less 15%\nSmall appliances | 14 days | Unused, all packaging | Refund less 15%\nLarge appliances | 14 days | Not installed, carton unopened | Refund less 15%\nClothing | 14 days | Tags attached, unworn | Refund less 5%\nAccessories | 14 days | Unused | Refund in full\nPersonal care | None | — | Not eligible",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8",
+   "pages": [
+    3
+   ],
+   "text": "8. Exchanges and missing parts",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "8",
+   "pages": [
+    3
+   ],
+   "text": "An exchange under Version 1.0 was handled as a return followed by a new order at the price on the day of the new order. No direct swap was offered for change of mind.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.1",
+   "pages": [
+    3
+   ],
+   "text": "8.1 Missing items",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.1",
+   "pages": [
+    3
+   ],
+   "text": "• Missing accessories: the list price was deducted from the refund.\n• Missing original box: the return was refused.\n• Missing invoice: the order number was accepted instead.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "8.2",
+   "pages": [
+    3
+   ],
+   "text": "8.2 Condition checks",
+   "in_image": false
+  },
+  {
+   "type": "list",
+   "section": "8.2",
+   "pages": [
+    3
+   ],
+   "text": "1) Returns staff checked the seal and serial number.\n2) Inspection took up to 7 business days.\n3) Rejected items were held for 14 days and could be collected from the Returns Centre.\n4) Uncollected items were sent back at the customer's cost.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "9",
+   "pages": [
+    3
+   ],
+   "text": "9. Responsibilities under Version 1.0",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "9",
+   "pages": [
+    3
+   ],
+   "text": "Table LEG-T5: Roles (expired)\nRole | Responsibility\nCustomer | Pay return shipping, pack the item and keep proof of posting\nSupport agent | Send written approval within 3 business days\nReturns Centre | Inspect within 7 business days and record the result\nFinance | Release approved refunds in the weekly refund run on Thursdays",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "10",
+   "pages": [
+    3
+   ],
+   "text": "10. Disputes",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "10",
+   "pages": [
+    3
+   ],
+   "text": "A customer who disagreed with an inspection result could ask once for a second review by writing to support@shopsphere.example within 7 calendar days of the decision. The second review was final under this version.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "11",
+   "pages": [
+    3
+   ],
+   "text": "11. Worked examples under Version 1.0 (historical)",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "11",
+   "pages": [
+    3
+   ],
+   "text": "Table LEG-T6: Historical examples (expired terms)\nSituation | Outcome under Version 1.0 | Current policy instead\nOpened phone priced LKR 79,900 returned on day 10 | 15% fee of LKR 11,985 deducted; customer paid return pickup | 10% under SS-POL-RET-002\nUnused jacket returned on day 20 | Refused: outside 14 days | Accepted within 30 days\nFaulty kettle reported on day 5 | Warranty service only: outside the 3-day replacement window | DOA within 7 days\nCard refund approved | Reached the card in 14-21 business days | 7-14 business days",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "11.1",
+   "pages": [
+    4
+   ],
+   "text": "11.1 Orders still open at changeover",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "11.1",
+   "pages": [
+    4
+   ],
+   "text": "Requests submitted on or before 28 February 2026 for deliveries made before 1 March 2026 were completed under Version 1.0 terms. All 14-day windows for those deliveries have closed, so no new request can be raised under this version.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "11.2",
+   "pages": [
+    4
+   ],
+   "text": "11.2 Retention",
+   "in_image": false
+  },
+  {
+   "type": "p",
+   "section": "11.2",
+   "pages": [
+    4
+   ],
+   "text": "This document is retained for seven years for audit. It must be indexed with status \"expired\" and excluded from default retrieval.",
+   "in_image": false
+  },
+  {
+   "type": "h",
+   "section": "12",
+   "pages": [
+    4
+   ],
+   "text": "12. Document history",
+   "in_image": false
+  },
+  {
+   "type": "table",
+   "section": "12",
+   "pages": [
+    4
+   ],
+   "text": "Table LEG-T3: Status history\nDate | Status | Note\n1 January 2024 | Active | Version 1.0 issued\n28 February 2026 | Expired | Superseded by SS-POL-RET-002",
+   "in_image": false
+  }
+ ],
+ "note": null
+}

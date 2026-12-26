@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-SUP-ESC-001",
+ "document_name": "Escalation Procedures",
+ "document_type": "procedure",
+ "category": "customer_support",
+ "version": "2.0",
+ "status": "active",
+ "created_at": "2024-04-01",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "Customer Experience",
+ "access_level": "restricted",
+ "language": "en-LK",
+ "author": "Kasun Rathnayake (Support Manager)",
+ "last_updated": "2026-03-01"
+}

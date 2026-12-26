@@ -1,0 +1,212 @@
+Product Comparison Guide
+
+Document control and metadata
+
+Table META: Document metadata
+Field | Value
+document_id | SS-PRD-CMP-001
+document_name | Product Comparison Guide
+document_type | guide
+category | product_documentation
+version | 1.3
+status | active
+created_at | 2025-03-05
+effective_from | 2026-10-01
+effective_until | Not set (open ended)
+department | Merchandising
+access_level | public
+language | en-LK
+author | Dinithi Silva (Category Manager)
+last_updated | 2026-10-02
+
+1. About this guide
+
+This guide helps customers and support staff compare similar products. Figures come from SS-PRD-ELC-001 and SS-PRD-APL-001; if they differ, the catalogue is authoritative. "—" means the attribute is not listed for that product.
+
+2. Smartphones compared
+
+Table CMP-T1: Smartphones compared
+Feature | Novex Pulse A3 Smartphone (SS-EL-101) | Novex Pulse S5 Smartphone (SS-EL-102) | Novex Pulse X9 Smartphone (SS-EL-103) | Auralis Note 4 Smartphone (SS-EL-104)
+Price | LKR 42,900 | LKR 79,900 | LKR 189,900 | LKR 56,500
+Warranty | 12 months | 12 months | 12 months | 12 months
+Display | 6.5 in LCD, 90 Hz | 6.6 in AMOLED, 120 Hz | 6.7 in LTPO AMOLED, 1-120 Hz | 6.7 in IPS, 90 Hz
+Memory / storage | 4 GB / 128 GB | 8 GB / 256 GB | 12 GB / 512 GB | 6 GB / 128 GB
+Battery | 5,000 mAh | 5,000 mAh | 5,200 mAh | 6,000 mAh
+Charging | 18 W USB-C | 33 W USB-C | 67 W wired, 30 W wireless | 18 W USB-C
+Camera | 50 MP dual | 64 MP triple | 50 MP triple with 3x zoom | 48 MP dual
+Water resistance | Not rated | IP54 | IP68 | Not rated
+5G | No | Yes | Yes | No
+
+2.1 Which to choose
+
+• Lowest price: SS-EL-101.
+• Longest battery: SS-EL-104 with 6,000 mAh.
+• Balanced 5G choice under LKR 100,000: SS-EL-102.
+• Zoom camera and IP68: SS-EL-103.
+
+2.2 Trade-offs
+
+The SS-EL-104 costs less than the SS-EL-102 and has a larger battery, but lacks 5G, AMOLED and a water rating. The SS-EL-103 has no microSD slot.
+
+3. Laptops compared
+
+Table CMP-T2: Laptops compared
+Feature | Voltra LiteBook 14 (SS-EL-201) | Voltra ProBook 15 (SS-EL-202) | Voltra Air 13 (SS-EL-203)
+Price | LKR 159,000 | LKR 289,000 | LKR 225,000
+Warranty | 24 months | 24 months | 24 months
+Display | 14 in 1920x1080 IPS | 15.6 in 2560x1440 IPS | 13.3 in 1920x1200 IPS
+Processor | 6-core mobile | 10-core performance | 8-core low power
+Memory / storage | 8 GB / 512 GB SSD | 16 GB / 1 TB SSD | 16 GB / 512 GB SSD
+Battery | 45 Wh | 70 Wh | 55 Wh
+Ports | 2 USB-C, 2 USB-A, HDMI | 1 Thunderbolt, 1 USB-C, 2 USB-A, HDMI, SD | 2 USB-C
+Weight | 1.45 kg | 1.95 kg | 1.10 kg
+
+3.1 Which to choose
+
+• Students and office work: SS-EL-201.
+• Design and video: SS-EL-202.
+• Frequent travel: SS-EL-203, the lightest at 1.10 kg.
+
+3.2 Trade-offs
+
+Only the SS-EL-201 offers a service-centre memory upgrade. The SS-EL-203 has two USB-C ports only, so budget LKR 9,800 for the SS-AC-207 hub if older devices are used.
+
+4. Televisions compared
+
+Table CMP-T3: Televisions compared
+Feature | Voltra Vision 43 Smart TV (SS-EL-401) | Voltra Vision 55 4K Smart TV (SS-EL-402) | Voltra Vision 65 QLED TV (SS-EL-403)
+Price | LKR 94,900 | LKR 184,900 | LKR 329,900
+Warranty | 24 months | 24 months | 24 months
+Screen | 43 in | 55 in | 65 in
+Resolution | 1920x1080 | 3840x2160 | 3840x2160
+Panel | LED | LED, HDR10 | QLED, HDR10+
+Refresh rate | 60 Hz | 60 Hz | 120 Hz
+HDMI ports | 2 | 3 | 4
+Speakers | 16 W | 20 W | 40 W
+Wall mount | Not included | Not included | Included
+
+4.1 Which to choose
+
+• Bedroom: SS-EL-401.
+• Living room 4K: SS-EL-402.
+• Gaming at 120 Hz: SS-EL-403.
+
+4.2 Trade-offs
+
+The SS-EL-403 weighs 34 kg, so it is a bulky item: it is not eligible for free delivery and has no standard delivery quote for Zone Z5.
+
+5. Refrigerators compared
+
+Table CMP-T4: Refrigerators compared
+Feature | Kelvra CoolMax 190 Single-Door Refrigerator (SS-HA-101) | Kelvra FrostFree 300 Double-Door Refrigerator (SS-HA-102) | Homestra Grand 520 Side-by-Side Refrigerator (SS-HA-103)
+Price | LKR 78,900 | LKR 164,900 | LKR 389,000
+Warranty | 24 months | 24 months | 24 months
+Capacity | 190 L | 300 L | 520 L
+Type | Single door, direct cool | Double door, frost free | Side by side, frost free
+Annual energy | 198 kWh | 256 kWh | 410 kWh
+Noise | 40 dB | 39 dB | 42 dB
+Dimensions (WxDxH) | 54 x 58 x 128 cm | 60 x 66 x 170 cm | 91 x 71 x 179 cm
+Inverter | No | Yes | Yes
+
+5.1 Which to choose
+
+• One or two people: SS-HA-101.
+• Family of four or five: SS-HA-102.
+• Large household with water dispenser: SS-HA-103.
+
+5.2 Trade-offs
+
+All three carry 24 months standard and 120 months compressor cover. The side-by-side model needs a wider doorway.
+
+6. Air conditioners and washers compared
+
+Table CMP-T5: Air conditioners and washers compared
+Feature | Kelvra BreezeCool 12000 BTU Inverter AC (SS-HA-301) | Kelvra BreezeCool 18000 BTU Inverter AC (SS-HA-302)
+Price | LKR 159,900 | LKR 224,900
+Warranty | 24 months | 24 months
+Cooling capacity | 12,000 BTU/h | 18,000 BTU/h
+Room size | Up to 18 m2 | Up to 28 m2
+Noise (indoor) | 24 dB | 29 dB
+Power | 1.0 kW typical | 1.6 kW typical
+
+6.1 Which to choose
+
+• Rooms up to 18 m2: SS-HA-301.
+• Rooms up to 28 m2: SS-HA-302.
+
+6.2 Trade-offs
+
+An undersized unit runs continuously; an oversized one costs more to buy.
+
+Table CMP-T6: Washing machines compared
+Feature | Kelvra SpinPro 7 kg Top-Load Washer (SS-HA-201) | Homestra AquaSmart 8 kg Front-Load Washer (SS-HA-202)
+Price | LKR 84,500 | LKR 189,900
+Warranty | 24 months | 24 months
+Capacity | 7 kg | 8 kg
+Type | Top load, fully automatic | Front load
+Spin speed | 700 rpm | 1,400 rpm
+Water per cycle | 95 L | 52 L
+Programmes | 8 | 15
+Inverter | No | Yes
+Heater | None | Built in
+
+The front loader uses 43 litres less water per cycle and costs LKR 105,400 more.
+
+7. Audio and wearables compared
+
+Table CMP-T7: Audio and wearables compared
+Feature | Auralis Buds Lite (SS-EL-501) | Auralis Buds ANC (SS-EL-502) | Auralis Studio Headphones (SS-EL-503)
+Price | LKR 8,900 | LKR 24,900 | LKR 38,900
+Warranty | 12 months | 12 months | 12 months
+Type | In-ear wireless | In-ear wireless | Over-ear wireless
+Noise cancelling | No | Active | Active
+Battery | 5 h + 15 h case | 7 h + 21 h case | 35 h
+Water resistance | IPX4 | IP54 | Not rated
+App support | No | Yes | Yes
+
+7.1 Which to choose
+
+• Budget: SS-EL-501.
+• Commuting: SS-EL-502.
+• Long sessions: SS-EL-503.
+
+7.2 Trade-offs
+
+Change-of-mind returns are refused for earbuds once the hygiene seal is broken.
+
+Table CMP-T8: Watches and bands compared
+Feature | Novex Fit Band 2 (SS-EL-601) | Novex Watch GT (SS-EL-602)
+Price | LKR 9,900 | LKR 34,900
+Warranty | 12 months | 12 months
+Display | 1.47 in AMOLED | 1.43 in AMOLED
+Battery life | 14 days | 7 days
+GPS | No | Yes
+Water resistance | 5 ATM | 5 ATM
+Calls | No | Bluetooth calling
+
+8. Accessories and clothing
+
+Table CMP-T9: Accessories
+Product ID | Item | Price (LKR) | Warranty | Detail
+SS-AC-201 | Voltra Braided USB-C Cable 1 m | 1,200 | 6 months | 100 W rated
+SS-AC-204 | Novex 67 W Fast Charger | 6,900 | 6 months | USB-C
+SS-AC-207 | Voltra 6-in-1 USB-C Hub | 9,800 | 6 months | HDMI, 2 USB-A, SD, PD
+SS-AC-209 | Auralis Tab Stylus | 12,500 | 6 months | For SS-EL-302 only
+SS-AC-305 | ShopSphere Urban Backpack 22 L | 7,900 | 6 months | Fits laptops up to 15.6 in
+SS-AC-410 | ShopSphere Classic Analogue Watch | 14,900 | 12 months | 3 ATM
+
+Table CMP-T10: Clothing
+Product ID | Item | Price (LKR) | Sizes | Material / note
+SS-CL-101 | Men's Cotton Polo Shirt | 2,900 | S-XXL | 100% cotton
+SS-CL-102 | Women's Linen Blouse | 3,800 | XS-XL | Linen blend
+SS-CL-201 | Unisex Rain Jacket | 6,500 | S-XL | Polyester, taped seams
+SS-CL-301 | Cotton Socks, 3 pack | 1,100 | One size | Not returnable (hygiene)
+
+Table CMP-T11: Shirt and blouse size guide, chest measurement in cm
+Size | Men's polo | Women's blouse
+XS | — | 80-84
+S | 91-96 | 85-89
+M | 97-102 | 90-94
+L | 103-108 | 95-100
+XL | 109-116 | 101-107
+XXL | 117-124 | —

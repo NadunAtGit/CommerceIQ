@@ -1,0 +1,134 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. Overview",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Payment methods",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2.1",
+  "heading": "2.1 Cards",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.2",
+  "heading": "2.2 Bank transfer",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.3",
+  "heading": "2.3 ShopSphere Wallet",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.4",
+  "heading": "2.4 Gift cards",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "3",
+  "heading": "3. Cash on delivery",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. Instalment plans",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5",
+  "heading": "5. Refund processing",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Refunds for cancelled orders",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Split payments",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.3",
+  "heading": "5.3 Instalment refunds",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Billing and invoices",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7",
+  "heading": "7. Failed and duplicate payments",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7.1",
+  "heading": "7.1 Failed payment with money deducted",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.2",
+  "heading": "7.2 Charged twice",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.3",
+  "heading": "7.3 Declined card",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "8",
+  "heading": "8. Billing queries and security",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8.1",
+  "heading": "8.1 Disputes and chargebacks",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "8.2",
+  "heading": "8.2 Protecting your account",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "9",
+  "heading": "9. References",
+  "level": 1,
+  "parent": null
+ }
+]

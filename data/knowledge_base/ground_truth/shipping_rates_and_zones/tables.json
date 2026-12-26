@@ -1,0 +1,864 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-LOG-RAT-001"
+   ],
+   [
+    "document_name",
+    "Shipping Rates and Delivery Zones"
+   ],
+   [
+    "document_type",
+    "rate_card"
+   ],
+   [
+    "category",
+    "logistics"
+   ],
+   [
+    "version",
+    "3.0"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2024-01-15"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Logistics Operations"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Ruwan Jayasinghe (Logistics Manager)"
+   ],
+   [
+    "last_updated",
+    "2026-02-18"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "RAT-T1",
+  "title": "Standard delivery rates by weight band and zone (LKR)",
+  "section": "2",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Parcel weight",
+   "Z1 Colombo Metro",
+   "Z2 Greater Western",
+   "Z3 Regional Cities",
+   "Z4 Other Districts",
+   "Z5 Northern and Eastern"
+  ],
+  "rows": [
+   [
+    "0-2 kg",
+    "300",
+    "400",
+    "500",
+    "600",
+    "750"
+   ],
+   [
+    "2.01-10 kg",
+    "500",
+    "650",
+    "800",
+    "950",
+    "1,200"
+   ],
+   [
+    "10.01-30 kg",
+    "1,200",
+    "1,500",
+    "1,900",
+    "2,300",
+    "2,800"
+   ],
+   [
+    "30.01-50 kg",
+    "2,500",
+    "3,000",
+    "3,800",
+    "4,500",
+    "N/A"
+   ],
+   [
+    "Each extra kg above 50 kg*",
+    "60",
+    "70",
+    "90",
+    "110",
+    "N/A"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": [
+   "* Added to the 30.01-50 kg rate. N/A: no standard quote; parcels over 30 kg to Zone Z5 need a manual freight quotation from the hotline."
+  ]
+ },
+ {
+  "table_id": "RAT-T2",
+  "title": "Express and same-day rates (LKR)",
+  "section": "3",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Service",
+   "Z1",
+   "Z2",
+   "Z3",
+   "Z4",
+   "Z5",
+   "Weight limit"
+  ],
+  "rows": [
+   [
+    "Express, next business day",
+    "900",
+    "1,200",
+    "1,600",
+    "N/A",
+    "N/A",
+    "10 kg"
+   ],
+   [
+    "Same-day",
+    "1,500",
+    "N/A",
+    "N/A",
+    "N/A",
+    "N/A",
+    "5 kg"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "RAT-T3",
+  "title": "Additional charges and thresholds",
+  "section": "3",
+  "pages": [
+   3
+  ],
+  "header": [
+   "Charge or threshold",
+   "Amount",
+   "Condition"
+  ],
+  "rows": [
+   [
+    "Cash on delivery handling",
+    "LKR 250",
+    "Per order; refunded only for faulty, damaged or wrong items"
+   ],
+   [
+    "Floor carrying, bulky item without lift",
+    "LKR 750",
+    "Per floor above ground"
+   ],
+   [
+    "Redelivery after return to warehouse",
+    "Standard rate",
+    "Zone and weight based"
+   ],
+   [
+    "Free standard delivery, Z1-Z3",
+    "LKR 15,000",
+    "Minimum order subtotal; parcels of 30 kg or less"
+   ],
+   [
+    "Free standard delivery, Z4-Z5",
+    "LKR 25,000",
+    "Minimum order subtotal; parcels of 30 kg or less"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "RAT-T4",
+  "title": "Locality directory",
+  "section": "4",
+  "pages": [
+   4,
+   5,
+   6
+  ],
+  "header": [
+   "Locality",
+   "District",
+   "Zone",
+   "Standard days",
+   "Express",
+   "Same-day"
+  ],
+  "rows": [
+   [
+    "Colombo 01-15",
+    "Colombo",
+    "Z1 Colombo Metro",
+    "1-2",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Dehiwala",
+    "Colombo",
+    "Z1 Colombo Metro",
+    "1-2",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Mount Lavinia",
+    "Colombo",
+    "Z1 Colombo Metro",
+    "1-2",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Sri Jayawardenepura Kotte",
+    "Colombo",
+    "Z1 Colombo Metro",
+    "1-2",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Nugegoda",
+    "Colombo",
+    "Z1 Colombo Metro",
+    "1-2",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Moratuwa",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Maharagama",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kaduwela",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Homagama",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kesbewa",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Piliyandala",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Avissawella",
+    "Colombo",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Gampaha",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Negombo",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Wattala",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Ja-Ela",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kelaniya",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kadawatha",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Minuwangoda",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Veyangoda",
+    "Gampaha",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kalutara",
+    "Kalutara",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Panadura",
+    "Kalutara",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Horana",
+    "Kalutara",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Beruwala",
+    "Kalutara",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Aluthgama",
+    "Kalutara",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Matugama",
+    "Kalutara",
+    "Z2 Greater Western",
+    "1-3",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kandy municipal area",
+    "Kandy",
+    "Z3 Regional Cities",
+    "2-4",
+    "Yes",
+    "No"
+   ],
+   [
+    "Galle municipal area",
+    "Galle",
+    "Z3 Regional Cities",
+    "2-4",
+    "Yes",
+    "No"
+   ],
+   [
+    "Matara municipal area",
+    "Matara",
+    "Z3 Regional Cities",
+    "2-4",
+    "Yes",
+    "No"
+   ],
+   [
+    "Kurunegala municipal area",
+    "Kurunegala",
+    "Z3 Regional Cities",
+    "2-4",
+    "Yes",
+    "No"
+   ],
+   [
+    "Ratnapura municipal area",
+    "Ratnapura",
+    "Z3 Regional Cities",
+    "2-4",
+    "Yes",
+    "No"
+   ],
+   [
+    "Anuradhapura municipal area",
+    "Anuradhapura",
+    "Z3 Regional Cities",
+    "2-4",
+    "Yes",
+    "No"
+   ],
+   [
+    "Peradeniya",
+    "Kandy",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Gampola",
+    "Kandy",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Matale",
+    "Matale",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Dambulla",
+    "Matale",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Nuwara Eliya",
+    "Nuwara Eliya",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Hatton",
+    "Nuwara Eliya",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Ambalangoda",
+    "Galle",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Hikkaduwa",
+    "Galle",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Weligama",
+    "Matara",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Tangalle",
+    "Hambantota",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Hambantota",
+    "Hambantota",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Kuliyapitiya",
+    "Kurunegala",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Chilaw",
+    "Puttalam",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Puttalam",
+    "Puttalam",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Polonnaruwa",
+    "Polonnaruwa",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Badulla",
+    "Badulla",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Bandarawela",
+    "Badulla",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Monaragala",
+    "Monaragala",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Kegalle",
+    "Kegalle",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Mawanella",
+    "Kegalle",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Embilipitiya",
+    "Ratnapura",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Balangoda",
+    "Ratnapura",
+    "Z4 Other Districts",
+    "3-5",
+    "No",
+    "No"
+   ],
+   [
+    "Jaffna",
+    "Jaffna",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Chavakachcheri",
+    "Jaffna",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Point Pedro",
+    "Jaffna",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Kilinochchi",
+    "Kilinochchi",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Mannar",
+    "Mannar",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Mullaitivu",
+    "Mullaitivu",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Vavuniya",
+    "Vavuniya",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Trincomalee",
+    "Trincomalee",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Kantale",
+    "Trincomalee",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Batticaloa",
+    "Batticaloa",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Kattankudy",
+    "Batticaloa",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Ampara",
+    "Ampara",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Kalmunai",
+    "Ampara",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ],
+   [
+    "Akkaraipattu",
+    "Ampara",
+    "Z5 Northern and Eastern",
+    "4-7",
+    "No",
+    "No"
+   ]
+  ],
+  "merged_cells": [
+   {
+    "start_row": 1,
+    "start_col": 2,
+    "end_row": 5,
+    "end_col": 2
+   },
+   {
+    "start_row": 6,
+    "start_col": 2,
+    "end_row": 11,
+    "end_col": 2
+   },
+   {
+    "start_row": 12,
+    "start_col": 2,
+    "end_row": 17,
+    "end_col": 2
+   },
+   {
+    "start_row": 18,
+    "start_col": 2,
+    "end_row": 23,
+    "end_col": 2
+   },
+   {
+    "start_row": 24,
+    "start_col": 2,
+    "end_row": 26,
+    "end_col": 2
+   },
+   {
+    "start_row": 27,
+    "start_col": 2,
+    "end_row": 32,
+    "end_col": 2
+   },
+   {
+    "start_row": 33,
+    "start_col": 2,
+    "end_row": 38,
+    "end_col": 2
+   },
+   {
+    "start_row": 39,
+    "start_col": 2,
+    "end_row": 44,
+    "end_col": 2
+   },
+   {
+    "start_row": 45,
+    "start_col": 2,
+    "end_row": 50,
+    "end_col": 2
+   },
+   {
+    "start_row": 51,
+    "start_col": 2,
+    "end_row": 54,
+    "end_col": 2
+   },
+   {
+    "start_row": 55,
+    "start_col": 2,
+    "end_row": 60,
+    "end_col": 2
+   },
+   {
+    "start_row": 61,
+    "start_col": 2,
+    "end_row": 66,
+    "end_col": 2
+   },
+   {
+    "start_row": 67,
+    "start_col": 2,
+    "end_row": 68,
+    "end_col": 2
+   }
+  ],
+  "footnotes": [
+   "Standard days are business days counted from dispatch. Cash on delivery is offered in all five zones, subject to SS-FIN-PAY-001 section 3."
+  ]
+ }
+]

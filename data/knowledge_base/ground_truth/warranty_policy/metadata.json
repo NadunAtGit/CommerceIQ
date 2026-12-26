@@ -1,0 +1,16 @@
+{
+ "document_id": "SS-POL-WAR-001",
+ "document_name": "Product Warranty Policy",
+ "document_type": "policy",
+ "category": "company_policy",
+ "version": "3.1",
+ "status": "active",
+ "created_at": "2023-12-01",
+ "effective_from": "2026-03-01",
+ "effective_until": null,
+ "department": "After-Sales Service",
+ "access_level": "public",
+ "language": "en-LK",
+ "author": "Imalka Fernando (Service Head)",
+ "last_updated": "2026-02-20"
+}

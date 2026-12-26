@@ -1,0 +1,107 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": null,
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-SUP-FAQ-001"
+   ],
+   [
+    "document_name",
+    "Customer FAQ"
+   ],
+   [
+    "document_type",
+    "faq"
+   ],
+   [
+    "category",
+    "customer_support"
+   ],
+   [
+    "version",
+    "5.4"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2024-03-01"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Customer Experience"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Tharushi Wickramasinghe (Content Lead)"
+   ],
+   [
+    "last_updated",
+    "2026-10-10"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "FAQ-T1",
+  "title": "Contact channels",
+  "section": "5.3",
+  "pages": null,
+  "header": [
+   "Channel",
+   "Contact",
+   "Hours"
+  ],
+  "rows": [
+   [
+    "Hotline",
+    "+94 11 000 4567",
+    "08:00-20:00, Monday to Saturday"
+   ],
+   [
+    "WhatsApp",
+    "+94 70 000 4567",
+    "08:00-20:00, Monday to Saturday"
+   ],
+   [
+    "Email",
+    "support@shopsphere.example",
+    "Reply within 1 business day"
+   ],
+   [
+    "Returns Centre",
+    "Warehouse 2, Sample Industrial Road, Peliyagoda",
+    "Drop-off 09:00-17:00 business days"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

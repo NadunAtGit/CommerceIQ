@@ -1,0 +1,128 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. About this guide",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Smartphones compared",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2.1",
+  "heading": "2.1 Which to choose",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.2",
+  "heading": "2.2 Trade-offs",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "3",
+  "heading": "3. Laptops compared",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "3.1",
+  "heading": "3.1 Which to choose",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "3.2",
+  "heading": "3.2 Trade-offs",
+  "level": 2,
+  "parent": "3"
+ },
+ {
+  "section": "4",
+  "heading": "4. Televisions compared",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4.1",
+  "heading": "4.1 Which to choose",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "4.2",
+  "heading": "4.2 Trade-offs",
+  "level": 2,
+  "parent": "4"
+ },
+ {
+  "section": "5",
+  "heading": "5. Refrigerators compared",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5.1",
+  "heading": "5.1 Which to choose",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "5.2",
+  "heading": "5.2 Trade-offs",
+  "level": 2,
+  "parent": "5"
+ },
+ {
+  "section": "6",
+  "heading": "6. Air conditioners and washers compared",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6.1",
+  "heading": "6.1 Which to choose",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "6.2",
+  "heading": "6.2 Trade-offs",
+  "level": 2,
+  "parent": "6"
+ },
+ {
+  "section": "7",
+  "heading": "7. Audio and wearables compared",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7.1",
+  "heading": "7.1 Which to choose",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "7.2",
+  "heading": "7.2 Trade-offs",
+  "level": 2,
+  "parent": "7"
+ },
+ {
+  "section": "8",
+  "heading": "8. Accessories and clothing",
+  "level": 1,
+  "parent": null
+ }
+]

@@ -1,0 +1,300 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-POL-RET-001"
+   ],
+   [
+    "document_name",
+    "Return Policy (Legacy)"
+   ],
+   [
+    "document_type",
+    "policy"
+   ],
+   [
+    "category",
+    "legacy"
+   ],
+   [
+    "version",
+    "1.0"
+   ],
+   [
+    "status",
+    "expired"
+   ],
+   [
+    "created_at",
+    "2023-11-28"
+   ],
+   [
+    "effective_from",
+    "2024-01-01"
+   ],
+   [
+    "effective_until",
+    "2026-02-28"
+   ],
+   [
+    "department",
+    "Customer Experience"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Nadeesha Perera (Policy Lead)"
+   ],
+   [
+    "last_updated",
+    "2026-02-28"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "LEG-T1",
+  "title": "Version 1.0 fees (expired)",
+  "section": "4",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Return reason",
+   "Restocking fee"
+  ],
+  "rows": [
+   [
+    "Change of mind: electronics",
+    "15%"
+   ],
+   [
+    "Change of mind: appliances",
+    "15%"
+   ],
+   [
+    "Change of mind: clothing",
+    "5%"
+   ],
+   [
+    "Faulty item",
+    "0%"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "LEG-T2",
+  "title": "Version 1.0 refund times (expired)",
+  "section": "5",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Payment method",
+   "Time"
+  ],
+  "rows": [
+   [
+    "Card",
+    "14-21 business days"
+   ],
+   [
+    "Bank transfer",
+    "7 business days"
+   ],
+   [
+    "Cash on delivery",
+    "10 business days"
+   ],
+   [
+    "Instalments",
+    "30 business days"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "LEG-T4",
+  "title": "Version 1.0 category rules (expired)",
+  "section": "7",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Category",
+   "Window",
+   "Condition required",
+   "Outcome"
+  ],
+  "rows": [
+   [
+    "Phones and laptops",
+    "14 days",
+    "Seal intact; a broken seal meant no change-of-mind return",
+    "Refund less 15%"
+   ],
+   [
+    "Televisions",
+    "14 days",
+    "Box unopened",
+    "Refund less 15%"
+   ],
+   [
+    "Audio and wearables",
+    "14 days",
+    "Unused; earphones unopened",
+    "Refund less 15%"
+   ],
+   [
+    "Small appliances",
+    "14 days",
+    "Unused, all packaging",
+    "Refund less 15%"
+   ],
+   [
+    "Large appliances",
+    "14 days",
+    "Not installed, carton unopened",
+    "Refund less 15%"
+   ],
+   [
+    "Clothing",
+    "14 days",
+    "Tags attached, unworn",
+    "Refund less 5%"
+   ],
+   [
+    "Accessories",
+    "14 days",
+    "Unused",
+    "Refund in full"
+   ],
+   [
+    "Personal care",
+    "None",
+    "—",
+    "Not eligible"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "LEG-T5",
+  "title": "Roles (expired)",
+  "section": "9",
+  "pages": [
+   3
+  ],
+  "header": [
+   "Role",
+   "Responsibility"
+  ],
+  "rows": [
+   [
+    "Customer",
+    "Pay return shipping, pack the item and keep proof of posting"
+   ],
+   [
+    "Support agent",
+    "Send written approval within 3 business days"
+   ],
+   [
+    "Returns Centre",
+    "Inspect within 7 business days and record the result"
+   ],
+   [
+    "Finance",
+    "Release approved refunds in the weekly refund run on Thursdays"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "LEG-T6",
+  "title": "Historical examples (expired terms)",
+  "section": "11",
+  "pages": [
+   3
+  ],
+  "header": [
+   "Situation",
+   "Outcome under Version 1.0",
+   "Current policy instead"
+  ],
+  "rows": [
+   [
+    "Opened phone priced LKR 79,900 returned on day 10",
+    "15% fee of LKR 11,985 deducted; customer paid return pickup",
+    "10% under SS-POL-RET-002"
+   ],
+   [
+    "Unused jacket returned on day 20",
+    "Refused: outside 14 days",
+    "Accepted within 30 days"
+   ],
+   [
+    "Faulty kettle reported on day 5",
+    "Warranty service only: outside the 3-day replacement window",
+    "DOA within 7 days"
+   ],
+   [
+    "Card refund approved",
+    "Reached the card in 14-21 business days",
+    "7-14 business days"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "LEG-T3",
+  "title": "Status history",
+  "section": "12",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Date",
+   "Status",
+   "Note"
+  ],
+  "rows": [
+   [
+    "1 January 2024",
+    "Active",
+    "Version 1.0 issued"
+   ],
+   [
+    "28 February 2026",
+    "Expired",
+    "Superseded by SS-POL-RET-002"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

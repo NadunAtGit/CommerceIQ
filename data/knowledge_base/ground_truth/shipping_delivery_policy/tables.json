@@ -1,0 +1,246 @@
+[
+ {
+  "table_id": "META",
+  "title": "Document metadata",
+  "section": "meta",
+  "pages": [
+   1
+  ],
+  "header": [
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "document_id",
+    "SS-POL-SHP-001"
+   ],
+   [
+    "document_name",
+    "Shipping and Delivery Policy"
+   ],
+   [
+    "document_type",
+    "policy"
+   ],
+   [
+    "category",
+    "company_policy"
+   ],
+   [
+    "version",
+    "2.1"
+   ],
+   [
+    "status",
+    "active"
+   ],
+   [
+    "created_at",
+    "2024-01-15"
+   ],
+   [
+    "effective_from",
+    "2026-03-01"
+   ],
+   [
+    "effective_until",
+    "Not set (open ended)"
+   ],
+   [
+    "department",
+    "Logistics Operations"
+   ],
+   [
+    "access_level",
+    "public"
+   ],
+   [
+    "language",
+    "en-LK"
+   ],
+   [
+    "author",
+    "Ruwan Jayasinghe (Logistics Manager)"
+   ],
+   [
+    "last_updated",
+    "2026-02-18"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SHP-T1",
+  "title": "Delivery zones and standard delivery times",
+  "section": "3",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Zone",
+   "Name",
+   "Coverage summary",
+   "Standard delivery (business days)"
+  ],
+  "rows": [
+   [
+    "Z1",
+    "Colombo Metro",
+    "Colombo 1-15, Dehiwala, Mount Lavinia, Sri Jayawardenepura Kotte, Nugegoda",
+    "1-2"
+   ],
+   [
+    "Z2",
+    "Greater Western",
+    "Rest of Colombo District, Gampaha District, Kalutara District",
+    "1-3"
+   ],
+   [
+    "Z3",
+    "Regional Cities",
+    "Municipal areas of Kandy, Galle, Matara, Kurunegala, Ratnapura and Anuradhapura",
+    "2-4"
+   ],
+   [
+    "Z4",
+    "Other Districts",
+    "All other areas not in Z1, Z2, Z3 or Z5",
+    "3-5"
+   ],
+   [
+    "Z5",
+    "Northern and Eastern",
+    "Northern Province and Eastern Province",
+    "4-7*"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": [
+   "* Delivery times are estimates counted from dispatch, not from order placement. Island and remote addresses in Z5 may need an extra 2 business days."
+  ]
+ },
+ {
+  "table_id": "SHP-T2",
+  "title": "Delivery service options",
+  "section": "4",
+  "pages": [
+   2
+  ],
+  "header": [
+   "Service",
+   "Availability",
+   "Weight limit",
+   "Conditions"
+  ],
+  "rows": [
+   [
+    "Standard",
+    "All zones",
+    "No fixed limit in Z1-Z4; Z5 up to 30 kg (heavier by freight quotation)",
+    "Free above the threshold in section 4.1"
+   ],
+   [
+    "Express (next business day)",
+    "Z1, Z2, Z3",
+    "10 kg",
+    "Order before 14:00; not for COD above LKR 50,000"
+   ],
+   [
+    "Same-day",
+    "Z1 only",
+    "5 kg",
+    "Order before 11:00; fee LKR 1,500; prepaid orders only"
+   ],
+   [
+    "Store pickup",
+    "Not available",
+    "Not available",
+    "ShopSphere has no retail stores"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SHP-T3",
+  "title": "What can be changed at each order stage",
+  "section": "7",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Order status",
+   "Cancel",
+   "Change address",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "Placed / Payment Pending",
+    "Yes, free",
+    "Yes",
+    "Self-service in My Orders"
+   ],
+   [
+    "Confirmed / Processing",
+    "Yes, free",
+    "Yes, within the same zone",
+    "Zone change needs re-ordering"
+   ],
+   [
+    "Packed",
+    "Contact support",
+    "No",
+    "Cancellation not guaranteed"
+   ],
+   [
+    "Dispatched / In Transit",
+    "No",
+    "No",
+    "Refuse at delivery; return shipping is deducted from refund"
+   ],
+   [
+    "Delivered",
+    "No",
+    "No",
+    "Use SS-POL-RET-002"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ },
+ {
+  "table_id": "SHP-T4",
+  "title": "Revision history",
+  "section": "9",
+  "pages": [
+   4
+  ],
+  "header": [
+   "Version",
+   "Effective from",
+   "Summary"
+  ],
+  "rows": [
+   [
+    "1.0",
+    "1 February 2024",
+    "First issue with four zones"
+   ],
+   [
+    "2.0",
+    "1 June 2025",
+    "Northern and Eastern split into Zone Z5; Express extended to Z3"
+   ],
+   [
+    "2.1",
+    "1 March 2026",
+    "Aligned damage reporting with Return Policy 2.0"
+   ]
+  ],
+  "merged_cells": [],
+  "footnotes": []
+ }
+]

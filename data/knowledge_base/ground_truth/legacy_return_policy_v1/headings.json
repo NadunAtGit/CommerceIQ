@@ -1,0 +1,122 @@
+[
+ {
+  "section": "meta",
+  "heading": "Document control and metadata",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "1",
+  "heading": "1. Purpose and scope",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2",
+  "heading": "2. Eligibility",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "2.1",
+  "heading": "2.1 Return window",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.2",
+  "heading": "2.2 Conditions",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "2.3",
+  "heading": "2.3 Exceptions",
+  "level": 2,
+  "parent": "2"
+ },
+ {
+  "section": "3",
+  "heading": "3. Faulty items",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "4",
+  "heading": "4. Fees",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "5",
+  "heading": "5. Refunds",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "6",
+  "heading": "6. How to return",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "7",
+  "heading": "7. Category rules under Version 1.0",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8",
+  "heading": "8. Exchanges and missing parts",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "8.1",
+  "heading": "8.1 Missing items",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "8.2",
+  "heading": "8.2 Condition checks",
+  "level": 2,
+  "parent": "8"
+ },
+ {
+  "section": "9",
+  "heading": "9. Responsibilities under Version 1.0",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "10",
+  "heading": "10. Disputes",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "11",
+  "heading": "11. Worked examples under Version 1.0 (historical)",
+  "level": 1,
+  "parent": null
+ },
+ {
+  "section": "11.1",
+  "heading": "11.1 Orders still open at changeover",
+  "level": 2,
+  "parent": "11"
+ },
+ {
+  "section": "11.2",
+  "heading": "11.2 Retention",
+  "level": 2,
+  "parent": "11"
+ },
+ {
+  "section": "12",
+  "heading": "12. Document history",
+  "level": 1,
+  "parent": null
+ }
+]
