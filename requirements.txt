@@ -1,6 +1,6 @@
+
 # CommerceIQ - direct dependencies only (Python 3.14)
-# Uncomment each block when you reach that phase, then re-run:
-#   python -m pip install -r requirements.txt
+# Uncomment each block when you reach that phase.
 
 # --- Phase 0: configuration, tests, linting ---
 pydantic-settings==2.16.4
@@ -8,17 +8,17 @@ pytest==9.2.0
 ruff==0.17.8
 
 # --- Phase 1: document ingestion ---
-# pdfplumber==0.11.11        # PDF text and tables
-# python-docx==1.2.0         # DOCX
-# beautifulsoup4==4.15.0     # HTML
-# pytesseract==0.3.13        # OCR (also needs the Tesseract program)
+pdfplumber==0.11.11
+# python-docx==1.2.0
+# beautifulsoup4==4.15.0
+# pytesseract==0.3.13
 
 # --- Phase 2: chunking ---
 # langchain-text-splitters==1.2.0
 
 # --- Phase 3: Qdrant and basic RAG ---
 # qdrant-client==1.21.0
-# sentence-transformers==6.3.0   # BGE embeddings and reranker; pulls in PyTorch
+# sentence-transformers==6.3.0
 # langchain==1.7.1
 # langchain-groq==1.2.1
 # langsmith==0.18.3
