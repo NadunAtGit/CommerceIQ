@@ -42,10 +42,13 @@ def open_pdf(path: Path) -> Iterator[pdfplumber.PDF]:
         raise DocumentLoadError(f"Cannot read PDF: {path}") from error
 
 
-def load_pdf(path: Path, document_id: str, fix_layout: bool = True) -> list[PageText]:
+def load_pdf(
+    path: Path, document_id: str, fix_layout: bool = True, for_chunks: bool = False
+) -> list[PageText]:
     """Return one PageText per page. Page numbers start at 1.
 
     Set fix_layout to False to get pdfplumber's plain text for comparison.
+    Set for_chunks to True to leave out tables and mark headings with '#'.
     """
     with open_pdf(path) as pdf:
         return [
@@ -53,7 +56,11 @@ def load_pdf(path: Path, document_id: str, fix_layout: bool = True) -> list[Page
                 document_id=document_id,
                 source=path.name,
                 page_number=number,
-                text=extract_page_text(page) if fix_layout else page.extract_text(),
+                text=(
+                    extract_page_text(page, for_chunks)
+                    if fix_layout
+                    else page.extract_text()
+                ),
             )
             for number, page in enumerate(pdf.pages, start=1)
         ]

@@ -46,3 +46,4 @@ class Chunk(BaseModel):
     text: str
     page_number: int | None = None
     heading_path: tuple[str, ...] = ()
+    is_table: bool = False

@@ -41,3 +41,9 @@ def test_phrase_recall_notices_word_order():
     expected = "return the item within thirty days"
     assert phrase_recall(expected, expected) == pytest.approx(1.0)
     assert phrase_recall("days thirty within item the return", expected) == 0.0
+
+
+def test_tables_can_be_left_out():
+    text = load_pdf(WARRANTY, "SS-POL-WAR-001", for_chunks=True)[1].text
+    assert "5.1 Electronics" in text
+    assert "SS-EL-101" not in text

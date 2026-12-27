@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from commerceiq.evaluation.chunk_metrics import is_fact_kept
-from commerceiq.ingestion.chunking.fixed_size import chunk_fixed_size
+from commerceiq.ingestion.chunking.table_aware import chunk_table_aware
 from commerceiq.ingestion.models import IngestedDocument
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
@@ -33,7 +33,7 @@ def main() -> None:
         chunks = [
             chunk
             for document in documents
-            for chunk in chunk_fixed_size(document, size, overlap)
+            for chunk in chunk_table_aware(document, size, overlap)
         ]
         total = 0
         lost = []
