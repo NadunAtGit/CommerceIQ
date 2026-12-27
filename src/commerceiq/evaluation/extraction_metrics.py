@@ -13,3 +13,15 @@ def word_scores(extracted: str, expected: str) -> tuple[float, float]:
     precision = matched / found.total() if found else 0.0
     recall = matched / wanted.total() if wanted else 0.0
     return precision, recall
+
+
+def phrase_recall(extracted: str, expected: str, length: int = 4) -> float:
+    """Return the share of expected phrases found with their words in order."""
+    found = _phrases(extracted, length)
+    wanted = _phrases(expected, length)
+    return (found & wanted).total() / wanted.total() if wanted else 0.0
+
+
+def _phrases(text: str, length: int) -> Counter:
+    words = re.findall(r"\w+", text.lower())
+    return Counter(zip(*(words[start:] for start in range(length))))
