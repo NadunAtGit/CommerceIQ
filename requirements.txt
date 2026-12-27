@@ -17,7 +17,7 @@ pytesseract==0.3.13
 tokenizers==0.23.3
 
 # --- Phase 3: Qdrant and basic RAG ---
-# qdrant-client==1.21.0
+qdrant-client==1.21.0
 sentence-transformers==6.3.0
 # langchain==1.7.1
 # langchain-groq==1.2.1

@@ -1,31 +1,32 @@
-"""Ask questions and see which chunks are closest in meaning."""
+"""Ask questions as a customer, an agent or a senior agent."""
 
-from pathlib import Path
+import argparse
 
+from qdrant_client import QdrantClient
+
+from commerceiq.config.settings import Settings
 from commerceiq.embeddings.embedder import Embedder
-from commerceiq.ingestion.models import SearchChunk
-from commerceiq.retrieval.similarity import top_matches
-
-CHUNKS_PATH = Path(__file__).resolve().parents[1] / "data/processed/chunks.jsonl"
-
-
-def load_chunks() -> list[SearchChunk]:
-    if not CHUNKS_PATH.is_file():
-        raise SystemExit("No chunks found. Run scripts/chunk.py first.")
-    lines = CHUNKS_PATH.read_text(encoding="utf-8").splitlines()
-    return [SearchChunk.model_validate_json(line) for line in lines]
+from commerceiq.security.access import ROLE_ACCESS
+from commerceiq.vector_store.chunk_store import ChunkStore
 
 
 def main() -> None:
-    chunks = load_chunks()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--role", choices=ROLE_ACCESS, default="customer")
+    parser.add_argument("--include-expired", action="store_true")
+    options = parser.parse_args()
+
+    store = ChunkStore(QdrantClient(url=Settings().qdrant_url))
     embedder = Embedder()
-    print(f"Reading {len(chunks)} chunks...")
-    vectors = embedder.embed_documents([chunk.search_text for chunk in chunks])
+    print(f"You are searching as: {options.role}")
 
     while question := input("\nQuestion (press Enter to stop): ").strip():
-        query_vector = embedder.embed_query(question)
-        for row, score in top_matches(query_vector, vectors, limit=5):
-            chunk = chunks[row]
+        results = store.search(
+            embedder.embed_query(question),
+            role=options.role,
+            include_expired=options.include_expired,
+        )
+        for chunk, score in results:
             context = chunk.search_text.splitlines()[0]
             level = chunk.metadata.access_level
             print(f"  {score:.2f}  [{level}] {chunk.chunk_id}  {context}")

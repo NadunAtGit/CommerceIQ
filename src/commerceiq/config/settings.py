@@ -13,3 +13,4 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=PROJECT_ROOT / ".env", extra="ignore")
 
     tesseract_cmd: str = "tesseract"
+    qdrant_url: str = "http://localhost:6333"
