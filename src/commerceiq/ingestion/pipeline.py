@@ -1,20 +1,29 @@
 """Turn any supported file into one IngestedDocument."""
 
 import json
+import re
 from pathlib import Path
 
 from commerceiq.ingestion.cleaners.text_cleaner import clean_pages
 from commerceiq.ingestion.loaders.docx_loader import load_docx
 from commerceiq.ingestion.loaders.markdown_loader import load_markdown
-from commerceiq.ingestion.loaders.pdf_loader import DocumentLoadError, load_pdf
+from commerceiq.ingestion.loaders.pdf_loader import (
+    DocumentLoadError,
+    PageText,
+    load_pdf,
+)
 from commerceiq.ingestion.models import (
     ContentPart,
     DocumentMetadata,
     IngestedDocument,
 )
 from commerceiq.ingestion.ocr.ocr_reader import ocr_empty_pages
-from commerceiq.ingestion.table_processing.table_extractor import extract_tables
+from commerceiq.ingestion.table_processing.table_extractor import (
+    ExtractedTable,
+    extract_tables,
+)
 
+HEADING = re.compile(r"(#{1,6}) (.+)")
 SECTION_LOADERS = {".docx": load_docx, ".md": load_markdown}
 
 
@@ -25,19 +34,50 @@ def load_metadata(kb_dir: Path) -> list[DocumentMetadata]:
     return [DocumentMetadata.model_validate(item) for item in data["documents"]]
 
 
+def split_pages(
+    pages: list[PageText], tables: list[ExtractedTable]
+) -> list[ContentPart]:
+    """Cut pages at their headings. A section may continue on the next page."""
+    parts = []
+    path: tuple[str, ...] = ()
+    for page in pages:
+        sections = [ContentPart(text="", heading_path=path)]
+        for line in page.text.splitlines():
+            if heading := HEADING.fullmatch(line):
+                level = len(heading.group(1)) - 1
+                path = (*path[:level], heading.group(2))
+                sections.append(ContentPart(text="", heading_path=path))
+            else:
+                sections[-1].text += f"{line}\n"
+
+        for table in tables:
+            if table.page_number == page.page_number:
+                find_section(sections, table).tables.append(table)
+
+        for section in sections:
+            section.page_number = page.page_number
+            section.used_ocr = page.used_ocr
+        parts.extend(s for s in sections if s.text.strip() or s.tables)
+    return parts
+
+
+def find_section(sections: list[ContentPart], table: ExtractedTable) -> ContentPart:
+    """Return the section that shows the table's title.
+
+    A table continued from the page before has no title here, so it belongs to
+    the section that was already open at the top of the page.
+    """
+    for section in sections:
+        if table.title and table.title in section.text.splitlines():
+            return section
+    return sections[0]
+
+
 def read_pdf_parts(path: Path, document_id: str) -> list[ContentPart]:
-    """Return one part per page, with that page's tables."""
-    pages = clean_pages(ocr_empty_pages(path, load_pdf(path, document_id)))
-    tables = extract_tables(path, document_id)
-    return [
-        ContentPart(
-            text=page.text,
-            page_number=page.page_number,
-            used_ocr=page.used_ocr,
-            tables=[t for t in tables if t.page_number == page.page_number],
-        )
-        for page in pages
-    ]
+    """Return one part per section and page, with its tables."""
+    pages = load_pdf(path, document_id, for_chunks=True)
+    pages = clean_pages(ocr_empty_pages(path, pages))
+    return split_pages(pages, extract_tables(path, document_id))
 
 
 def read_section_parts(path: Path, document_id: str) -> list[ContentPart]:

@@ -14,7 +14,7 @@ python-docx==1.2.0
 pytesseract==0.3.13
 
 # --- Phase 2: chunking ---
-# langchain-text-splitters==1.2.0
+tokenizers==0.23.3
 
 # --- Phase 3: Qdrant and basic RAG ---
 # qdrant-client==1.21.0
