@@ -36,3 +36,13 @@ class ContentPart(BaseModel):
 class IngestedDocument(BaseModel):
     metadata: DocumentMetadata
     parts: list[ContentPart]
+
+
+class Chunk(BaseModel):
+    """A small piece of a document: the unit we search for and cite."""
+
+    chunk_id: str
+    document_id: str
+    text: str
+    page_number: int | None = None
+    heading_path: tuple[str, ...] = ()
