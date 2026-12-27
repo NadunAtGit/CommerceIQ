@@ -23,7 +23,7 @@ class ExtractedTable:
 
     document_id: str
     source: str
-    page_number: int
+    page_number: int | None  # None for documents without pages
     title: str
     header: list[str]
     rows: list[list[str]]
