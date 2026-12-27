@@ -29,7 +29,7 @@ def text_without_titles(part: ContentPart) -> str:
 
 
 def chunk_table_aware(
-    document: IngestedDocument, size: int = 200, overlap: int = 40
+    document: IngestedDocument, size: int = 150, overlap: int = 30
 ) -> list[Chunk]:
     """Return the text chunks and table chunks of each part, in order."""
     document_id = document.metadata.document_id

@@ -47,3 +47,11 @@ class Chunk(BaseModel):
     page_number: int | None = None
     heading_path: tuple[str, ...] = ()
     is_table: bool = False
+
+
+class SearchChunk(Chunk):
+    """A chunk with everything that search, filters and citations need."""
+
+    search_text: str
+    token_count: int
+    metadata: DocumentMetadata
