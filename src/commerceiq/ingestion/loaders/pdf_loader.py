@@ -1,5 +1,7 @@
 """Extract text from PDF files, one page at a time."""
 
+from collections.abc import Iterator
+from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -27,24 +29,30 @@ class PageText:
         return not self.text.strip()
 
 
+@contextmanager
+def open_pdf(path: Path) -> Iterator[pdfplumber.PDF]:
+    """Open a PDF, turning library errors into our own clear errors."""
+    if not path.is_file():
+        raise FileNotFoundError(f"PDF not found: {path}")
+    try:
+        with pdfplumber.open(path) as pdf:
+            yield pdf
+    except PdfminerException as error:
+        raise DocumentLoadError(f"Cannot read PDF: {path}") from error
+
+
 def load_pdf(path: Path, document_id: str, fix_layout: bool = True) -> list[PageText]:
     """Return one PageText per page. Page numbers start at 1.
 
     Set fix_layout to False to get pdfplumber's plain text for comparison.
     """
-    if not path.is_file():
-        raise FileNotFoundError(f"PDF not found: {path}")
-
-    try:
-        with pdfplumber.open(path) as pdf:
-            return [
-                PageText(
-                    document_id=document_id,
-                    source=path.name,
-                    page_number=number,
-                    text=extract_page_text(page) if fix_layout else page.extract_text(),
-                )
-                for number, page in enumerate(pdf.pages, start=1)
-            ]
-    except PdfminerException as error:
-        raise DocumentLoadError(f"Cannot read PDF: {path}") from error
+    with open_pdf(path) as pdf:
+        return [
+            PageText(
+                document_id=document_id,
+                source=path.name,
+                page_number=number,
+                text=extract_page_text(page) if fix_layout else page.extract_text(),
+            )
+            for number, page in enumerate(pdf.pages, start=1)
+        ]

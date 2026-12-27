@@ -25,3 +25,10 @@ def phrase_recall(extracted: str, expected: str, length: int = 4) -> float:
 def _phrases(text: str, length: int) -> Counter:
     words = re.findall(r"\w+", text.lower())
     return Counter(zip(*(words[start:] for start in range(length))))
+
+
+def row_recall(extracted: list[list[str]], expected: list[list[str]]) -> float:
+    """Return the share of expected table rows found with every cell correct."""
+    found = Counter(tuple(row) for row in extracted)
+    wanted = Counter(tuple(row) for row in expected)
+    return (found & wanted).total() / wanted.total() if wanted else 0.0
