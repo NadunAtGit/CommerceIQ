@@ -23,6 +23,7 @@ class PageText:
     source: str
     page_number: int
     text: str
+    used_ocr: bool = False
 
     @property
     def is_empty(self) -> bool:

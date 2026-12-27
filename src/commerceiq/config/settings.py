@@ -1,0 +1,15 @@
+"""Read settings from environment variables and the .env file."""
+
+from pathlib import Path
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+
+class Settings(BaseSettings):
+    """Values that differ between computers. Defaults suit a normal install."""
+
+    model_config = SettingsConfigDict(env_file=PROJECT_ROOT / ".env", extra="ignore")
+
+    tesseract_cmd: str = "tesseract"
