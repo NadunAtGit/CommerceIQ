@@ -11,12 +11,31 @@ from commerceiq.security.access import allowed_levels
 COLLECTION = "shopsphere_chunks"
 FILTER_FIELDS = ["metadata.access_level", "metadata.status"]
 TEXT_FIELD = "search_text"
+CANDIDATES = 20  # how many chunks each search gives to the combined one
 
 Results = list[tuple[SearchChunk, float]]
 
 
 def is_one_of(field: str, values: list[str]) -> models.FieldCondition:
     return models.FieldCondition(key=field, match=models.MatchAny(any=values))
+
+
+def reader_filter(role: str, include_expired: bool) -> models.Filter:
+    """Allow only the chunks that this role may read."""
+    statuses = ["active", "expired"] if include_expired else ["active"]
+    return models.Filter(
+        must=[
+            is_one_of("metadata.access_level", allowed_levels(role)),
+            is_one_of("metadata.status", statuses),
+        ]
+    )
+
+
+def to_results(response: models.QueryResponse) -> Results:
+    return [
+        (SearchChunk.model_validate(point.payload), point.score)
+        for point in response.points
+    ]
 
 
 class ChunkStore:
@@ -46,6 +65,10 @@ class ChunkStore:
             models.TextIndexParams(
                 type=models.TextIndexType.TEXT,
                 stopwords=models.Language.ENGLISH,  # skip words like "the"
+                stemmer=models.SnowballParams(  # treat "returns" as "return"
+                    type=models.Snowball.SNOWBALL,
+                    language=models.SnowballLanguage.ENGLISH,
+                ),
                 scoring=True,  # rank with BM25
             ),
         )
@@ -69,7 +92,13 @@ class ChunkStore:
         include_expired: bool = False,
     ) -> Results:
         """Return the chunks with the closest meaning, best first."""
-        return self._find(query_vector.tolist(), None, role, limit, include_expired)
+        result = self._client.query_points(
+            self._collection,
+            query=query_vector.tolist(),
+            query_filter=reader_filter(role, include_expired),
+            limit=limit,
+        )
+        return to_results(result)
 
     def search_words(
         self,
@@ -79,32 +108,38 @@ class ChunkStore:
         include_expired: bool = False,
     ) -> Results:
         """Return the chunks that share the most useful words, best first."""
-        query = models.TextQuery(text=question)
-        return self._find(query, TEXT_FIELD, role, limit, include_expired)
-
-    def _find(
-        self,
-        query: list[float] | models.TextQuery,
-        using: str | None,
-        role: str,
-        limit: int,
-        include_expired: bool,
-    ) -> Results:
-        """Run one query on the chunks that this role may read."""
-        statuses = ["active", "expired"] if include_expired else ["active"]
         result = self._client.query_points(
             self._collection,
-            query=query,
-            using=using,
-            query_filter=models.Filter(
-                must=[
-                    is_one_of("metadata.access_level", allowed_levels(role)),
-                    is_one_of("metadata.status", statuses),
-                ]
-            ),
+            query=models.TextQuery(text=question),
+            using=TEXT_FIELD,
+            query_filter=reader_filter(role, include_expired),
             limit=limit,
         )
-        return [
-            (SearchChunk.model_validate(point.payload), point.score)
-            for point in result.points
-        ]
+        return to_results(result)
+
+    def search_hybrid(
+        self,
+        question: str,
+        query_vector: np.ndarray,
+        role: str,
+        limit: int = 5,
+        include_expired: bool = False,
+    ) -> Results:
+        """Run both searches, and combine their places in the two lists."""
+        allowed = reader_filter(role, include_expired)
+        by_meaning = models.Prefetch(
+            query=query_vector.tolist(), filter=allowed, limit=CANDIDATES
+        )
+        by_words = models.Prefetch(
+            query=models.TextQuery(text=question),
+            using=TEXT_FIELD,
+            filter=allowed,
+            limit=CANDIDATES,
+        )
+        result = self._client.query_points(
+            self._collection,
+            prefetch=[by_meaning, by_words],
+            query=models.FusionQuery(fusion=models.Fusion.RRF),
+            limit=limit,
+        )
+        return to_results(result)

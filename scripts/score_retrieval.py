@@ -16,6 +16,7 @@ from commerceiq.evaluation.retrieval_metrics import (
     reciprocal_rank,
 )
 from commerceiq.ingestion.pipeline import load_metadata
+from commerceiq.retrieval.retriever import METHODS, Retriever
 from commerceiq.vector_store.chunk_store import ChunkStore
 
 KB_DIR = Path(__file__).resolve().parents[1] / "data" / "knowledge_base"
@@ -25,12 +26,12 @@ LIMIT = 10
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--include-expired", action="store_true")
-    parser.add_argument("--method", choices=["vector", "words"], default="vector")
+    parser.add_argument("--method", choices=METHODS, default="hybrid")
     options = parser.parse_args()
 
     levels = {doc.document_id: doc.access_level for doc in load_metadata(KB_DIR)}
     store = ChunkStore(QdrantClient(url=Settings().qdrant_url))
-    embedder = Embedder()
+    retriever = Retriever(store, Embedder(), options.method)
 
     by_category = defaultdict(list)
     missed = []
@@ -38,13 +39,8 @@ def main() -> None:
         if not question["evidence"]:
             continue
         document_ids = question["relevant_document_ids"]
-        text = question["question"]
-        if options.method == "words":
-            search, query = store.search_words, text
-        else:
-            search, query = store.search, embedder.embed_query(text)
-        results = search(
-            query,
+        results = retriever.find(
+            question["question"],
             role=lowest_role({levels[document_id] for document_id in document_ids}),
             limit=LIMIT,
             include_expired=options.include_expired,

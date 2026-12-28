@@ -71,3 +71,20 @@ def test_hides_what_the_role_may_not_see(store):
     question = "What is the approval limit?"
     assert store.search_words(question, "customer") == []
     assert len(store.search_words(question, "senior_agent")) == 1
+
+
+def test_other_forms_of_a_word_match(store):
+    results = store.search_words("Which limits need approvals?", "senior_agent")
+    assert [chunk.chunk_id for chunk, _ in results] == ["limits"]
+
+
+def test_hybrid_rewards_a_chunk_that_both_searches_like(store):
+    # The meaning is closest to "stores", and the words match only "stores".
+    results = store.search_hybrid("retail stores", np.eye(3)[0], "customer")
+    assert [chunk.chunk_id for chunk, _ in results] == ["stores", "delivery"]
+
+
+def test_hybrid_hides_what_the_role_may_not_see(store):
+    # Both the meaning and the words point straight at the restricted chunk.
+    results = store.search_hybrid("approval limit", np.eye(3)[2], "customer")
+    assert "limits" not in [chunk.chunk_id for chunk, _ in results]
