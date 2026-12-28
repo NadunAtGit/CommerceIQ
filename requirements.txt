@@ -14,14 +14,14 @@ python-docx==1.2.0
 pytesseract==0.3.13
 
 # --- Phase 2: chunking ---
-# langchain-text-splitters==1.2.0
+tokenizers==0.23.3
 
 # --- Phase 3: Qdrant and basic RAG ---
-# qdrant-client==1.21.0
-# sentence-transformers==6.3.0
-# langchain==1.7.1
-# langchain-groq==1.2.1
-# langsmith==0.18.3
+qdrant-client==1.21.0
+sentence-transformers==6.3.0
+langchain==1.7.1
+langchain-groq==1.2.1
+langsmith==0.18.3
 
 # --- Phase 4: sparse / BM25 vectors ---
 # fastembed==0.10.0

@@ -36,3 +36,22 @@ class ContentPart(BaseModel):
 class IngestedDocument(BaseModel):
     metadata: DocumentMetadata
     parts: list[ContentPart]
+
+
+class Chunk(BaseModel):
+    """A small piece of a document: the unit we search for and cite."""
+
+    chunk_id: str
+    document_id: str
+    text: str
+    page_number: int | None = None
+    heading_path: tuple[str, ...] = ()
+    is_table: bool = False
+
+
+class SearchChunk(Chunk):
+    """A chunk with everything that search, filters and citations need."""
+
+    search_text: str
+    token_count: int
+    metadata: DocumentMetadata

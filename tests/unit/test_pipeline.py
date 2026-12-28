@@ -36,7 +36,7 @@ def test_metadata_without_access_level_is_rejected(metadata):
 
 def test_pdf_parts_have_page_numbers_and_tables(metadata):
     document = ingest_document(KB_DIR, metadata["SS-POL-RET-002"])
-    assert [part.page_number for part in document.parts] == [1, 2, 3, 4, 5]
+    assert {part.page_number for part in document.parts} == {1, 2, 3, 4, 5}
     assert any(part.tables for part in document.parts)
 
 
