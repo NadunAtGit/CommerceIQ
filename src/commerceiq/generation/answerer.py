@@ -32,6 +32,7 @@ class AnswerError(Exception):
 class Answer(BaseModel):
     text: str
     citations: dict[int, SearchChunk]
+    chunks: list[SearchChunk]  # everything the model was shown
 
 
 def build_model(settings: Settings) -> ChatGroq:
@@ -73,11 +74,11 @@ def write_answer(
 ) -> Answer:
     """Ask the model to answer the question from these chunks only."""
     if not chunks:
-        return Answer(text=NO_ANSWER, citations={})
+        return Answer(text=NO_ANSWER, citations={}, chunks=[])
 
     prompt = f"{format_sources(chunks)}\n\nCustomer question: {question}"
     text = model.invoke([("system", SYSTEM_PROMPT), ("human", prompt)]).text.strip()
     text = text.replace("【", "[").replace("】", "]")  # some models cite like this
     if not text:
         raise AnswerError("The model returned an empty answer.")
-    return Answer(text=text, citations=find_citations(text, chunks))
+    return Answer(text=text, citations=find_citations(text, chunks), chunks=chunks)

@@ -1,7 +1,6 @@
 """Measure the search with the evaluation questions."""
 
 import argparse
-import json
 from collections import defaultdict
 from pathlib import Path
 from statistics import mean
@@ -10,29 +9,17 @@ from qdrant_client import QdrantClient
 
 from commerceiq.config.settings import Settings
 from commerceiq.embeddings.embedder import Embedder
+from commerceiq.evaluation.questions import load_questions, lowest_role
 from commerceiq.evaluation.retrieval_metrics import (
     find_ranks,
     recall_at,
     reciprocal_rank,
 )
 from commerceiq.ingestion.pipeline import load_metadata
-from commerceiq.security.access import ROLE_ACCESS
 from commerceiq.vector_store.chunk_store import ChunkStore
 
 KB_DIR = Path(__file__).resolve().parents[1] / "data" / "knowledge_base"
 LIMIT = 10
-
-
-def load_questions() -> list[dict]:
-    """Return the questions that have an answer in the documents."""
-    path = KB_DIR / "evaluation" / "rag_evaluation_questions.json"
-    questions = json.loads(path.read_text(encoding="utf-8"))["questions"]
-    return [question for question in questions if question["evidence"]]
-
-
-def lowest_role(levels: set[str]) -> str:
-    """Return the first role that may read all these access levels."""
-    return next(role for role, allowed in ROLE_ACCESS.items() if levels <= set(allowed))
 
 
 def main() -> None:
@@ -46,7 +33,9 @@ def main() -> None:
 
     by_category = defaultdict(list)
     missed = []
-    for question in load_questions():
+    for question in load_questions(KB_DIR):
+        if not question["evidence"]:
+            continue
         document_ids = question["relevant_document_ids"]
         results = store.search(
             embedder.embed_query(question["question"]),
