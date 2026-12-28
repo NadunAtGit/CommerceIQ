@@ -13,11 +13,16 @@ from commerceiq.generation.answerer import NO_ANSWER, Answer
         (NO_ANSWER, "refused"),
         (NO_ANSWER.replace("'", "’"), "refused"),
         ("Which product do you mean?", "asked back"),
-        ("The fee is 10% [1].", "answered"),
+        ("The fee is 10%.", "no citation"),
     ],
 )
 def test_kind_of_answer(text, expected):
     assert kind_of(Answer(text=text, citations={}, chunks=[])) == expected
+
+
+def test_an_answer_with_a_source_is_answered():
+    answer = Answer.model_construct(text="10% [1].", citations={1: "chunk"}, chunks=[])
+    assert kind_of(answer) == "answered"
 
 
 def test_trap_words_are_noticed():

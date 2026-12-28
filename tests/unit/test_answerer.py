@@ -55,7 +55,13 @@ def test_answer_keeps_only_the_cited_chunks():
 
 
 @pytest.mark.parametrize(
-    "text", ["30 days [1][2]", "30 days [1, 2]", "30 days 【1】【2】"]
+    "text",
+    [
+        "30 days [1][2]",
+        "30 days [1, 2]",
+        "30 days 【1】【2】",
+        "30 days [1†L4-L5][2†L1]",
+    ],
 )
 def test_different_ways_to_cite(text):
     answer = write_answer(FakeListChatModel(responses=[text]), "How long?", CHUNKS)
