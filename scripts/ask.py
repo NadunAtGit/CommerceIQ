@@ -7,8 +7,10 @@ from qdrant_client import QdrantClient
 
 from commerceiq.config.settings import Settings
 from commerceiq.embeddings.embedder import Embedder
-from commerceiq.generation.answerer import AnswerError, build_model, write_answer
+from commerceiq.generation.answerer import AnswerError, build_model
+from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
+from commerceiq.observability.tracing import tracing
 from commerceiq.security.access import ROLE_ACCESS
 from commerceiq.vector_store.chunk_store import ChunkStore
 
@@ -17,6 +19,20 @@ def describe(chunk: SearchChunk) -> str:
     """Return the document, section and page of a chunk."""
     place = chunk.search_text.splitlines()[0]
     return f"{place}, page {chunk.page_number}" if chunk.page_number else place
+
+
+def answer_questions(pipeline: RagPipeline, role: str, include_expired: bool) -> None:
+    """Answer typed questions until the person presses Enter."""
+    while question := input("\nQuestion (press Enter to stop): ").strip():
+        try:
+            answer = pipeline.answer(question, role, include_expired)
+        except (AnswerError, APIError) as error:
+            print(f"No answer: {type(error).__name__}: {error}")
+            continue
+
+        print(f"\n{answer.text}\n")
+        for number, chunk in answer.citations.items():
+            print(f"  [{number}] {describe(chunk)}")
 
 
 def main() -> None:
@@ -31,24 +47,12 @@ def main() -> None:
     except AnswerError as error:
         raise SystemExit(str(error)) from error
     store = ChunkStore(QdrantClient(url=settings.qdrant_url))
-    embedder = Embedder()
+    pipeline = RagPipeline(store, Embedder(), model)
     print(f"You are asking as: {options.role}")
+    print(f"Tracing: {'on' if settings.langsmith_tracing else 'off'}")
 
-    while question := input("\nQuestion (press Enter to stop): ").strip():
-        results = store.search(
-            embedder.embed_query(question),
-            role=options.role,
-            include_expired=options.include_expired,
-        )
-        try:
-            answer = write_answer(model, question, [chunk for chunk, _ in results])
-        except (AnswerError, APIError) as error:
-            print(f"No answer: {type(error).__name__}: {error}")
-            continue
-
-        print(f"\n{answer.text}\n")
-        for number, chunk in answer.citations.items():
-            print(f"  [{number}] {describe(chunk)}")
+    with tracing(settings):
+        answer_questions(pipeline, options.role, options.include_expired)
 
 
 if __name__ == "__main__":

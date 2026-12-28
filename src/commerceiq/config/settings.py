@@ -18,3 +18,9 @@ class Settings(BaseSettings):
 
     groq_api_key: SecretStr = SecretStr("")
     groq_model: str = "openai/gpt-oss-120b"
+
+    app_env: str = "development"
+    langsmith_tracing: bool = False
+    langsmith_api_key: SecretStr = SecretStr("")
+    langsmith_agent_id: str = "commerceiq"
+    langsmith_endpoint: str = "https://api.smith.langchain.com"
