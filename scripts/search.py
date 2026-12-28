@@ -14,17 +14,20 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--role", choices=ROLE_ACCESS, default="customer")
     parser.add_argument("--include-expired", action="store_true")
+    parser.add_argument("--method", choices=["vector", "words"], default="vector")
     options = parser.parse_args()
 
     store = ChunkStore(QdrantClient(url=Settings().qdrant_url))
     embedder = Embedder()
-    print(f"You are searching as: {options.role}")
+    print(f"You are searching as: {options.role}, by {options.method}")
 
     while question := input("\nQuestion (press Enter to stop): ").strip():
-        results = store.search(
-            embedder.embed_query(question),
-            role=options.role,
-            include_expired=options.include_expired,
+        if options.method == "words":
+            search, query = store.search_words, question
+        else:
+            search, query = store.search, embedder.embed_query(question)
+        results = search(
+            query, role=options.role, include_expired=options.include_expired
         )
         for chunk, score in results:
             context = chunk.search_text.splitlines()[0]

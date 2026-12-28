@@ -25,6 +25,7 @@ LIMIT = 10
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--include-expired", action="store_true")
+    parser.add_argument("--method", choices=["vector", "words"], default="vector")
     options = parser.parse_args()
 
     levels = {doc.document_id: doc.access_level for doc in load_metadata(KB_DIR)}
@@ -37,8 +38,13 @@ def main() -> None:
         if not question["evidence"]:
             continue
         document_ids = question["relevant_document_ids"]
-        results = store.search(
-            embedder.embed_query(question["question"]),
+        text = question["question"]
+        if options.method == "words":
+            search, query = store.search_words, text
+        else:
+            search, query = store.search, embedder.embed_query(text)
+        results = search(
+            query,
             role=lowest_role({levels[document_id] for document_id in document_ids}),
             limit=LIMIT,
             include_expired=options.include_expired,

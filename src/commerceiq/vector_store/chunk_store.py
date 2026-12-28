@@ -10,6 +10,9 @@ from commerceiq.security.access import allowed_levels
 
 COLLECTION = "shopsphere_chunks"
 FILTER_FIELDS = ["metadata.access_level", "metadata.status"]
+TEXT_FIELD = "search_text"
+
+Results = list[tuple[SearchChunk, float]]
 
 
 def is_one_of(field: str, values: list[str]) -> models.FieldCondition:
@@ -19,23 +22,33 @@ def is_one_of(field: str, values: list[str]) -> models.FieldCondition:
 class ChunkStore:
     """Save and search chunks in one Qdrant collection."""
 
-    def __init__(self, client: QdrantClient) -> None:
+    def __init__(self, client: QdrantClient, collection: str = COLLECTION) -> None:
         self._client = client
+        self._collection = collection
 
     def rebuild(self, chunks: list[SearchChunk], vectors: np.ndarray) -> int:
         """Replace everything in the collection, and return the new count."""
-        if self._client.collection_exists(COLLECTION):
-            self._client.delete_collection(COLLECTION)
+        if self._client.collection_exists(self._collection):
+            self._client.delete_collection(self._collection)
         self._client.create_collection(
-            COLLECTION,
+            self._collection,
             vectors_config=models.VectorParams(
                 size=vectors.shape[1], distance=models.Distance.COSINE
             ),
         )
         for field in FILTER_FIELDS:
             self._client.create_payload_index(
-                COLLECTION, field, models.PayloadSchemaType.KEYWORD
+                self._collection, field, models.PayloadSchemaType.KEYWORD
             )
+        self._client.create_payload_index(
+            self._collection,
+            TEXT_FIELD,
+            models.TextIndexParams(
+                type=models.TextIndexType.TEXT,
+                stopwords=models.Language.ENGLISH,  # skip words like "the"
+                scoring=True,  # rank with BM25
+            ),
+        )
 
         points = [
             models.PointStruct(
@@ -45,8 +58,8 @@ class ChunkStore:
             )
             for chunk, vector in zip(chunks, vectors, strict=True)
         ]
-        self._client.upload_points(COLLECTION, points, wait=True)
-        return self._client.count(COLLECTION).count
+        self._client.upload_points(self._collection, points, wait=True)
+        return self._client.count(self._collection).count
 
     def search(
         self,
@@ -54,12 +67,35 @@ class ChunkStore:
         role: str,
         limit: int = 5,
         include_expired: bool = False,
-    ) -> list[tuple[SearchChunk, float]]:
-        """Return the closest chunks that this role may read, best first."""
+    ) -> Results:
+        """Return the chunks with the closest meaning, best first."""
+        return self._find(query_vector.tolist(), None, role, limit, include_expired)
+
+    def search_words(
+        self,
+        question: str,
+        role: str,
+        limit: int = 5,
+        include_expired: bool = False,
+    ) -> Results:
+        """Return the chunks that share the most useful words, best first."""
+        query = models.TextQuery(text=question)
+        return self._find(query, TEXT_FIELD, role, limit, include_expired)
+
+    def _find(
+        self,
+        query: list[float] | models.TextQuery,
+        using: str | None,
+        role: str,
+        limit: int,
+        include_expired: bool,
+    ) -> Results:
+        """Run one query on the chunks that this role may read."""
         statuses = ["active", "expired"] if include_expired else ["active"]
         result = self._client.query_points(
-            COLLECTION,
-            query=query_vector.tolist(),
+            self._collection,
+            query=query,
+            using=using,
             query_filter=models.Filter(
                 must=[
                     is_one_of("metadata.access_level", allowed_levels(role)),
