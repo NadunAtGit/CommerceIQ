@@ -16,3 +16,10 @@ and it uses more model calls.
 
 **Second exam:** 21 of 23, with 5 new questions. Both mistakes sent a general
 question to `both`, which still finds the rule. No order question was missed.
+
+
+**Handover:** danger, privacy, legal threats, a wish for a person, and answers
+that fail the date check twice become a ticket. Danger words are found by code,
+so they work without the model. The assistant can write tickets, not read them.
+
+**Third exam:** __ of 31, with 8 new questions.

@@ -10,7 +10,8 @@ It will answer questions from company documents and order data.
 - [x] Phase 3: Qdrant search and answers with sources
 - [x] Phase 4: hybrid search, reranking and expired documents
 - [x] Phase 5: customers and orders in PostgreSQL
-- [ ] Phase 6: one front desk for policies and orders
+- [x] Phase 6: one front desk for policies and orders
+- [ ] Phase 7: security and attack testing
 
 ## Setup (Windows)
 1. Install Python 3.13 and Tesseract (`winget install -e --id UB-Mannheim.TesseractOCR`).
