@@ -14,3 +14,6 @@ A prompt cannot guarantee that it will not.
 - Names, emails and phone numbers are never returned.
 
 **Cost:** each new kind of question needs a new function.
+
+- The assistant connects as `commerceiq_reader`. It can read `orders`,
+  `order_items` and `products`, and nothing else.

@@ -30,3 +30,6 @@ class Settings(BaseSettings):
     postgres_user: str = "commerceiq"
     postgres_password: SecretStr = SecretStr("")
     postgres_db: str = "shopsphere"
+
+    postgres_reader_user: str = "commerceiq_reader"
+    postgres_reader_password: SecretStr = SecretStr("")

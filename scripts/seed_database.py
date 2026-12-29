@@ -1,4 +1,4 @@
-"""Create the tables in PostgreSQL, and fill them with invented data."""
+"""Create the tables and the read-only user, and fill in invented data."""
 
 from pathlib import Path
 
@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 from commerceiq.config.settings import Settings
 from commerceiq.database.connection import connect
 from commerceiq.database.models import Base
+from commerceiq.database.reader import create_reader
 from commerceiq.database.sample_data import make_customers, make_orders, read_products
 from commerceiq.ingestion.models import SearchChunk
 
@@ -15,6 +16,10 @@ CHUNKS_PATH = Path(__file__).resolve().parents[1] / "data/processed/chunks.jsonl
 
 
 def main() -> None:
+    settings = Settings()
+    reader_password = settings.postgres_reader_password.get_secret_value()
+    if not reader_password:
+        raise SystemExit("POSTGRES_READER_PASSWORD is empty. Add it to the .env file.")
     if not CHUNKS_PATH.is_file():
         raise SystemExit("No chunks found. Run scripts/chunk.py first.")
     lines = CHUNKS_PATH.read_text(encoding="utf-8").splitlines()
@@ -23,7 +28,7 @@ def main() -> None:
     orders = make_orders(customers, products)
     print(f"{len(customers)} customers, {len(products)} products, {len(orders)} orders")
 
-    engine = connect(Settings())
+    engine = connect(settings)
     try:
         Base.metadata.drop_all(engine)  # start clean: all this data is invented
     except OperationalError as error:
@@ -34,7 +39,9 @@ def main() -> None:
         session.flush()  # orders point to these rows, so they must exist first
         session.add_all(orders)
         session.commit()
-    print("Saved in PostgreSQL.")
+    with engine.begin() as connection:  # last, because new tables have no permissions
+        create_reader(connection, settings.postgres_reader_user, reader_password)
+    print(f"Saved in PostgreSQL. {settings.postgres_reader_user} may only read.")
 
 
 if __name__ == "__main__":
