@@ -6,7 +6,10 @@ It will answer questions from company documents and order data.
 ## Status
 - [x] Phase 0: planning and setup
 - [x] Phase 1: document ingestion (PDF, DOCX, Markdown, tables, OCR)
-- [ ] Phase 2: chunking and metadata
+- [x] Phase 2: chunking and metadata
+- [x] Phase 3: Qdrant search and answers with sources
+- [x] Phase 4: hybrid search, reranking and expired documents
+- [ ] Phase 5: customers and orders in PostgreSQL
 
 ## Setup (Windows)
 1. Install Python 3.13 and Tesseract (`winget install -e --id UB-Mannheim.TesseractOCR`).
