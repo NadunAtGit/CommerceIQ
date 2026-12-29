@@ -1,13 +1,16 @@
 """Check that each question reaches the right assistant, and only that one."""
 
+from datetime import date
 from types import SimpleNamespace
 
 import pytest
 from langchain_core.exceptions import OutputParserException
+from langchain_core.messages import AIMessage
 
+from commerceiq.database.orders import OrderSummary
 from commerceiq.generation.answerer import AnswerError
 from commerceiq.generation.combined_answerer import NO_ORDER
-from commerceiq.orchestration.front_desk import FrontDesk
+from commerceiq.orchestration.front_desk import GIVE_UP, FrontDesk
 from commerceiq.orchestration.router import Route, Router
 
 
@@ -88,3 +91,50 @@ def test_the_router_returns_the_chosen_destination():
 def test_an_unreadable_route_is_a_clear_error():
     with pytest.raises(AnswerError, match="router"):
         Router(FakeModel(OutputParserException("not JSON"))).choose("Late?")
+
+
+ORDER = OrderSummary(
+    order_id="SS-ORD-2026-000134",
+    status="Delivered",
+    placed_on=date(2026, 12, 10),
+    delivered_on=date(2026, 12, 12),
+    tracking_number=None,
+    items=[],
+    payments=[],
+    refunds=[],
+)
+
+
+class WritingModel:
+    """Give one reply after the other, and remember the prompts."""
+
+    def __init__(self, *replies: str) -> None:
+        self._replies = iter(replies)
+        self.prompts = []
+
+    def invoke(self, messages):
+        self.prompts.append(messages[-1][1])
+        return AIMessage(next(self._replies))
+
+
+def ask_with(model, documents, orders) -> str:
+    router = SimpleNamespace(choose=lambda question: "both")
+    desk = FrontDesk(router, documents, orders, lambda question: [ORDER], model)
+    return desk.answer("When do I get my money?")["text"]
+
+
+def test_a_good_answer_needs_one_attempt(documents, orders):
+    model = WritingModel("It was delivered on 12 December 2026.")
+    assert "12 December" in ask_with(model, documents, orders)
+    assert len(model.prompts) == 1
+
+
+def test_an_invented_date_gets_a_second_attempt(documents, orders):
+    model = WritingModel("On 12 January 2031.", "I don't know the date.")
+    assert ask_with(model, documents, orders) == "I don't know the date."
+    assert "not in the notes or passages: 12 January 2031" in model.prompts[1]
+
+
+def test_after_two_bad_answers_the_desk_gives_up(documents, orders):
+    model = WritingModel("On 12 January 2031.", "On 13 January 2031.")
+    assert ask_with(model, documents, orders) == GIVE_UP

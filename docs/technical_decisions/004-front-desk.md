@@ -13,3 +13,6 @@ them, catalogue pages pushed the rules down, so only the question is searched.
 and it uses more model calls.
 
 **Result:** first router exam 17 of 18.
+
+**Second exam:** 21 of 23, with 5 new questions. Both mistakes sent a general
+question to `both`, which still finds the rule. No order question was missed.
