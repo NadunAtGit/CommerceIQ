@@ -19,6 +19,8 @@ from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
 from commerceiq.ingestion.pipeline import load_metadata
 from commerceiq.observability.tracing import tracing
+from commerceiq.retrieval.reranker import Reranker
+from commerceiq.retrieval.retriever import Retriever
 from commerceiq.vector_store.chunk_store import ChunkStore
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
@@ -93,7 +95,8 @@ def main() -> None:
     except AnswerError as error:
         raise SystemExit(str(error)) from error
     store = ChunkStore(QdrantClient(url=settings.qdrant_url))
-    pipeline = RagPipeline(store, Embedder(), model)
+    retriever = Retriever(store, Embedder(), reranker=Reranker())
+    pipeline = RagPipeline(retriever, model)
     levels = {doc.document_id: doc.access_level for doc in load_metadata(KB_DIR)}
     traps = load_traps()
 

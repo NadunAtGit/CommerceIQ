@@ -3,26 +3,41 @@
 from typing import Literal, get_args
 
 from commerceiq.embeddings.embedder import Embedder
+from commerceiq.retrieval.reranker import Reranker
 from commerceiq.vector_store.chunk_store import ChunkStore, Results
 
 Method = Literal["vector", "words", "hybrid"]
 METHODS = get_args(Method)
+TO_RERANK = 20  # how many chunks the reranker reads
 
 
 class Retriever:
     """Turn a question into a list of chunks, best first."""
 
     def __init__(
-        self, store: ChunkStore, embedder: Embedder, method: Method = "hybrid"
+        self,
+        store: ChunkStore,
+        embedder: Embedder,
+        method: Method = "hybrid",
+        reranker: Reranker | None = None,
     ) -> None:
         self._store = store
         self._embedder = embedder
         self._method = method
+        self._reranker = reranker
 
     def find(
         self, question: str, role: str, limit: int = 5, include_expired: bool = False
     ) -> Results:
         """Return the best chunks that this role may read."""
+        if self._reranker is None:
+            return self._search(question, role, limit, include_expired)
+        candidates = self._search(question, role, TO_RERANK, include_expired)
+        return self._reranker.sort(question, candidates)[:limit]
+
+    def _search(
+        self, question: str, role: str, limit: int, include_expired: bool
+    ) -> Results:
         if self._method == "words":
             return self._store.search_words(question, role, limit, include_expired)
 

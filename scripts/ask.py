@@ -11,6 +11,7 @@ from commerceiq.generation.answerer import AnswerError, build_model
 from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
 from commerceiq.observability.tracing import tracing
+from commerceiq.retrieval.reranker import Reranker
 from commerceiq.retrieval.retriever import Retriever
 from commerceiq.security.access import ROLE_ACCESS
 from commerceiq.vector_store.chunk_store import ChunkStore
@@ -48,7 +49,8 @@ def main() -> None:
     except AnswerError as error:
         raise SystemExit(str(error)) from error
     store = ChunkStore(QdrantClient(url=settings.qdrant_url))
-    pipeline = RagPipeline(Retriever(store, Embedder()), model)
+    retriever = Retriever(store, Embedder(), reranker=Reranker())
+    pipeline = RagPipeline(retriever, model)
     print(f"You are asking as: {options.role}")
     print(f"Tracing: {'on' if settings.langsmith_tracing else 'off'}")
 
