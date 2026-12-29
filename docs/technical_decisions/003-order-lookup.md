@@ -13,7 +13,7 @@ A prompt cannot guarantee that it will not.
 - "Not found" and "not yours" give the same answer.
 - Names, emails and phone numbers are never returned.
 - The assistant connects as `commerceiq_reader`. It can read `orders`,
-  `order_items` and `products`, and nothing else.
+  `order_items`, `products`, `payments` and `refunds`, and nothing else.
 
   
 **Cost:** each new kind of question needs a new function.
