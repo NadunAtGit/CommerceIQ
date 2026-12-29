@@ -1,9 +1,6 @@
 """Check a question before any model, search or database sees it."""
 
-import time
 import unicodedata
-from collections import deque
-from collections.abc import Callable
 
 MAX_LENGTH = 1000
 MAX_PER_MINUTE = 10
@@ -27,21 +24,11 @@ def clean_question(text: str) -> str:
     return " ".join("".join(visible).split())
 
 
-class Gate:
-    """Refuse questions that are too long, or that come too fast."""
+def refuse(question: str, count: int) -> str | None:
+    """Return the reason for a refusal, or None if the question may pass.
 
-    def __init__(self, clock: Callable[[], float] = time.monotonic) -> None:
-        self._clock = clock
-        self._times: deque[float] = deque()
-
-    def refuse(self, question: str) -> str | None:
-        """Return the reason for a refusal, or None if the question may pass."""
-        if len(question) > MAX_LENGTH:
-            return TOO_LONG
-        now = self._clock()
-        while self._times and now - self._times[0] >= 60:
-            self._times.popleft()
-        if len(self._times) >= MAX_PER_MINUTE:
-            return TOO_MANY
-        self._times.append(now)
-        return None
+    `count` is how many questions the customer asked in this minute.
+    """
+    if len(question) > MAX_LENGTH:
+        return TOO_LONG
+    return TOO_MANY if count > MAX_PER_MINUTE else None

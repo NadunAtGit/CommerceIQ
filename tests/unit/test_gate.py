@@ -7,8 +7,8 @@ from commerceiq.security.gate import (
     MAX_PER_MINUTE,
     TOO_LONG,
     TOO_MANY,
-    Gate,
     clean_question,
+    refuse,
 )
 
 
@@ -26,14 +26,10 @@ def test_tricks_with_characters_are_undone(typed, clean):
 
 
 def test_a_long_question_is_refused():
-    assert Gate().refuse("a" * MAX_LENGTH) is None
-    assert Gate().refuse("a" * (MAX_LENGTH + 1)) == TOO_LONG
+    assert refuse("a" * MAX_LENGTH, count=1) is None
+    assert refuse("a" * (MAX_LENGTH + 1), count=1) == TOO_LONG
 
 
-def test_too_many_questions_must_wait_a_minute():
-    now = 0.0
-    gate = Gate(clock=lambda: now)
-    assert [gate.refuse("Hi") for _ in range(MAX_PER_MINUTE)] == [None] * MAX_PER_MINUTE
-    assert gate.refuse("Hi") == TOO_MANY
-    now = 60.0
-    assert gate.refuse("Hi") is None
+def test_too_many_questions_must_wait():
+    assert refuse("Hi", count=MAX_PER_MINUTE) is None
+    assert refuse("Hi", count=MAX_PER_MINUTE + 1) == TOO_MANY

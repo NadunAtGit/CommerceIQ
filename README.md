@@ -12,7 +12,8 @@ It will answer questions from company documents and order data.
 - [x] Phase 5: customers and orders in PostgreSQL
 - [x] Phase 6: one front desk for policies and orders
 - [x] Phase 7: security and attack testing
-- [ ] Phase 8: sessions and memory
+- [x] Phase 8: sessions and memory
+- [ ] Phase 9: evaluation with RAGAS
 
 ## Setup (Windows)
 1. Install Python 3.13 and Tesseract (`winget install -e --id UB-Mannheim.TesseractOCR`).

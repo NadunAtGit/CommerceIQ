@@ -22,6 +22,14 @@ services:
       interval: 5s
       retries: 10
     restart: unless-stopped
+  redis:
+    image: redis:8.12.2
+    # Only in memory: conversations are never written to the disk.
+    command: ["redis-server", "--save", "", "--maxmemory", "100mb", "--maxmemory-policy", "volatile-ttl"]
+    ports:
+      - "127.0.0.1:6379:6379" # only this computer can connect
+    restart: unless-stopped
+
 
 volumes:
   qdrant_data:
