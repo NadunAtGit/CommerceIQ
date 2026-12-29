@@ -3,12 +3,9 @@
 from langchain_core.language_models import BaseChatModel
 from langsmith import traceable
 
-from commerceiq.embeddings.embedder import Embedder
 from commerceiq.generation.answerer import Answer, write_answer
-from commerceiq.ingestion.models import SearchChunk
-from commerceiq.vector_store.chunk_store import ChunkStore
-
-Results = list[tuple[SearchChunk, float]]
+from commerceiq.retrieval.retriever import Retriever
+from commerceiq.vector_store.chunk_store import Results
 
 
 def summarize(results: Results) -> dict:
@@ -24,17 +21,13 @@ def summarize(results: Results) -> dict:
 class RagPipeline:
     """Answer questions from the documents that a role may read."""
 
-    def __init__(
-        self, store: ChunkStore, embedder: Embedder, model: BaseChatModel
-    ) -> None:
-        self._store = store
-        self._embedder = embedder
+    def __init__(self, retriever: Retriever, model: BaseChatModel) -> None:
+        self._retriever = retriever
         self._model = model
 
     @traceable(name="find_chunks", run_type="retriever", process_outputs=summarize)
     def find_chunks(self, question: str, role: str, include_expired: bool) -> Results:
-        vector = self._embedder.embed_query(question)
-        return self._store.search(vector, role=role, include_expired=include_expired)
+        return self._retriever.find(question, role, include_expired=include_expired)
 
     @traceable(name="answer_question")
     def answer(self, question: str, role: str, include_expired: bool = False) -> Answer:

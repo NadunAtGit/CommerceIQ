@@ -8,20 +8,19 @@ from commerceiq.generation.answerer import NO_ANSWER
 from commerceiq.generation.rag_pipeline import RagPipeline, summarize
 
 
-class FakeStore:
-    """Remember how it was searched, and find nothing."""
+class FakeRetriever:
+    """Remember how it was asked, and find nothing."""
 
-    def search(self, vector, role, include_expired):
-        self.searched = (vector, role, include_expired)
+    def find(self, question, role, include_expired):
+        self.asked = (question, role, include_expired)
         return []
 
 
 def test_the_role_reaches_the_search():
-    store = FakeStore()
-    embedder = SimpleNamespace(embed_query=lambda question: f"vector of {question}")
+    retriever = FakeRetriever()
     model = FakeListChatModel(responses=["The model must not be asked."])
-    answer = RagPipeline(store, embedder, model).answer("Limit?", "customer")
-    assert store.searched == ("vector of Limit?", "customer", False)
+    answer = RagPipeline(retriever, model).answer("Limit?", "customer")
+    assert retriever.asked == ("Limit?", "customer", False)
     assert answer.text == NO_ANSWER
 
 
