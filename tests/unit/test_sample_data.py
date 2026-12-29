@@ -3,7 +3,14 @@
 from types import SimpleNamespace
 
 from commerceiq.database.models import ORDER_STATUSES, Product
-from commerceiq.database.sample_data import make_customers, make_orders, read_products
+from commerceiq.database.sample_data import (
+    SEED_DAY,
+    make_customers,
+    make_orders,
+    make_payments,
+    make_refunds,
+    read_products,
+)
 
 PRODUCTS = [
     Product(id=f"SS-EL-{number}", name="Phone", price_lkr=100) for number in range(5)
@@ -35,3 +42,15 @@ def test_every_order_makes_sense():
         assert (order.delivered_on is not None) == (order.status == "Delivered")
         assert order.delivered_on is None or order.tracking_number
         assert order.items
+
+
+def test_money_only_goes_back_when_it_was_paid():
+    orders = make_orders(make_customers(), PRODUCTS)
+    payments = make_payments(orders)
+    paid = {p.order_id: p.amount_lkr for p in payments if p.status == "Paid"}
+    refunds = make_refunds(orders, payments)
+    assert len(payments) == len(orders)
+    assert {refund.status for refund in refunds} == {"Initiated", "Completed"}
+    for refund in refunds:
+        assert 0 < refund.amount_lkr <= paid[refund.order_id]
+        assert refund.initiated_on <= (refund.completed_on or SEED_DAY) <= SEED_DAY

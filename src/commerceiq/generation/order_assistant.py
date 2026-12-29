@@ -20,7 +20,7 @@ Rules:
 2. The tools see only this customer's orders. If they find nothing, say that you
    cannot find that order on this account, and ask to check the number.
 3. If the customer gives no order number, look at the recent orders first.
-4. Never promise a delivery date that the tools do not give.
+4. Never promise a delivery or refund date that the tools do not give.
 5. You can only give information. You cannot cancel, change or refund orders.
    If you are asked to, say so and suggest contacting support.
 6. For questions that are not about orders, say you can only help with orders.
@@ -36,7 +36,7 @@ def make_order_tools(engine: Engine, customer_id: int) -> list[BaseTool]:
 
     @tool
     def get_order(order_id: str) -> str:
-        """Get status, dates, tracking number and items of one order.
+        """Get the status, dates, items, payments and refunds of one order.
 
         An order_id looks like SS-ORD-2026-000001.
         """
@@ -46,7 +46,7 @@ def make_order_tools(engine: Engine, customer_id: int) -> list[BaseTool]:
 
     @tool
     def get_recent_orders() -> str:
-        """Get the five newest orders of the customer, newest first."""
+        """Get the five newest orders, with the same details as get_order."""
         with Session(engine) as session:
             orders = recent_orders(session, customer_id)
         if not orders:

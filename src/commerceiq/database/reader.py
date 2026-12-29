@@ -4,7 +4,7 @@ from psycopg import sql
 from sqlalchemy import Connection, text
 
 # Not customers: the assistant never needs names, emails or phone numbers.
-READABLE_TABLES = ("orders", "order_items", "products")
+READABLE_TABLES = ("orders", "order_items", "products", "payments", "refunds")
 
 
 def create_reader(connection: Connection, user: str, password: str) -> None:

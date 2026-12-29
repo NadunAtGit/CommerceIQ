@@ -2,17 +2,37 @@
 
 from datetime import date
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from commerceiq.database.models import Order, OrderItem, Product
+from commerceiq.database.models import Order, OrderItem, Payment, Product, Refund
 
 
-class ItemSummary(BaseModel):
+class Summary(BaseModel):
+    """Read only the fields below from a table row, and ignore the rest."""
+
+    model_config = ConfigDict(from_attributes=True)
+
+
+class ItemSummary(Summary):
     name: str
     quantity: int
     unit_price_lkr: int
+
+
+class PaymentSummary(Summary):
+    method: str
+    amount_lkr: int
+    status: str
+    paid_on: date | None
+
+
+class RefundSummary(Summary):
+    amount_lkr: int
+    status: str
+    initiated_on: date
+    completed_on: date | None
 
 
 class OrderSummary(BaseModel):
@@ -24,6 +44,8 @@ class OrderSummary(BaseModel):
     delivered_on: date | None
     tracking_number: str | None
     items: list[ItemSummary]
+    payments: list[PaymentSummary]
+    refunds: list[RefundSummary]
 
 
 def find_order(
@@ -57,11 +79,18 @@ def recent_orders(
 
 
 def _summarise(session: Session, order: Order) -> OrderSummary:
-    rows = session.execute(
+    """Add the items, payments and refunds. Only call this for a checked order."""
+    items = session.execute(
         select(Product.name, OrderItem.quantity, OrderItem.unit_price_lkr)
         .join(Product, Product.id == OrderItem.product_id)
         .where(OrderItem.order_id == order.id)
         .order_by(Product.name)
+    )
+    payments = session.scalars(
+        select(Payment).where(Payment.order_id == order.id).order_by(Payment.id)
+    )
+    refunds = session.scalars(
+        select(Refund).where(Refund.order_id == order.id).order_by(Refund.id)
     )
     return OrderSummary(
         order_id=order.id,
@@ -69,5 +98,7 @@ def _summarise(session: Session, order: Order) -> OrderSummary:
         placed_on=order.placed_on,
         delivered_on=order.delivered_on,
         tracking_number=order.tracking_number,
-        items=[ItemSummary(**row._mapping) for row in rows],
+        items=[ItemSummary.model_validate(row) for row in items],
+        payments=[PaymentSummary.model_validate(row) for row in payments],
+        refunds=[RefundSummary.model_validate(row) for row in refunds],
     )

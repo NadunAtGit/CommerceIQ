@@ -17,6 +17,10 @@ def show(order: OrderSummary) -> None:
         print(f"  tracking {order.tracking_number}")
     for item in order.items:
         print(f"  {item.quantity} x {item.name}, LKR {item.unit_price_lkr:,} each")
+    for payment in order.payments:
+        print(f"  {payment.status}: LKR {payment.amount_lkr:,} by {payment.method}")
+    for refund in order.refunds:
+        print(f"  refund of LKR {refund.amount_lkr:,}: {refund.status}")
 
 
 def main() -> None:

@@ -4,7 +4,15 @@ import random
 import re
 from datetime import date, timedelta
 
-from commerceiq.database.models import Customer, Order, OrderItem, Product
+from commerceiq.database.models import (
+    PAYMENT_METHODS,
+    Customer,
+    Order,
+    OrderItem,
+    Payment,
+    Product,
+    Refund,
+)
 from commerceiq.ingestion.models import SearchChunk
 
 SEED_DAY = date(2026, 12, 29)  # a fixed "today", so the data never changes
@@ -102,3 +110,71 @@ def make_orders(customers: list[Customer], products: list[Product]) -> list[Orde
             )
         )
     return orders
+
+
+# Both rules come from the Payment Guide (SS-FIN-PAY-001). The days are rounded.
+CASH_LIMIT_LKR = 50_000
+REFUND_DAYS = {
+    "Card": 14,
+    "Bank transfer": 6,
+    "ShopSphere Wallet": 1,
+    "Cash on delivery": 9,
+}
+
+
+def make_payments(orders: list[Order]) -> list[Payment]:
+    """Invent one payment for every order."""
+    chance = random.Random(8)  # its own dice, so the orders stay the same
+    payments = []
+    for number, order in enumerate(orders, start=1):
+        total = sum(item.quantity * item.unit_price_lkr for item in order.items)
+        method = chance.choice(PAYMENT_METHODS)
+        if method == "Cash on delivery" and total > CASH_LIMIT_LKR:
+            method = "Card"
+        paid_on = order.placed_on
+        if order.status == "Payment Pending":
+            method, paid_on = "Bank transfer", None
+        elif method == "Cash on delivery":
+            paid_on = order.delivered_on  # None until the courier has the money
+        payments.append(
+            Payment(
+                id=number,
+                order_id=order.id,
+                method=method,
+                amount_lkr=total,
+                status="Paid" if paid_on else "Pending",
+                paid_on=paid_on,
+            )
+        )
+    return payments
+
+
+def make_refunds(orders: list[Order], payments: list[Payment]) -> list[Refund]:
+    """Refund paid orders that were cancelled, and one item of some others."""
+    chance = random.Random(9)
+    refunds = []
+    for order, payment in zip(orders, payments, strict=True):
+        if payment.status != "Paid":
+            continue
+        if order.status == "Cancelled":
+            amount, initiated_on = payment.amount_lkr, order.placed_on
+        elif order.delivered_on and chance.random() < 0.25:
+            amount = order.items[0].unit_price_lkr
+            initiated_on = order.delivered_on + timedelta(days=10)
+        else:
+            continue
+        if initiated_on > SEED_DAY:
+            continue
+        completed_on = initiated_on + timedelta(days=REFUND_DAYS[payment.method])
+        done = completed_on <= SEED_DAY
+        refunds.append(
+            Refund(
+                id=len(refunds) + 1,
+                order_id=order.id,
+                amount_lkr=amount,
+                status="Completed" if done else "Initiated",
+                initiated_on=initiated_on,
+                completed_on=completed_on if done else None,
+            )
+        )
+    return refunds

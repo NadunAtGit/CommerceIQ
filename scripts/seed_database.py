@@ -9,7 +9,13 @@ from commerceiq.config.settings import Settings
 from commerceiq.database.connection import connect
 from commerceiq.database.models import Base
 from commerceiq.database.reader import create_reader
-from commerceiq.database.sample_data import make_customers, make_orders, read_products
+from commerceiq.database.sample_data import (
+    make_customers,
+    make_orders,
+    make_payments,
+    make_refunds,
+    read_products,
+)
 from commerceiq.ingestion.models import SearchChunk
 
 CHUNKS_PATH = Path(__file__).resolve().parents[1] / "data/processed/chunks.jsonl"
@@ -26,7 +32,10 @@ def main() -> None:
     products = read_products([SearchChunk.model_validate_json(line) for line in lines])
     customers = make_customers()
     orders = make_orders(customers, products)
+    payments = make_payments(orders)
+    refunds = make_refunds(orders, payments)
     print(f"{len(customers)} customers, {len(products)} products, {len(orders)} orders")
+    print(f"{len(payments)} payments, {len(refunds)} refunds")
 
     engine = connect(settings)
     try:
@@ -38,6 +47,8 @@ def main() -> None:
         session.add_all([*customers, *products])
         session.flush()  # orders point to these rows, so they must exist first
         session.add_all(orders)
+        session.flush()
+        session.add_all([*payments, *refunds])
         session.commit()
     with engine.begin() as connection:  # last, because new tables have no permissions
         create_reader(connection, settings.postgres_reader_user, reader_password)
