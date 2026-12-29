@@ -24,3 +24,9 @@ class Settings(BaseSettings):
     langsmith_api_key: SecretStr = SecretStr("")
     langsmith_agent_id: str = "commerceiq"
     langsmith_endpoint: str = "https://api.smith.langchain.com"
+
+    postgres_host: str = "127.0.0.1"
+    postgres_port: int = 5433
+    postgres_user: str = "commerceiq"
+    postgres_password: SecretStr = SecretStr("")
+    postgres_db: str = "shopsphere"

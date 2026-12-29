@@ -7,5 +7,22 @@ services:
       - qdrant_data:/qdrant/storage
     restart: unless-stopped
 
+  postgres:
+    image: postgres:18.7
+    environment:
+      POSTGRES_USER: commerceiq
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?add POSTGRES_PASSWORD to .env}
+      POSTGRES_DB: shopsphere
+    ports:
+      - "127.0.0.1:5433:5432" # only this computer can connect
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U commerceiq -d shopsphere"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
 volumes:
   qdrant_data:
+  postgres_data:
