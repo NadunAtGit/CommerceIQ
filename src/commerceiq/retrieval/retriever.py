@@ -3,9 +3,9 @@
 from typing import Literal, get_args
 
 from commerceiq.embeddings.embedder import Embedder
+from commerceiq.retrieval.past import asks_about_past
 from commerceiq.retrieval.reranker import Reranker
 from commerceiq.vector_store.chunk_store import ChunkStore, Results
-from commerceiq.retrieval.past import asks_about_past
 
 Method = Literal["vector", "words", "hybrid"]
 METHODS = get_args(Method)
@@ -30,8 +30,6 @@ class Retriever:
     def find(
         self, question: str, role: str, limit: int = 5, include_expired: bool = False
     ) -> Results:
-        
-
         """Return the best chunks that this role may read."""
         include_expired = include_expired or asks_about_past(question)
         if self._reranker is None:
