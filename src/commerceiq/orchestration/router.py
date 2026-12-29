@@ -1,6 +1,6 @@
 """Decide where a question must go: to the documents, the orders, or both."""
 
-from typing import Literal, get_args
+from typing import Literal
 
 from langchain_core.exceptions import OutputParserException
 from langchain_core.language_models import BaseChatModel
@@ -9,15 +9,16 @@ from pydantic import BaseModel
 from commerceiq.generation.answerer import AnswerError
 
 Destination = Literal["documents", "orders", "both"]
-DESTINATIONS = get_args(Destination)
+
 
 ROUTER_PROMPT = """You sort customer questions for the shop ShopSphere.
 Choose one destination:
 
-- documents: rules, prices, products, delivery and how-to questions. Every
-  customer would get the same answer. Also use this for anything unusual.
+- documents: rules, prices, products, delivery and how-to questions, even when
+  they are about orders in general. Every customer would get the same answer.
+  Also use this for anything unusual.
 - orders: facts about this customer's own orders, payments or refunds, and
-  requests to change them. The order records alone are enough.
+  requests to change one of them. The order records alone are enough.
 - both: the answer needs a fact from this customer's own order AND a general
   rule, such as a time limit, a fee, a warranty or how long something takes.
 

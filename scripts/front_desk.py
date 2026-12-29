@@ -11,6 +11,7 @@ from commerceiq.config.settings import Settings
 from commerceiq.database.connection import connect_as_reader
 from commerceiq.embeddings.embedder import Embedder
 from commerceiq.generation.answerer import AnswerError, build_model
+from commerceiq.generation.combined_answerer import make_order_finder
 from commerceiq.generation.order_assistant import OrderAssistant, make_order_tools
 from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.orchestration.front_desk import FrontDesk
@@ -25,11 +26,13 @@ def build_front_desk(settings: Settings, customer_id: int) -> FrontDesk:
     small = settings.model_copy(update={"groq_model": settings.groq_router_model})
     store = ChunkStore(QdrantClient(url=settings.qdrant_url))
     retriever = Retriever(store, Embedder(), reranker=Reranker())
-    tools = make_order_tools(connect_as_reader(settings), customer_id)
+    engine = connect_as_reader(settings)
     return FrontDesk(
         router=Router(build_model(small)),
         documents=RagPipeline(retriever, model),
-        orders=OrderAssistant(model, tools),
+        orders=OrderAssistant(model, make_order_tools(engine, customer_id)),
+        order_finder=make_order_finder(engine, customer_id),
+        model=model,
     )
 
 

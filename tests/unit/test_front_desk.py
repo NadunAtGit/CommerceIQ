@@ -6,20 +6,26 @@ import pytest
 from langchain_core.exceptions import OutputParserException
 
 from commerceiq.generation.answerer import AnswerError
-from commerceiq.orchestration.front_desk import NOT_YET, FrontDesk
+from commerceiq.generation.combined_answerer import NO_ORDER
+from commerceiq.orchestration.front_desk import FrontDesk
 from commerceiq.orchestration.router import Route, Router
 
 
 class FakeAssistant:
-    """Remember every question."""
+    """Remember every question and every search."""
 
     def __init__(self, answer) -> None:
         self._answer = answer
         self.asked = []
+        self.searched = []
 
     def answer(self, question, **options):
         self.asked.append((question, options))
         return self._answer
+
+    def find_chunks(self, question, role, include_expired):
+        self.searched.append((question, role, include_expired))
+        return []
 
 
 @pytest.fixture
@@ -34,7 +40,7 @@ def orders():
 
 def make_desk(destination, documents, orders) -> FrontDesk:
     router = SimpleNamespace(choose=lambda question: destination)
-    return FrontDesk(router, documents, orders)
+    return FrontDesk(router, documents, orders, lambda question: [], model=None)
 
 
 def test_a_rule_question_goes_to_the_documents(documents, orders):
@@ -52,9 +58,12 @@ def test_an_order_question_goes_to_the_orders(documents, orders):
     assert documents.asked == []
 
 
-def test_a_combined_question_gets_an_honest_answer(documents, orders):
-    result = make_desk("both", documents, orders).answer("Can I still return it?")
-    assert result["text"] == NOT_YET
+def test_a_combined_question_searches_the_rules_and_the_orders(documents, orders):
+    desk = make_desk("both", documents, orders)
+    result = desk.answer("Can I return SS-ORD-2026-000123?")
+    assert documents.searched == [("Can I return my order?", "customer", False)]
+    assert result["text"] == NO_ORDER  # the fake order finder found nothing
+    assert documents.asked == orders.asked == []
 
 
 class FakeModel:

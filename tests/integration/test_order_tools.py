@@ -5,6 +5,7 @@ from datetime import date
 import pytest
 
 from commerceiq.database.models import Order
+from commerceiq.generation.combined_answerer import make_order_finder
 from commerceiq.generation.order_assistant import make_order_tools
 
 MINE = "SS-ORD-2026-000001"
@@ -42,3 +43,17 @@ def test_the_tools_show_only_my_orders(tools):
     recent = tools["get_recent_orders"].invoke({})
     assert MINE in recent
     assert THEIRS not in recent
+
+
+@pytest.mark.parametrize(
+    ("question", "found"),
+    [
+        (f"Can I return {MINE.lower()}?", [MINE]),
+        (f"Can I return {THEIRS}?", []),
+        (f"Compare {MINE} and {THEIRS}", [MINE]),
+        ("Can I return my last order?", [MINE]),
+    ],
+)
+def test_the_order_finder_is_locked_too(tools, session, question, found):
+    find = make_order_finder(session.connection(), customer_id=1)
+    assert [order.order_id for order in find(question)] == found

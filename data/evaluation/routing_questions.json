@@ -16,5 +16,10 @@
   {"question": "When will the refund for SS-ORD-2026-000134 reach my card?", "destination": "both"},
   {"question": "Is the laptop I bought in November still under warranty?", "destination": "both"},
   {"question": "My last order is late. Do I get compensation?", "destination": "both"},
-  {"question": "Would I pay a fee if I return the TV from my last order?", "destination": "both"}
+  {"question": "Would I pay a fee if I return the TV from my last order?", "destination": "both"},
+    {"question": "How do I return something I bought?", "destination": "documents"},
+  {"question": "Can I change the delivery address of an order?", "destination": "documents"},
+  {"question": "How can customers track a parcel?", "destination": "documents"},
+  {"question": "Change the address of my order SS-ORD-2026-000160", "destination": "orders"},
+  {"question": "Is it too late to cancel my last order for free?", "destination": "both"}
 ]
