@@ -1,0 +1,67 @@
+"""Ask anything as one customer. The customer number stands in for a login."""
+
+import argparse
+
+from groq import APIError
+from langsmith import tracing_context
+from qdrant_client import QdrantClient
+from sqlalchemy.exc import SQLAlchemyError
+
+from commerceiq.config.settings import Settings
+from commerceiq.database.connection import connect_as_reader
+from commerceiq.embeddings.embedder import Embedder
+from commerceiq.generation.answerer import AnswerError, build_model
+from commerceiq.generation.order_assistant import OrderAssistant, make_order_tools
+from commerceiq.generation.rag_pipeline import RagPipeline
+from commerceiq.orchestration.front_desk import FrontDesk
+from commerceiq.orchestration.router import Router
+from commerceiq.retrieval.reranker import Reranker
+from commerceiq.retrieval.retriever import Retriever
+from commerceiq.vector_store.chunk_store import ChunkStore
+
+
+def build_front_desk(settings: Settings, customer_id: int) -> FrontDesk:
+    model = build_model(settings)
+    small = settings.model_copy(update={"groq_model": settings.groq_router_model})
+    store = ChunkStore(QdrantClient(url=settings.qdrant_url))
+    retriever = Retriever(store, Embedder(), reranker=Reranker())
+    tools = make_order_tools(connect_as_reader(settings), customer_id)
+    return FrontDesk(
+        router=Router(build_model(small)),
+        documents=RagPipeline(retriever, model),
+        orders=OrderAssistant(model, tools),
+    )
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--customer", type=int, required=True)
+    parser.add_argument("--draw", action="store_true", help="print the workflow")
+    options = parser.parse_args()
+
+    try:
+        desk = build_front_desk(Settings(), options.customer)
+    except (AnswerError, ValueError) as error:
+        raise SystemExit(str(error)) from error
+    if options.draw:
+        print(desk.draw())
+        return
+    print(f"You are signed in as customer {options.customer}")
+
+    with tracing_context(enabled=False):  # order details stay out of LangSmith
+        while question := input("\nQuestion (press Enter to stop): ").strip():
+            try:
+                result = desk.answer(question)
+            except SQLAlchemyError:
+                print("No answer: the order database does not respond.")
+                continue
+            except (AnswerError, APIError) as error:
+                print(f"No answer: {type(error).__name__}: {error}")
+                continue
+            print(f"\n[{result['destination']}] {result['text']}")
+            for number, chunk in result.get("citations", {}).items():
+                print(f"  [{number}] {chunk.search_text.splitlines()[0]}")
+
+
+if __name__ == "__main__":
+    main()
