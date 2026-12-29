@@ -52,7 +52,10 @@ def main() -> None:
         session.commit()
     with engine.begin() as connection:  # last, because new tables have no permissions
         create_reader(connection, settings.postgres_reader_user, reader_password)
-    print(f"Saved in PostgreSQL. {settings.postgres_reader_user} may only read.")
+    print(
+        f"Saved in PostgreSQL. {settings.postgres_reader_user} "
+        "can read orders and write tickets."
+    )
 
 
 if __name__ == "__main__":

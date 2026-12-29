@@ -1,8 +1,8 @@
 """The tables with ShopSphere's customers, products and orders."""
 
-from datetime import date
+from datetime import date, datetime
 
-from sqlalchemy import CheckConstraint, ForeignKey, String
+from sqlalchemy import CheckConstraint, DateTime, ForeignKey, String
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 # The statuses of the Order Tracking Guide (SS-TRB-TRK-001), in their usual order.
@@ -113,3 +113,19 @@ class Refund(Base):
     status: Mapped[str]
     initiated_on: Mapped[date]
     completed_on: Mapped[date | None]
+
+
+class Ticket(Base):
+    """A question that a person must answer."""
+
+    __tablename__ = "tickets"
+    __table_args__ = (
+        CheckConstraint("severity IN ('P1', 'P2', 'P3', 'P4')", name="known_severity"),
+    )
+
+    id: Mapped[str] = mapped_column(String(20), primary_key=True)
+    customer_id: Mapped[int] = mapped_column(ForeignKey("customers.id"), index=True)
+    reason: Mapped[str]
+    severity: Mapped[str]
+    question: Mapped[str]
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
