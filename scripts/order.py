@@ -30,7 +30,7 @@ def main() -> None:
     parser.add_argument("--sql", action="store_true", help="print the SQL we send")
     args = parser.parse_args()
 
-    engine = connect_as_reader(Settings())
+    engine = connect_as_reader(Settings(), args.customer)
     engine.echo = args.sql
     with Session(engine) as session:
         if args.order_id is None:

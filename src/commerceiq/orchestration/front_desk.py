@@ -1,7 +1,7 @@
 """Send every question to the right assistant, with a LangGraph workflow."""
 
 from datetime import date
-from typing import TypedDict
+from typing import Literal, TypedDict
 
 from langchain_core.language_models import BaseChatModel
 from langgraph.graph import END, START, StateGraph
@@ -19,6 +19,7 @@ from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
 from commerceiq.orchestration.handover import SEVERITY, TicketWriter, hand_over
 from commerceiq.orchestration.router import Destination, Router
+from commerceiq.security.gate import Gate, clean_question
 
 MAX_ATTEMPTS = 2
 
@@ -27,7 +28,7 @@ class State(TypedDict, total=False):
     """The note that travels from step to step. Each step adds something."""
 
     question: str
-    destination: Destination
+    destination: Destination | Literal["blocked"]
     found_orders: list[OrderSummary]
     found_rules: list[SearchChunk]
     today: date
@@ -71,6 +72,7 @@ class FrontDesk:
         self._order_finder = order_finder
         self._model = model
         self._write_ticket = write_ticket
+        self._gate = Gate()
 
         graph = StateGraph(State)
         graph.add_node("route", self._route)
@@ -96,6 +98,9 @@ class FrontDesk:
         self._graph = graph.compile()
 
     def answer(self, question: str) -> State:
+        question = clean_question(question)
+        if refusal := self._gate.refuse(question):
+            return {"question": question, "destination": "blocked", "text": refusal}
         return self._graph.invoke({"question": question, "today": date.today()})
 
     def draw(self) -> str:

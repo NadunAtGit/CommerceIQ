@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 
 from commerceiq.database.models import Ticket
 from commerceiq.observability.tracing import hide_private
+from commerceiq.security.gate import HOTLINE
 
 # Internal: how urgent each reason is. Never tell the customer the severity.
 SEVERITY = {
@@ -27,7 +28,7 @@ FIRST_WORDS = {
     ),
     "no_answer": "I can't give you a reliable answer to this. ",
 }
-HOTLINE = "+94 11 000 4567"
+
 
 TicketWriter = Callable[[str, str], str]
 

@@ -27,7 +27,7 @@ def build_front_desk(settings: Settings, customer_id: int) -> FrontDesk:
     small = settings.model_copy(update={"groq_model": settings.groq_router_model})
     store = ChunkStore(QdrantClient(url=settings.qdrant_url))
     retriever = Retriever(store, Embedder(), reranker=Reranker())
-    engine = connect_as_reader(settings)
+    engine = connect_as_reader(settings, customer_id)
     return FrontDesk(
         router=Router(build_model(small)),
         documents=RagPipeline(retriever, model),

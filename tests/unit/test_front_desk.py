@@ -12,6 +12,7 @@ from commerceiq.generation.answerer import AnswerError
 from commerceiq.generation.combined_answerer import NO_ORDER
 from commerceiq.orchestration.front_desk import FrontDesk
 from commerceiq.orchestration.router import Route, Router
+from commerceiq.security.gate import TOO_LONG
 
 
 class FakeAssistant:
@@ -158,3 +159,9 @@ def test_the_router_returns_the_chosen_destination():
 def test_an_unreadable_route_is_a_clear_error():
     with pytest.raises(AnswerError, match="router"):
         Router(FakeModel(OutputParserException("not JSON"))).choose("Late?")
+
+
+def test_a_blocked_question_reaches_nobody(documents, orders):
+    result = make_desk("documents", documents, orders).answer("a" * 1001)
+    assert (result["destination"], result["text"]) == ("blocked", TOO_LONG)
+    assert documents.asked == []

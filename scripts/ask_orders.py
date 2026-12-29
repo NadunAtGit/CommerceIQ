@@ -20,7 +20,7 @@ def main() -> None:
     settings = Settings()
     try:
         model = build_model(settings)
-        engine = connect_as_reader(settings)
+        engine = connect_as_reader(settings, customer_id)
     except (AnswerError, ValueError) as error:
         raise SystemExit(str(error)) from error
     assistant = OrderAssistant(model, make_order_tools(engine, customer_id))
