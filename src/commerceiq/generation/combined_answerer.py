@@ -28,6 +28,8 @@ ORDER_WORDS = re.compile(
     rf"(?:my |the )?(?:order )?{ORDER_NUMBER.pattern}", re.IGNORECASE
 )
 
+NOTE_MARK = re.compile(r" ?\[notes?\]", re.IGNORECASE)  # the customer has no notes
+
 COMBINED_PROMPT = """You are CommerceIQ, the support assistant of the shop ShopSphere.
 You get notes about the customer's orders, and passages with the shop's rules.
 
@@ -108,7 +110,7 @@ def write_combined_answer(
     if problem:
         prompt += f"\n\nYour last answer was refused. {problem} Write a new answer."
     reply = model.invoke([("system", COMBINED_PROMPT), ("human", prompt)])
-    text = clean_citations(reply.text.strip())
+    text = NOTE_MARK.sub("", clean_citations(reply.text.strip()))
     if not text:
         raise AnswerError("The model returned an empty answer.")
     return Answer(text=text, citations=find_citations(text, chunks), chunks=chunks)

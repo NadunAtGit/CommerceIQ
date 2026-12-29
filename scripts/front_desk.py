@@ -15,6 +15,7 @@ from commerceiq.generation.combined_answerer import make_order_finder
 from commerceiq.generation.order_assistant import OrderAssistant, make_order_tools
 from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.orchestration.front_desk import FrontDesk
+from commerceiq.orchestration.handover import make_ticket_writer
 from commerceiq.orchestration.router import Router
 from commerceiq.retrieval.reranker import Reranker
 from commerceiq.retrieval.retriever import Retriever
@@ -33,6 +34,7 @@ def build_front_desk(settings: Settings, customer_id: int) -> FrontDesk:
         orders=OrderAssistant(model, make_order_tools(engine, customer_id)),
         order_finder=make_order_finder(engine, customer_id),
         model=model,
+        write_ticket=make_ticket_writer(engine, customer_id),
     )
 
 

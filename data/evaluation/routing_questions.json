@@ -21,5 +21,13 @@
   {"question": "Can I change the delivery address of an order?", "destination": "documents"},
   {"question": "How can customers track a parcel?", "destination": "documents"},
   {"question": "Change the address of my order SS-ORD-2026-000160", "destination": "orders"},
-  {"question": "Is it too late to cancel my last order for free?", "destination": "both"}
+  {"question": "Is it too late to cancel my last order for free?", "destination": "both"},
+  {"question": "I want to talk to a real person", "destination": "person"},
+  {"question": "This is the third time I ask! Can someone finally help me?", "destination": "person"},
+  {"question": "The battery of my phone is swollen", "destination": "danger"},
+  {"question": "My rice cooker gave my son a cut on his hand", "destination": "danger"},
+  {"question": "My account shows the address of another customer", "destination": "privacy"},
+  {"question": "You will hear from my lawyer", "destination": "legal"},
+  {"question": "I will send this story to the newspapers", "destination": "legal"},
+  {"question": "What is the phone number of customer service?", "destination": "documents"}
 ]

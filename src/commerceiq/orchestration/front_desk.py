@@ -17,10 +17,10 @@ from commerceiq.generation.date_check import invented_dates
 from commerceiq.generation.order_assistant import OrderAssistant
 from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
+from commerceiq.orchestration.handover import SEVERITY, TicketWriter, hand_over
 from commerceiq.orchestration.router import Destination, Router
 
 MAX_ATTEMPTS = 2
-GIVE_UP = "I can't give you a reliable answer to this. Please contact our support team."
 
 
 class State(TypedDict, total=False):
@@ -41,14 +41,16 @@ def next_steps(state: State) -> list[str]:
     """Choose the next step. A combined question starts two steps at once."""
     if state["destination"] == "both":
         return ["find_orders", "find_rules"]
+    if state["destination"] in SEVERITY:
+        return ["hand_over"]
     return [state["destination"]]
 
 
 def after_check(state: State) -> str:
-    """Finish, try again, or give up."""
+    """Finish, try again, or hand over to a person."""
     if not state["problem"]:
         return END
-    return "combine" if state["attempts"] < MAX_ATTEMPTS else "give_up"
+    return "combine" if state["attempts"] < MAX_ATTEMPTS else "hand_over"
 
 
 class FrontDesk:
@@ -61,12 +63,14 @@ class FrontDesk:
         orders: OrderAssistant,
         order_finder: OrderFinder,
         model: BaseChatModel,
+        write_ticket: TicketWriter,
     ) -> None:
         self._router = router
         self._documents = documents
         self._orders = orders
         self._order_finder = order_finder
         self._model = model
+        self._write_ticket = write_ticket
 
         graph = StateGraph(State)
         graph.add_node("route", self._route)
@@ -76,16 +80,18 @@ class FrontDesk:
         graph.add_node("find_rules", self._find_rules)
         graph.add_node("combine", self._combine)
         graph.add_node("check", self._check)
-        graph.add_node("give_up", self._give_up)
+        graph.add_node("hand_over", self._hand_over)
 
         graph.add_edge(START, "route")
         graph.add_conditional_edges(
-            "route", next_steps, ["documents", "orders", "find_orders", "find_rules"]
+            "route",
+            next_steps,
+            ["documents", "orders", "find_orders", "find_rules", "hand_over"],
         )
         graph.add_edge(["find_orders", "find_rules"], "combine")  # wait for both
         graph.add_edge("combine", "check")
-        graph.add_conditional_edges("check", after_check, ["combine", "give_up", END])
-        for last_step in ("documents", "orders", "give_up"):
+        graph.add_conditional_edges("check", after_check, ["combine", "hand_over", END])
+        for last_step in ("documents", "orders", "hand_over"):
             graph.add_edge(last_step, END)
         self._graph = graph.compile()
 
@@ -143,5 +149,9 @@ class FrontDesk:
         dates = ", ".join(invented)
         return {"problem": f"These dates are not in the notes or passages: {dates}."}
 
-    def _give_up(self, state: State) -> State:
-        return {"text": GIVE_UP, "citations": {}}
+    def _hand_over(self, state: State) -> State:
+        reason = state["destination"]
+        if reason not in SEVERITY:  # we came here because the check refused twice
+            reason = "no_answer"
+        text = hand_over(self._write_ticket, reason, state["question"])
+        return {"text": text, "citations": {}}

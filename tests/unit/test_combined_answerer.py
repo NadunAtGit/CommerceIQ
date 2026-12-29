@@ -80,3 +80,9 @@ def test_the_model_gets_today_the_order_and_the_question():
 def test_empty_answers_and_invented_sources_are_errors(reply):
     with pytest.raises(AnswerError):
         write_combined_answer(FakeModel(reply), "Late?", [ORDER], [], TODAY)
+
+
+def test_a_mark_for_the_notes_is_removed():
+    model = FakeModel("It was delivered [note].")
+    answer = write_combined_answer(model, "Late?", [ORDER], [], TODAY)
+    assert answer.text == "It was delivered."
