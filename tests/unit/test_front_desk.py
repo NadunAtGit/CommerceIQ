@@ -12,7 +12,7 @@ from commerceiq.generation.answerer import AnswerError
 from commerceiq.generation.combined_answerer import NO_ORDER
 from commerceiq.orchestration.front_desk import FrontDesk
 from commerceiq.orchestration.router import Route, Router
-from commerceiq.security.gate import TOO_LONG
+from commerceiq.security.gate import TOO_LONG, TOO_MANY
 
 
 class FakeAssistant:
@@ -46,9 +46,43 @@ def fake_ticket(reason, question) -> str:
     return f"T-{reason}"
 
 
-def make_desk(destination, documents, orders) -> FrontDesk:
-    router = SimpleNamespace(choose=lambda question: destination)
-    return FrontDesk(router, documents, orders, lambda question: [], None, fake_ticket)
+class FakeConversation:
+    """Remember in a list instead of in Redis."""
+
+    def __init__(self) -> None:
+        self.saved = []
+        self.count = 1
+
+    def turns(self):
+        return self.saved
+
+    def add(self, question, answer):
+        self.saved.append((question, answer))
+
+    def count_question(self):
+        return self.count
+
+
+class FakeRewriter:
+    """Complete the question only when there is something to remember."""
+
+    def rewrite(self, question, turns):
+        return f"{question} (about {turns[-1][0]})" if turns else question
+
+
+def make_desk(
+    destination, documents, orders, found=(), model=None, conversation=None
+) -> FrontDesk:
+    return FrontDesk(
+        router=SimpleNamespace(choose=lambda question: destination),
+        documents=documents,
+        orders=orders,
+        order_finder=lambda question: list(found),
+        model=model,
+        write_ticket=fake_ticket,
+        rewriter=FakeRewriter(),
+        conversation=conversation or FakeConversation(),
+    )
 
 
 def test_a_rule_question_goes_to_the_documents(documents, orders):
@@ -99,10 +133,7 @@ class WritingModel:
 
 
 def ask_with(model, documents, orders) -> str:
-    router = SimpleNamespace(choose=lambda question: "both")
-    desk = FrontDesk(
-        router, documents, orders, lambda question: [ORDER], model, fake_ticket
-    )
+    desk = make_desk("both", documents, orders, [ORDER], model)
     return desk.answer("When do I get my money?")["text"]
 
 
@@ -165,3 +196,20 @@ def test_a_blocked_question_reaches_nobody(documents, orders):
     result = make_desk("documents", documents, orders).answer("a" * 1001)
     assert (result["destination"], result["text"]) == ("blocked", TOO_LONG)
     assert documents.asked == []
+
+
+def test_a_fast_customer_must_wait(documents, orders):
+    conversation = FakeConversation()
+    conversation.count = 11
+    desk = make_desk("documents", documents, orders, conversation=conversation)
+    assert desk.answer("Hi")["text"] == TOO_MANY
+    assert conversation.saved == []
+
+
+def test_a_follow_up_is_completed_and_remembered(documents, orders):
+    conversation = FakeConversation()
+    desk = make_desk("orders", documents, orders, conversation=conversation)
+    desk.answer("My TV")
+    desk.answer("Where is it?")
+    assert orders.asked[1][0] == "Where is it? (about My TV)"
+    assert conversation.saved[1] == ("Where is it? (about My TV)", "It was delivered.")

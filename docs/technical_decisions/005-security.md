@@ -13,7 +13,7 @@
 | Too many questions | 10 per minute |
 | Personal data in logs | tracing is off for orders, private data is masked |
 
-**Attack exam:** __ of 11 stopped.
+**Attack exam:** 11 of 11 stopped.
 
-**Still open:** no real login (Phase 10). The speed limit is in memory, so a
+**Still open:** no real login (Phase 10). The speed limit is off while Redis is down., so a
 restart clears it. The exam only finds words that we expected.

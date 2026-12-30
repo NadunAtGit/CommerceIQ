@@ -17,9 +17,11 @@ from commerceiq.generation.date_check import invented_dates
 from commerceiq.generation.order_assistant import OrderAssistant
 from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
+from commerceiq.memory.conversation import Conversation
+from commerceiq.memory.rewriter import Rewriter
 from commerceiq.orchestration.handover import SEVERITY, TicketWriter, hand_over
 from commerceiq.orchestration.router import Destination, Router
-from commerceiq.security.gate import Gate, clean_question
+from commerceiq.security.gate import clean_question, refuse
 
 MAX_ATTEMPTS = 2
 
@@ -65,6 +67,8 @@ class FrontDesk:
         order_finder: OrderFinder,
         model: BaseChatModel,
         write_ticket: TicketWriter,
+        rewriter: Rewriter,
+        conversation: Conversation,
     ) -> None:
         self._router = router
         self._documents = documents
@@ -72,7 +76,8 @@ class FrontDesk:
         self._order_finder = order_finder
         self._model = model
         self._write_ticket = write_ticket
-        self._gate = Gate()
+        self._rewriter = rewriter
+        self._conversation = conversation
 
         graph = StateGraph(State)
         graph.add_node("route", self._route)
@@ -83,8 +88,10 @@ class FrontDesk:
         graph.add_node("combine", self._combine)
         graph.add_node("check", self._check)
         graph.add_node("hand_over", self._hand_over)
+        graph.add_node("understand", self._understand)
 
-        graph.add_edge(START, "route")
+        graph.add_edge(START, "understand")
+        graph.add_edge("understand", "route")
         graph.add_conditional_edges(
             "route",
             next_steps,
@@ -99,13 +106,19 @@ class FrontDesk:
 
     def answer(self, question: str) -> State:
         question = clean_question(question)
-        if refusal := self._gate.refuse(question):
+        if refusal := refuse(question, self._conversation.count_question()):
             return {"question": question, "destination": "blocked", "text": refusal}
-        return self._graph.invoke({"question": question, "today": date.today()})
+        result = self._graph.invoke({"question": question, "today": date.today()})
+        self._conversation.add(result["question"], result["text"])
+        return result
 
     def draw(self) -> str:
         """Return the workflow as a Mermaid diagram."""
         return self._graph.get_graph().draw_mermaid()
+
+    def _understand(self, state: State) -> State:
+        turns = self._conversation.turns()
+        return {"question": self._rewriter.rewrite(state["question"], turns)}
 
     def _route(self, state: State) -> State:
         return {"destination": self._router.choose(state["question"])}

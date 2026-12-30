@@ -34,3 +34,5 @@ class Settings(BaseSettings):
     postgres_reader_user: str = "commerceiq_reader"
     postgres_reader_password: SecretStr = SecretStr("")
     groq_router_model: str = "openai/gpt-oss-20b"
+
+    redis_url: str = "redis://127.0.0.1:6379/0"
