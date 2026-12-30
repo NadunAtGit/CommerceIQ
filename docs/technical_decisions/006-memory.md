@@ -15,3 +15,8 @@ customer is part of the key.
 
 **Limits:** one more model call for each follow-up. A wrong rewrite gives a
 right answer to the wrong question, so the customer sees "understood as".
+
+
+**Follow-up exam:** 4 of 8 at first. The model wrote product names without the
+order number, and left short questions unfinished. With clearer rules and three
+examples: 11 of 12, with 4 new questions.
