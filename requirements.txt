@@ -43,3 +43,4 @@ ragas==0.4.4
 # --- Phase 10: API ---
 fastapi==0.168.5
 uvicorn==0.58.0
+argon2-cffi==25.1.0

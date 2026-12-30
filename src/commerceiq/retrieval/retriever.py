@@ -1,5 +1,6 @@
 """Find the chunks for a question, with the search method of your choice."""
 
+from threading import Lock
 from typing import Literal, get_args
 
 from commerceiq.embeddings.embedder import Embedder
@@ -26,16 +27,18 @@ class Retriever:
         self._embedder = embedder
         self._method = method
         self._reranker = reranker
+        self._lock = Lock()  # the local models cannot serve two people at once
 
     def find(
         self, question: str, role: str, limit: int = 8, include_expired: bool = False
     ) -> Results:
         """Return the best chunks that this role may read."""
         include_expired = include_expired or asks_about_past(question)
-        if self._reranker is None:
-            return self._search(question, role, limit, include_expired)
-        candidates = self._search(question, role, TO_RERANK, include_expired)
-        return self._reranker.sort(question, candidates)[:limit]
+        with self._lock:
+            if self._reranker is None:
+                return self._search(question, role, limit, include_expired)
+            candidates = self._search(question, role, TO_RERANK, include_expired)
+            return self._reranker.sort(question, candidates)[:limit]
 
     def _search(
         self, question: str, role: str, limit: int, include_expired: bool

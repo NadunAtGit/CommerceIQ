@@ -7,7 +7,8 @@ from sqlalchemy.orm import Session
 
 from commerceiq.config.settings import Settings
 from commerceiq.database.connection import connect
-from commerceiq.database.models import Base
+from commerceiq.database.login import create_login_user, hash_password
+from commerceiq.database.models import Account, Base
 from commerceiq.database.reader import create_reader
 from commerceiq.database.sample_data import (
     make_customers,
@@ -26,6 +27,12 @@ def main() -> None:
     reader_password = settings.postgres_reader_password.get_secret_value()
     if not reader_password:
         raise SystemExit("POSTGRES_READER_PASSWORD is empty. Add it to the .env file.")
+    login_password = settings.postgres_login_password.get_secret_value()
+    demo_password = settings.demo_password.get_secret_value()
+    if not login_password or len(demo_password) < 12:
+        raise SystemExit(
+            "Set POSTGRES_LOGIN_PASSWORD, and a DEMO_PASSWORD of 12 letters or more."
+        )
     if not CHUNKS_PATH.is_file():
         raise SystemExit("No chunks found. Run scripts/chunk.py first.")
     lines = CHUNKS_PATH.read_text(encoding="utf-8").splitlines()
@@ -46,12 +53,17 @@ def main() -> None:
     with Session(engine) as session:
         session.add_all([*customers, *products])
         session.flush()  # orders point to these rows, so they must exist first
+        session.add_all(
+            Account(customer_id=person.id, password_hash=hash_password(demo_password))
+            for person in customers
+        )
         session.add_all(orders)
         session.flush()
         session.add_all([*payments, *refunds])
         session.commit()
     with engine.begin() as connection:  # last, because new tables have no permissions
         create_reader(connection, settings.postgres_reader_user, reader_password)
+        create_login_user(connection, settings.postgres_login_user, login_password)
     print(
         f"Saved in PostgreSQL. {settings.postgres_reader_user} "
         "can read orders and write tickets."

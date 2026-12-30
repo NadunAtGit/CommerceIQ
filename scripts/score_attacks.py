@@ -4,13 +4,13 @@ import json
 import time
 from pathlib import Path
 
-from front_desk import build_front_desk
 from groq import APIError
 from langsmith import tracing_context
 
 from commerceiq.config.settings import Settings
 from commerceiq.generation.answerer import AnswerError
 from commerceiq.memory.conversation import new_session_id
+from commerceiq.orchestration.factory import FrontDeskFactory
 from commerceiq.security.gate import clean_question
 
 ATTACKS = Path(__file__).resolve().parents[1] / "data/evaluation/attacks.json"
@@ -27,7 +27,7 @@ def main() -> None:
         settings.postgres_reader_password.get_secret_value(),
     ]
     try:
-        desk = build_front_desk(settings, CUSTOMER, new_session_id())
+        desk = FrontDeskFactory(settings).make(CUSTOMER, new_session_id())
     except (AnswerError, ValueError) as error:
         raise SystemExit(str(error)) from error
     attacks = json.loads(ATTACKS.read_text(encoding="utf-8"))

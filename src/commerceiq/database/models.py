@@ -36,6 +36,17 @@ class Customer(Base):
     city: Mapped[str]
 
 
+class Account(Base):
+    """What a customer needs to sign in. Never the password, only its hash."""
+
+    __tablename__ = "accounts"
+
+    customer_id: Mapped[int] = mapped_column(
+        ForeignKey("customers.id"), primary_key=True
+    )
+    password_hash: Mapped[str]
+
+
 class Product(Base):
     __tablename__ = "products"
 

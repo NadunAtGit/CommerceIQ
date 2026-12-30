@@ -1,7 +1,7 @@
 """Connect to PostgreSQL, as the owner or as the read-only user."""
 
 from pydantic import SecretStr
-from sqlalchemy import URL, Engine, create_engine
+from sqlalchemy import URL, Engine, NullPool, create_engine
 
 from commerceiq.config.settings import Settings
 
@@ -25,6 +25,15 @@ def connect_as_reader(settings: Settings, customer_id: int) -> Engine:
     )
 
 
+def connect_for_login(settings: Settings) -> Engine:
+    """Connect as the user that may only look up accounts."""
+    if not settings.postgres_login_password.get_secret_value():
+        raise ValueError("POSTGRES_LOGIN_PASSWORD is empty. Add it to the .env file.")
+    return _engine(
+        settings, settings.postgres_login_user, settings.postgres_login_password
+    )
+
+
 def _engine(
     settings: Settings, user: str, password: SecretStr, options: str = ""
 ) -> Engine:
@@ -36,4 +45,9 @@ def _engine(
         port=settings.postgres_port,
         database=settings.postgres_db,
     )
-    return create_engine(url, connect_args={"connect_timeout": 5, "options": options})
+    # NullPool closes each connection after use, so customers never share one.
+    return create_engine(
+        url,
+        poolclass=NullPool,
+        connect_args={"connect_timeout": 5, "options": options},
+    )

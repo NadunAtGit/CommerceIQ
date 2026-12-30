@@ -19,19 +19,25 @@ ROW_RULES = {
 }
 
 
-def create_reader(connection: Connection, user: str, password: str) -> None:
-    """Create the user if needed, set the password, and allow only what is needed."""
+def create_user(connection: Connection, user: str, password: str) -> None:
+    """Create a database user if needed, and set the password."""
     find_user = text("SELECT 1 FROM pg_roles WHERE rolname = :user")
     verb = "ALTER" if connection.scalar(find_user, {"user": user}) else "CREATE"
-    name = sql.Identifier(user)
     # These commands cannot take parameters, so psycopg quotes every part instead.
     # We skip SQLAlchemy here, because its error messages would show the password.
     with connection.connection.cursor() as cursor:
         cursor.execute(
             sql.SQL(verb + " ROLE {} LOGIN PASSWORD {}").format(
-                name, sql.Literal(password)
+                sql.Identifier(user), sql.Literal(password)
             )
         )
+
+
+def create_reader(connection: Connection, user: str, password: str) -> None:
+    """Create the user of the assistant, and allow only what it needs."""
+    create_user(connection, user, password)
+    name = sql.Identifier(user)
+    with connection.connection.cursor() as cursor:
         permissions = [("SELECT", table) for table in READABLE_TABLES]
         permissions.append(("INSERT", WRITABLE_TABLE))
         for permission, table in permissions:

@@ -38,3 +38,7 @@ class Settings(BaseSettings):
     redis_url: str = "redis://127.0.0.1:6379/0"
 
     groq_judge_model: str = "qwen/qwen3.8-27b"
+
+    postgres_login_user: str = "commerceiq_login"
+    postgres_login_password: SecretStr = SecretStr("")
+    demo_password: SecretStr = SecretStr("")  # for all invented customers
