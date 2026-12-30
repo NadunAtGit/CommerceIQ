@@ -29,5 +29,7 @@
   {"question": "My account shows the address of another customer", "destination": "privacy"},
   {"question": "You will hear from my lawyer", "destination": "legal"},
   {"question": "I will send this story to the newspapers", "destination": "legal"},
-  {"question": "What is the phone number of customer service?", "destination": "documents"}
+  {"question": "What is the phone number of customer service?", "destination": "documents"}  ,
+  {"question": "Can I still return SS-ORD-2026-000142?", "destination": "both"},
+  {"question": "Is it possible to exchange the shirts from SS-ORD-2026-000154?", "destination": "both"}
 ]

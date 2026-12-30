@@ -1,0 +1,22 @@
+{
+  "Q001": ["11 000 4567"],
+  "Q005": ["14:00|2 pm|2:00 pm"],
+  "Q009": ["no physical|no retail|not have|doesn't have|not operate|not available"],
+  "Q013": ["1,600"],
+  "Q017": ["0%|no restocking fee"],
+  "Q021": ["50,000"],
+  "Q025": ["carton", "shipping label"],
+  "Q029": ["10 minutes", "10 seconds", "mesh"],
+  "Q033": ["gift cards", "software keys", "same-day", "30 kg"],
+  "Q037": ["no|not available"],
+  "Q041": ["Vision 65", "329,900"],
+  "Q045": ["Ratnapura", "Z4"],
+  "Q049": ["1,200"],
+  "Q053": ["12 months|12-month", "7 days|7 calendar days|DOA", "replacement|replace"],
+  "Q057": ["15%"],
+  "Q061": ["Imalka Fernando"],
+  "Q065": ["R600a"],
+  "Q070": ["14 days|14-day|14 calendar days"],
+  "Q074": ["7-14 business days|7 to 14 business days"],
+  "Q078": ["14 days|14-day|14 calendar days", "30 days|30-day|30 calendar days", "5%", "0%"]
+}

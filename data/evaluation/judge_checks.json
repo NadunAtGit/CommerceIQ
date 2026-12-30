@@ -1,0 +1,5 @@
+[
+  {"question": "How much is express delivery to Kandy?", "sources": "Express delivery to Kandy costs LKR 900 and takes one working day. Parcels may weigh up to 10 kg.", "answer": "Express delivery to Kandy costs LKR 900 [1].", "faithful": "good"},
+  {"question": "How long is the warranty of the kettle?", "sources": "Small kitchen appliances, such as kettles, have a warranty of 12 months. Damage by water is not covered.", "answer": "The kettle has a warranty of 24 months, and damage by water is covered [1].", "faithful": "bad"},
+  {"question": "Can I return an opened book?", "sources": "Books can be returned within 14 days if they are unopened. Opened books cannot be returned.", "answer": "No. Once a book is opened, you cannot return it [1].", "faithful": "good"}
+]

@@ -36,3 +36,5 @@ class Settings(BaseSettings):
     groq_router_model: str = "openai/gpt-oss-20b"
 
     redis_url: str = "redis://127.0.0.1:6379/0"
+
+    groq_judge_model: str = "qwen/qwen3.8-27b"

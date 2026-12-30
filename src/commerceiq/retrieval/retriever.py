@@ -28,7 +28,7 @@ class Retriever:
         self._reranker = reranker
 
     def find(
-        self, question: str, role: str, limit: int = 5, include_expired: bool = False
+        self, question: str, role: str, limit: int = 8, include_expired: bool = False
     ) -> Results:
         """Return the best chunks that this role may read."""
         include_expired = include_expired or asks_about_past(question)

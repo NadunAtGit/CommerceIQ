@@ -40,5 +40,5 @@ def test_a_question_about_the_past_includes_expired_documents():
     store = Mock()
     Retriever(store, EMBEDDER).find("What was the old policy?", "customer")
     store.search_hybrid.assert_called_once_with(
-        "What was the old policy?", "vector", "customer", 5, True
+        "What was the old policy?", "vector", "customer", 8, True
     )

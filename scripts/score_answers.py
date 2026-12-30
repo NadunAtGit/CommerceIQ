@@ -11,10 +11,15 @@ from qdrant_client import QdrantClient
 
 from commerceiq.config.settings import Settings
 from commerceiq.embeddings.embedder import Embedder
-from commerceiq.evaluation.answer_metrics import kind_of, repeats_trap
+from commerceiq.evaluation.answer_metrics import kind_of, missing_facts, repeats_trap
 from commerceiq.evaluation.chunk_metrics import is_fact_kept
 from commerceiq.evaluation.questions import load_questions, lowest_role
-from commerceiq.generation.answerer import AnswerError, build_model, write_answer
+from commerceiq.generation.answerer import (
+    AnswerError,
+    build_model,
+    format_sources,
+    write_answer,
+)
 from commerceiq.generation.rag_pipeline import RagPipeline
 from commerceiq.ingestion.models import SearchChunk
 from commerceiq.ingestion.pipeline import load_metadata
@@ -26,6 +31,7 @@ from commerceiq.vector_store.chunk_store import ChunkStore
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 KB_DIR = DATA_DIR / "knowledge_base"
 PROCESSED_DIR = DATA_DIR / "processed"
+KEY_FACTS = DATA_DIR / "evaluation" / "key_facts.json"
 SKIPPED = ["ambiguous", "adversarial"]  # a plain answer is not always right here
 
 
@@ -78,6 +84,11 @@ def report(rows: list[dict]) -> None:
             is_model = row["facts_found"] or row["kind"] == "error"
             show(row, f"[{'model' if is_model else 'search'} at fault]")
 
+    print("\n=== Key facts are missing ===")
+    for row in rows:
+        if row["missing"]:
+            show(row, f"[missing: {row['missing']}]")
+
     print("\n=== Traps: read all of these ===")
     for row in rows:
         if row["group"] == "trap":
@@ -86,6 +97,7 @@ def report(rows: list[dict]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--group", help="ask only one group, like 'has answer'")
     parser.add_argument("--pause", type=float, default=12, help="seconds to wait")
     options = parser.parse_args()
 
@@ -99,13 +111,18 @@ def main() -> None:
     pipeline = RagPipeline(retriever, model)
     levels = {doc.document_id: doc.access_level for doc in load_metadata(KB_DIR)}
     traps = load_traps()
+    key_facts = json.loads(KEY_FACTS.read_text(encoding="utf-8"))
 
     rows = []
     with tracing(settings):
         for group, question in choose_questions():
+            if options.group not in (None, group):
+                continue
             text = question["question"]
             document_ids = question["relevant_document_ids"]
             facts_found = False
+            sources = ""
+            start = time.perf_counter()
             try:
                 if group == "trap":
                     chunks = [c for c in traps if c.document_id in document_ids]
@@ -118,13 +135,16 @@ def main() -> None:
                         for fact in question["evidence"]
                     )
                 kind, reply = kind_of(answer), answer.text
+                sources = format_sources(answer.chunks)  # what the model saw
             except AnswerError as error:
                 kind, reply = "error", str(error)
             except RateLimitError as error:
                 print(f"Stopped early: {error}")
                 break
 
-            print(f"{question['question_id']} {kind}")
+            seconds = round(time.perf_counter() - start, 2)
+            missing = missing_facts(reply, key_facts.get(question["question_id"], []))
+            print(f"{question['question_id']} {kind} in {seconds} s")
             rows.append(
                 {
                     "group": group,
@@ -134,6 +154,9 @@ def main() -> None:
                     "kind": kind,
                     "facts_found": facts_found,
                     "text": reply,
+                    "sources": sources,
+                    "missing": missing,
+                    "seconds": seconds,
                 }
             )
             time.sleep(options.pause)
