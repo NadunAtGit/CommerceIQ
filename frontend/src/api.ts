@@ -48,6 +48,14 @@ export async function login(email: string, password: string): Promise<void> {
   await post('/login', { email, password })
 }
 
+export async function signUp(
+  name: string,
+  email: string,
+  password: string,
+): Promise<void> {
+  await post('/sign-up', { name, email, password })
+}
+
 export async function logout(): Promise<void> {
   await post('/logout')
 }

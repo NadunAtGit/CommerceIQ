@@ -3,6 +3,7 @@ import { logout } from './api'
 import Chat from './components/Chat'
 import Header from './components/Header'
 import LoginForm from './components/LoginForm'
+import SignUpForm from './components/SignUpForm'
 
 // JavaScript cannot read the login cookie, and that is good. So we only note that
 // somebody signed in. This note opens nothing: the web service checks the cookie.
@@ -12,11 +13,13 @@ export default function App() {
   const [signedIn, setSignedIn] = useState(
     () => sessionStorage.getItem(NOTE) === 'yes',
   )
+  const [isNew, setIsNew] = useState(false) // which form to show
   const [notice, setNotice] = useState('')
 
   function enter() {
     sessionStorage.setItem(NOTE, 'yes')
     setNotice('')
+    setIsNew(false)
     setSignedIn(true)
   }
 
@@ -45,8 +48,10 @@ export default function App() {
       )}
       {signedIn ? (
         <Chat onExpired={() => leave('Please sign in again.')} />
+      ) : isNew ? (
+        <SignUpForm onSignedIn={enter} onLogin={() => setIsNew(false)} />
       ) : (
-        <LoginForm onSignedIn={enter} />
+        <LoginForm onSignedIn={enter} onSignUp={() => setIsNew(true)} />
       )}
     </div>
   )

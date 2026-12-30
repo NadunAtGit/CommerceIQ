@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+from sqlalchemy import text
 from sqlalchemy.exc import OperationalError
 from sqlalchemy.orm import Session
 
@@ -53,6 +54,10 @@ def main() -> None:
     with Session(engine) as session:
         session.add_all([*customers, *products])
         session.flush()  # orders point to these rows, so they must exist first
+        # We chose these IDs ourselves, so tell PostgreSQL where to go on counting.
+        session.execute(
+            text("SELECT setval('customers_id_seq', (SELECT max(id) FROM customers))")
+        )
         session.add_all(
             Account(customer_id=person.id, password_hash=hash_password(demo_password))
             for person in customers
@@ -64,10 +69,7 @@ def main() -> None:
     with engine.begin() as connection:  # last, because new tables have no permissions
         create_reader(connection, settings.postgres_reader_user, reader_password)
         create_login_user(connection, settings.postgres_login_user, login_password)
-    print(
-        f"Saved in PostgreSQL. {settings.postgres_reader_user} "
-        "can read orders and write tickets."
-    )
+    print("Saved in PostgreSQL, with the users for the assistant and the login.")
 
 
 if __name__ == "__main__":

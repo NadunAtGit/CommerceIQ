@@ -11,12 +11,14 @@ from commerceiq.api.sessions import Visitor
 from commerceiq.generation.answerer import AnswerError
 
 LOGIN = {"email": "a@example.com", "password": "right"}
+SIGN_UP = {"name": "Nila", "email": "nila@example.com", "password": "a long password"}
 
 
 class FakeSessions:
     def __init__(self) -> None:
         self.visitors = {}
         self.attempts_left = 5
+        self.sign_ups_left = 2
 
     def start(self, customer_id):
         self.visitors["token"] = Visitor(customer_id, "talk")
@@ -31,6 +33,10 @@ class FakeSessions:
     def may_try(self, email):
         self.attempts_left -= 1
         return self.attempts_left >= 0
+
+    def may_sign_up(self):
+        self.sign_ups_left -= 1
+        return self.sign_ups_left >= 0
 
     def forget_attempts(self, email):
         self.attempts_left = 5
@@ -64,6 +70,7 @@ def client(desk):
     services = Services(
         sessions=FakeSessions(),
         check_login=lambda email, password: 4 if password == "right" else None,
+        sign_up=lambda name, email, password: None if "taken" in email else 11,
         make_desk=desk.make,
         secure_cookie=False,
     )
@@ -117,3 +124,28 @@ def test_a_password_is_never_repeated_in_an_error(client):
     reply = client.post("/login", json={"password": "my-secret" * 50})
     assert reply.status_code == 422
     assert "my-secret" not in reply.text
+
+
+def test_a_new_customer_is_signed_in_at_once(client, desk):
+    assert client.post("/sign-up", json=SIGN_UP).status_code == 204
+    client.post("/chat", json={"text": "Hi"})
+    assert desk.made_for == [(11, "talk")]
+
+
+def test_an_email_can_have_only_one_account(client):
+    reply = client.post("/sign-up", json=SIGN_UP | {"email": "taken@example.com"})
+    assert reply.status_code == 409
+    assert "set-cookie" not in reply.headers
+
+
+@pytest.mark.parametrize(
+    "wrong", [{"password": "too short"}, {"email": "no-at-sign"}, {"name": "  "}]
+)
+def test_a_wrong_sign_up_form_is_refused(client, wrong):
+    reply = client.post("/sign-up", json=SIGN_UP | wrong)
+    assert (reply.status_code, "too short" in reply.text) == (422, False)
+
+
+def test_a_script_cannot_create_accounts_forever(client):
+    replies = [client.post("/sign-up", json=SIGN_UP).status_code for _ in range(3)]
+    assert replies == [204, 204, 429]

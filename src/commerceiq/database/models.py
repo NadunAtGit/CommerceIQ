@@ -32,8 +32,8 @@ class Customer(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str]
     email: Mapped[str] = mapped_column(unique=True)
-    phone: Mapped[str]
-    city: Mapped[str]
+    phone: Mapped[str | None]  # the sign-up form does not ask for these two
+    city: Mapped[str | None]
 
 
 class Account(Base):

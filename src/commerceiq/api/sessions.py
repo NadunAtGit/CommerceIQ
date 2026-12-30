@@ -11,6 +11,7 @@ from commerceiq.memory.conversation import new_session_id
 SIGNED_IN_FOR = 8 * 60 * 60  # seconds
 MAX_ATTEMPTS = 5
 ATTEMPTS_FOR = 15 * 60  # seconds
+MAX_SIGN_UPS = 20  # in one hour, for the whole shop
 
 
 class Visitor(NamedTuple):
@@ -45,10 +46,17 @@ class Sessions:
     def may_try(self, email: str) -> bool:
         """Count the attempt, and say if this email has any left."""
         key = f"attempts:{_hash(email.strip().lower())}"
+        return self._count(key, ATTEMPTS_FOR) <= MAX_ATTEMPTS
+
+    def may_sign_up(self) -> bool:
+        """Stop a script that creates accounts, because each one costs us Groq calls."""
+        return self._count("sign-ups", 60 * 60) <= MAX_SIGN_UPS
+
+    def _count(self, key: str, seconds: int) -> int:
         with self._redis.pipeline() as steps:
             steps.incr(key)
-            steps.expire(key, ATTEMPTS_FOR, nx=True)  # start the clock only once
-            return steps.execute()[0] <= MAX_ATTEMPTS
+            steps.expire(key, seconds, nx=True)  # start the clock only once
+            return steps.execute()[0]
 
     def forget_attempts(self, email: str) -> None:
         self._redis.delete(f"attempts:{_hash(email.strip().lower())}")

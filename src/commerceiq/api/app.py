@@ -1,4 +1,4 @@
-"""The addresses of the web service: sign in, chat and sign out."""
+"""The addresses of the web service: sign up, sign in, chat and sign out."""
 
 import logging
 from collections.abc import Callable
@@ -29,6 +29,12 @@ class Login(BaseModel):
     password: SecretStr = Field(max_length=200)
 
 
+class SignUp(BaseModel):
+    name: str = Field(max_length=100, pattern=r"\S")  # not only spaces
+    email: str = Field(max_length=200, pattern=r"^\s*[^@\s]+@[^@\s]+\.[^@\s]+\s*$")
+    password: SecretStr = Field(min_length=12, max_length=200)
+
+
 class Question(BaseModel):
     text: str = Field(min_length=1, max_length=5000)
 
@@ -49,6 +55,7 @@ class Services(NamedTuple):
 
     sessions: Sessions
     check_login: Callable[[str, str], int | None]
+    sign_up: Callable[[str, str, str], int | None]
     make_desk: Callable[[int, str], FrontDesk]
     secure_cookie: bool
 
@@ -62,6 +69,16 @@ def create_app(services: Services) -> FastAPI:
         if visitor is None:
             raise HTTPException(401, "Please sign in.")
         return visitor
+
+    def give_cookie(response: Response, customer_id: int) -> None:
+        response.set_cookie(
+            COOKIE,
+            services.sessions.start(customer_id),
+            max_age=SIGNED_IN_FOR,
+            httponly=True,  # JavaScript cannot read it
+            samesite="strict",  # other websites cannot use it
+            secure=services.secure_cookie,  # only over https
+        )
 
     @app.exception_handler(AnswerError)
     @app.exception_handler(APIError)
@@ -81,6 +98,17 @@ def create_app(services: Services) -> FastAPI:
     def health() -> dict[str, str]:
         return {"status": "ok"}
 
+    @app.post("/sign-up", status_code=204)
+    def sign_up(form: SignUp, response: Response) -> None:
+        if not services.sessions.may_sign_up():
+            raise HTTPException(429, "Too many new accounts. Try again in an hour.")
+        customer_id = services.sign_up(
+            form.name, form.email, form.password.get_secret_value()
+        )
+        if customer_id is None:
+            raise HTTPException(409, "This email already has an account.")
+        give_cookie(response, customer_id)
+
     @app.post("/login", status_code=204)
     def login(form: Login, response: Response) -> None:
         if not services.sessions.may_try(form.email):
@@ -89,14 +117,7 @@ def create_app(services: Services) -> FastAPI:
         if customer_id is None:
             raise HTTPException(401, "The email or the password is wrong.")
         services.sessions.forget_attempts(form.email)
-        response.set_cookie(
-            COOKIE,
-            services.sessions.start(customer_id),
-            max_age=SIGNED_IN_FOR,
-            httponly=True,  # JavaScript cannot read it
-            samesite="strict",  # other websites cannot use it
-            secure=services.secure_cookie,  # only over https
-        )
+        give_cookie(response, customer_id)
 
     @app.post("/logout", status_code=204)
     def logout(

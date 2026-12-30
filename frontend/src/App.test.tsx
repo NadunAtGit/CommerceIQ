@@ -10,10 +10,12 @@ function answer(status: number, body?: object) {
   )
 }
 
+function type(label: string, value: string) {
+  fireEvent.change(screen.getByLabelText(label), { target: { value } })
+}
+
 function askQuestion(text: string) {
-  fireEvent.change(screen.getByLabelText('Your question'), {
-    target: { value: text },
-  })
+  type('Your question', text)
   fireEvent.click(screen.getByText('Send'))
 }
 
@@ -31,8 +33,8 @@ afterEach(() => {
 test('a customer signs in and sees the chat', async () => {
   answer(204)
   render(<App />)
-  fireEvent.change(screen.getByLabelText('Email'), { target: { value: 'a@b.lk' } })
-  fireEvent.change(screen.getByLabelText('Password'), { target: { value: 'secret' } })
+  type('Email', 'a@b.lk')
+  type('Password', 'secret')
   fireEvent.click(screen.getByRole('button', { name: 'Sign in' }))
 
   await screen.findByText('How can we help you?')
@@ -47,6 +49,24 @@ test('a wrong password shows the reason', async () => {
 
   await screen.findByText('The email or the password is wrong.')
   expect(screen.queryByLabelText('Your question')).toBeNull()
+})
+
+test('a new customer creates an account and sees the chat', async () => {
+  answer(204)
+  render(<App />)
+  fireEvent.click(screen.getByText('Create an account'))
+  type('Name', 'Nila')
+  type('Email', 'nila@b.lk')
+  type('Password', 'a long password')
+  type('Repeat password', 'another password')
+  fireEvent.click(screen.getByText('Create account'))
+  await screen.findByText('The two passwords are different.')
+  expect(service).not.toHaveBeenCalled()
+
+  type('Repeat password', 'a long password')
+  fireEvent.click(screen.getByText('Create account'))
+  await screen.findByText('How can we help you?')
+  expect(service.mock.calls[0][0]).toBe('/api/sign-up')
 })
 
 test('an answer shows its sources and how the question was understood', async () => {

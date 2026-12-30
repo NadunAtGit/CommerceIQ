@@ -7,7 +7,12 @@ from sqlalchemy.exc import ProgrammingError
 
 from commerceiq.api.sessions import MAX_ATTEMPTS, Sessions
 from commerceiq.config.settings import Settings
-from commerceiq.database.login import check_login, create_login_user, hash_password
+from commerceiq.database.login import (
+    check_login,
+    create_login_user,
+    hash_password,
+    sign_up,
+)
 from commerceiq.database.models import Account
 from commerceiq.memory.conversation import connect_to_redis, new_session_id
 
@@ -17,6 +22,8 @@ def login_user(session):
     """Become the user of the login, which exists only inside this test."""
     session.add(Account(customer_id=1, password_hash=hash_password("right")))
     session.flush()
+    # The fixture chose the IDs 1 and 2, so PostgreSQL must count on from 2.
+    session.execute(text("SELECT setval('customers_id_seq', 2)"))
     create_login_user(session.connection(), "test_login", "secret")
     session.execute(text("GRANT USAGE ON SCHEMA test_only TO test_login"))
     session.execute(text("SET LOCAL ROLE test_login"))
@@ -43,6 +50,32 @@ def test_only_the_right_password_opens_the_account(
 def test_the_login_user_cannot_read_anything_else(login_user, table):
     with pytest.raises(ProgrammingError, match="permission denied"):
         login_user.execute(text(f"SELECT * FROM {table}"))
+
+
+def test_a_new_customer_can_sign_in(login_user):
+    new_id = sign_up(login_user, " Nila ", "Nila@Example.com", "a long password")
+    assert new_id not in (None, 1)
+    assert check_login(login_user, "nila@example.com", "a long password") == new_id
+
+
+def test_nobody_can_take_over_an_existing_customer(login_user):
+    # A has an account and B has none, but both are customers with orders.
+    assert sign_up(login_user, "Eve", "A@example.com", "evil password") is None
+    assert sign_up(login_user, "Eve", "b@example.com", "evil password") is None
+    assert check_login(login_user, "a@example.com", "right") == 1
+
+
+@pytest.mark.parametrize(
+    "command",
+    [
+        "UPDATE accounts SET password_hash = 'x'",
+        "DELETE FROM accounts",
+        "UPDATE customers SET email = 'x'",
+    ],
+)
+def test_the_login_user_cannot_change_accounts(login_user, command):
+    with pytest.raises(ProgrammingError, match="permission denied"):
+        login_user.execute(text(command))
 
 
 @pytest.fixture
