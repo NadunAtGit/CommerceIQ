@@ -18,6 +18,7 @@ Rules:
 2. After every fact, cite its source number in square brackets, like [1].
 3. If the sources do not answer the question, reply exactly: {NO_ANSWER}
    If they answer only a part of it, answer that part and say what is missing.
+   Never say that something is the only rule or change, unless a source says so.
 4. If the answer depends on a detail the customer did not give, such as the
    product, ask one short question to get it.
 5. You can only give information. You cannot approve refunds, change orders or
